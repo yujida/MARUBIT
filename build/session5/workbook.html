@@ -504,9 +504,164 @@
   .note2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; margin: 0 0 3mm; }
   .note2 > div { border: 1.4px solid var(--line); border-radius: 2.5mm; padding: 2.2mm 3.5mm; background: #fff; }
   .note2 > div h3 { margin: 0 0 0.5mm; font-size: 10.5pt; }
-  .note2 .nl { display: flex; align-items: flex-end; gap: 2mm; font-size: 9pt; font-weight: 700; color: var(--gold); }
-  .note2 .nl div { flex: 1; border-bottom: 1px solid var(--line); height: 12mm; }
-  .scr .check li { font-size: 9.4pt; margin-bottom: 1.8mm; }
+
+  /* ── 5회차 v2 (11/30 개편) ── */
+  .today.t3 > div.c i { font-style: normal; display: block; font-size: 8.4pt; color: var(--pale); font-weight: 700; margin-bottom: 0.6mm; }
+  .day.v2 div { min-height: 19mm; }
+  .day.v2 div em { font-style: normal; display: inline-block; margin-top: 0.8mm; font-size: 7.6pt; font-weight: 800; border-radius: 1mm; padding: 0 1.3mm; background: #fff; color: var(--sage); }
+  .day.v2 div.on em { background: var(--pine); color: #fff; }
+  .fu { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5mm; margin: 0 0 3mm; }
+  .fu > div { border-radius: 2mm; padding: 1.5mm 2.2mm; background: var(--mist); font-size: 8pt; line-height: 1.32; color: var(--sage); }
+  .fu > div b { display: block; color: var(--pine); font-size: 9.2pt; }
+  .fu > div i { font-style: normal; font-weight: 800; color: var(--gold); font-size: 8pt; }
+  .out3 td { vertical-align: middle; padding: 1.6mm 2.5mm; font-size: 9.2pt; background: #fff !important; }
+  .out3 td:first-child { width: 34mm; font-weight: 800; color: var(--pine); }
+  .out3 td.c { width: 15mm; text-align: center; }
+  .out3 th { padding: 1.5mm 2.5mm; font-size: 9pt; }
+  .out3 tr.pre td { background: #fbf1d3 !important; }
+
+  .prog td { vertical-align: middle; padding: 1.3mm 2.5mm; font-size: 9.2pt; background: #fff !important; }
+  .prog td:first-child { width: 8mm; text-align: center; font-weight: 800; color: var(--pine); }
+  .prog td.nm { width: 30mm; font-weight: 700; color: var(--pine); }
+  .prog td.c { width: 12mm; text-align: center; }
+  .prog td.w { width: 46mm; }
+  .prog th { padding: 1.4mm 2.5mm; font-size: 9pt; }
+  .exp { display: flex; flex-wrap: wrap; gap: 1.5mm 4mm; align-items: center; font-size: 9.2pt; }
+  .exp b { color: var(--pine); }
+
+  .mk.v2 > div { padding: 1.8mm 2.3mm; }
+  .mk.v2 > div .cb { float: right; margin: 0.6mm 0 0 0; }
+  .info4 td { vertical-align: middle; padding: 1.4mm 2.5mm; font-size: 9.2pt; background: #fff !important; }
+  .info4 td.lab { width: 40mm; line-height: 1.3; }
+  .info4 td.lab span { display: block; font-weight: 400; font-size: 7.8pt; color: var(--sage); }
+  .info4 td.write { height: 10mm; }
+  .cut8 td { height: 8.6mm; padding: 0.8mm 2mm; vertical-align: middle; font-size: 9pt; background: #fff !important; }
+  .cut8 th { padding: 1.4mm 2mm; font-size: 8.8pt; }
+  .cut8 td.no { width: 9mm; text-align: center; font-weight: 800; color: var(--pine); }
+  .cut8 td.blk { width: 25mm; font-weight: 700; color: var(--pine); background: var(--mist) !important; line-height: 1.3; border-right: 1px solid var(--line); }
+  .cut8 td.blk span { display: block; font-weight: 400; font-size: 7.6pt; color: var(--sage); }
+  .cut8 td.c { width: 15mm; text-align: center; }
+  .cut8 td.sec { width: 14mm; text-align: right; color: var(--sage); }
+
+  /* 압축 카드 */
+  .cc.cmp > .L { font-size: 13pt; padding-top: 1.3mm; }
+  .cc.cmp > .L small { font-size: 7pt; margin-top: 0.4mm; }
+  .cc.cmp > .R { padding: 1.4mm 3.2mm; font-size: 8.7pt; line-height: 1.4; }
+  .bar.sm > div { min-height: 0; padding: 1.1mm 2mm 1.2mm; font-size: 7.8pt; }
+  .bar.sm > div b { font-size: 8.8pt; margin: 0; }
+  .cchd.sm { margin-bottom: 2mm; }
+  .cchd.sm .big { flex: 0 0 12mm; height: 12mm; line-height: 12mm; font-size: 19pt; }
+  .cchd.sm h1 { font-size: 17pt; }
+  .gline { display: flex; flex-wrap: wrap; gap: 0.5mm 4mm; font-size: 8.7pt; font-weight: 600; }
+  .gline span { white-space: nowrap; }
+  .chan1 { font-size: 10.5pt; font-weight: 800; color: var(--pine); }
+  .chan1 .url { font-size: 8.2pt; font-weight: 600; color: var(--blue); margin-left: 2mm; }
+  .five { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5mm; margin-top: 1.6mm; }
+  .five > div { border-radius: 2mm; padding: 1.4mm 2mm; font-size: 8pt; line-height: 1.3; background: var(--mist); color: var(--sage); }
+  .five > div b { display: block; color: var(--pine); font-size: 8.8pt; }
+  .five > div .ln { border-bottom: 1px solid var(--line); height: 6mm; }
+  .four.ans.tall > div .ln { height: 7mm; }
+  .four.ans.tall > div .ln + .ln { height: 6mm; }
+
+  /* 그 빌라의 하루 */
+  .vil { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; margin: 0 0 2mm; }
+  .vil > div { border: 1.5px solid var(--pine); border-radius: 2.5mm; padding: 2mm 2.8mm; background: #fff; font-size: 8.5pt; line-height: 1.42; color: var(--ink); }
+  .vil > div .ep { display: flex; justify-content: space-between; align-items: center; font-size: 8.4pt; font-weight: 800; color: var(--gold); }
+  .vil > div b.t { display: block; font-size: 11.5pt; color: var(--pine); margin: 0.3mm 0 0.3mm; }
+  .vil > div .who2 { color: var(--sage); font-size: 8.2pt; }
+  .vil > div .sg { display: block; margin-top: 1mm; padding-top: 1mm; border-top: 1px dashed var(--line); font-size: 8.1pt; color: var(--sage); }
+  .vil > div .sg b { color: var(--green); }
+
+  /* 다섯 단계 */
+  .st5 { display: grid; grid-template-columns: repeat(5, 1fr) 0.8fr; gap: 1.5mm; margin: 0 0 1.5mm; }
+  .st5 > div { border-radius: 2mm; padding: 1.8mm 2.2mm; background: var(--mist); font-size: 7.9pt; line-height: 1.35; color: var(--ink); }
+  .st5 > div i { font-style: normal; display: block; font-size: 13pt; font-weight: 800; color: var(--gold); line-height: 1.05; }
+  .st5 > div b { display: block; color: var(--pine); font-size: 9.4pt; }
+  .st5 > div .tool { display: block; font-size: 7.6pt; font-weight: 700; color: var(--green); margin-bottom: 0.6mm; }
+  .st5 > div ul { margin: 0; padding-left: 3.2mm; }
+  .st5 > div ul li { margin-bottom: 0.3mm; }
+  .st5 > div.e { background: var(--pine); color: var(--pale); }
+  .st5 > div.e b { color: #fff; } .st5 > div.e .tool { color: var(--gold); }
+  .lay td { vertical-align: middle; padding: 1.2mm 2.2mm; font-size: 8.8pt; background: #fff !important; line-height: 1.35; }
+  .lay th { padding: 1.4mm 2.2mm; font-size: 8.7pt; }
+  .lay td:first-child { width: 7mm; text-align: center; font-weight: 800; color: var(--pine); }
+  .lay td.nm { width: 29mm; font-weight: 700; color: var(--pine); }
+  .lay td.cc2 { width: 50mm; color: var(--sage); font-size: 8.4pt; }
+  .lay td.f { width: 15mm; text-align: center; font-size: 8pt; font-weight: 700; color: var(--green); white-space: nowrap; }
+  .lay td.c { width: 11mm; text-align: center; }
+  .dlg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.8mm; margin: 0 0 1.5mm; }
+  .dlg > div { border-radius: 2mm; padding: 1.6mm 2.4mm; background: var(--mist); font-size: 8.2pt; line-height: 1.38; color: var(--ink); }
+  .dlg > div b { display: block; color: var(--pine); font-size: 9.2pt; }
+  .dlg > div span { color: var(--sage); font-size: 7.8pt; }
+
+  /* 편집표 */
+  .eph { display: grid; grid-template-columns: 1.1fr 1.5fr 1.6fr; gap: 1.8mm; margin: 0 0 2mm; }
+  .eph > div { border-radius: 2mm; padding: 1.5mm 2.4mm; background: var(--mist); font-size: 8.3pt; line-height: 1.38; }
+  .eph > div b { display: block; color: var(--pine); font-size: 8.4pt; }
+  .eph > div.sig { background: #fbf1d3; }
+  .legend { display: flex; flex-wrap: wrap; gap: 1mm 3mm; align-items: center; font-size: 8.3pt; color: var(--sage); margin: 0 0 1.8mm; line-height: 1.4; }
+  .legend b { color: var(--pine); }
+  .vd, .kf, .tx { display: inline-block; font-style: normal; font-size: 7.2pt; font-weight: 800; border-radius: 1mm; padding: 0 1.1mm; margin-right: 0.8mm; line-height: 1.5; vertical-align: 0.2mm; white-space: nowrap; }
+  .vd { background: var(--blue); color: #fff; }
+  .kf { background: #fff; color: var(--pine); border: 1px solid var(--sage); }
+  .tx { background: var(--mist); color: var(--sage); }
+  .ept td { vertical-align: middle; padding: 1.25mm 1.8mm; font-size: 8.45pt; line-height: 1.36; background: #fff !important; }
+  .ept tr:nth-child(odd) td { background: #f7faf8 !important; }
+  .ept th { padding: 1.4mm 1.8mm; font-size: 8.3pt; }
+  .ept td:first-child { width: 7mm; text-align: center; font-weight: 800; color: var(--pine); }
+  .ept td.cut { width: 46mm; }
+  .ept td.vi { width: 33mm; font-size: 8pt; line-height: 1.6; }
+  .ept td.len { width: 10mm; text-align: center; color: var(--pine); font-weight: 700; white-space: nowrap; }
+  .ept td.snd { width: 36mm; }
+  .ept td.c { width: 9mm; text-align: center; }
+  .ept tr.tot td { background: var(--mist) !important; font-weight: 700; color: var(--pine); }
+  .files { display: flex; flex-wrap: wrap; gap: 1.2mm; font-size: 8.1pt; margin: 0 0 1.5mm; }
+  .files span { border: 1.1px solid var(--line); border-radius: 1.5mm; padding: 0.2mm 1.8mm; background: #fff; color: var(--ink); line-height: 1.4; }
+  .files span b { color: var(--blue); margin-right: 1mm; }
+  .files span.d b { color: var(--green); }
+  .rec { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .rec p { margin: 0 0 1.2mm; font-size: 9pt; }
+
+  /* 시그니처 · 선택 · 크로스오버 */
+  .sig3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; margin: 0 0 1.5mm; }
+  .sig3 > div { border: 1.4px solid var(--pine); border-radius: 2.5mm; padding: 1.8mm 2.6mm; background: #fff; font-size: 8.3pt; line-height: 1.4; color: var(--ink); }
+  .sig3 > div b.t { display: block; font-size: 10pt; color: var(--pine); margin-bottom: 0.4mm; }
+  .sig3 > div .ep { font-size: 8pt; font-weight: 800; color: var(--gold); }
+  .pickt td { vertical-align: middle; padding: 1.3mm 2.4mm; font-size: 8.9pt; background: #fff !important; line-height: 1.35; }
+  .pickt th { padding: 1.4mm 2.4mm; font-size: 8.7pt; }
+  .pickt td:first-child { width: 7mm; text-align: center; font-weight: 800; color: var(--pine); }
+  .pickt td.nm { width: 24mm; font-weight: 700; color: var(--pine); }
+  .pickt td.op { width: 76mm; }
+  .pickt td.w { height: 9.6mm; }
+  .xo td { vertical-align: middle; padding: 1.2mm 2.4mm; font-size: 8.7pt; background: #fff !important; line-height: 1.35; }
+  .xo th { padding: 1.4mm 2.4mm; font-size: 8.6pt; }
+  .xo td:first-child { width: 40mm; font-weight: 700; color: var(--pine); }
+  .xo td.w { height: 9mm; }
+  .xo tr.sc td { background: var(--mist) !important; font-size: 8.1pt; color: var(--sage); height: auto; }
+
+  /* 성공 채널 해부 · 비교 */
+  .ch2 td { vertical-align: middle; padding: 1.3mm 2.5mm; font-size: 9pt; background: #fff !important; }
+  .ch2 th { padding: 1.5mm 2.5mm; font-size: 8.9pt; }
+  .ch2 td.lab { width: 30mm; line-height: 1.3; }
+  .ch2 td.lab span { display: block; font-weight: 400; font-size: 7.6pt; color: var(--sage); }
+  .ch2 td.write { height: 14mm; }
+  .ch2 td.ex { width: 66mm; }
+
+  /* 업로드 세 편 · 준비 */
+  .up3 td { vertical-align: middle; padding: 1.3mm 2.4mm; font-size: 8.9pt; background: #fff !important; line-height: 1.35; }
+  .up3 th { padding: 1.4mm 2.4mm; font-size: 8.7pt; }
+  .up3 td:first-child { width: 32mm; font-weight: 800; color: var(--pine); }
+  .up3 td.c { width: 11mm; text-align: center; }
+  .up3 td.lk { width: 62mm; }
+  .prep { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3.5mm; }
+  .prep > div { border-radius: 2.5mm; padding: 2.4mm 3.5mm; }
+  .prep > div.a { background: #fbf1d3; }
+  .prep > div.b { background: var(--pine); color: var(--pale); }
+  .prep > div.b h3 { color: #fff; }
+  .prep .check li { font-size: 9.2pt; margin-bottom: 1.4mm; }
+  .prep > div.b .check li::before { border-color: var(--pale); }
+  .prep .sub2 { display: flex; align-items: flex-end; gap: 1.5mm; font-size: 8.4pt; color: var(--sage); margin: 0.6mm 0 0; }
+  .prep .sub2 div { flex: 1; border-bottom: 1px solid var(--line); height: 5.5mm; }
 </style>
 </head>
 <body>
@@ -516,906 +671,784 @@
   <div class="cover">
     <div class="series">AI콘텐츠 크리에이터 실무 · 촬영편집</div>
     <h1>5회차 워크북<br>카테고리 A to Z ②<br>말하는 · 만드는 영상</h1>
-    <div class="sub">그리고 나의 대표작 · 2026. 12. 1 (화)</div>
-    <div class="fill"><div>이름</div><div>메인 스타일 (①~⑦)</div><div>대표작 형식</div></div>
+    <div class="sub">CapCut으로 끝까지 완성하기 · 2026. 12. 1 (화)</div>
+    <div class="fill"><div>이름</div><div>메인 스타일 (①~⑦)</div><div>고른 AI 드라마 · EP</div></div>
     <div class="today t3">
-      <div class="c"><b>대표작 1편</b><span>메인 스타일 카테고리로<br>롱폼 2~4분 · 숏폼 시리즈 3편 · AI 영상 30초~1분 중 하나<br>→ 6회차 상영작 후보</span></div>
+      <div class="c"><i>1교시</i><b>브이로그 롱폼</b><span>4회차에 찍은 하루를 끝까지<br>첫 3초 · 타이틀 · 소리 · 자막<br>→ 16:9 · 1080p 내보내기</span></div>
       <div class="p">+</div>
-      <div class="c"><b>숏폼 1편</b><span>대표작에서 센 장면을 잘라 세로 9:16<br>→ 릴스 · 쇼츠 · 틱톡 중 하나</span></div>
+      <div class="c"><i>2교시</i><b>AI 상품 릴스 15초</b><span>사진 한 장 → ChatGPT 8컷<br>→ CapCut AI 동영상 → 비트 편집<br>→ 9:16 · AI 생성 표시</span></div>
       <div class="p">+</div>
-      <div class="c"><b>브랜딩 한 장</b><span>채널 이름 · 소개 한 줄 · 썸네일 · 커버 규칙 · 시리즈 이름 · 업로드 주기</span></div>
+      <div class="c"><i>5교시</i><b>AI 드라마 2~3분</b><span>「그 빌라의 하루」 세 편 중 하나<br>편집 레이어 일곱 + 시그니처 하나<br>→ 16:9 · 크레딧</span></div>
     </div>
-    <div class="orn">오늘 남는 것 = 대표작 1 + 숏폼 1 + 채널 브랜딩 한 장 · 6회차에 트리에 불을 켤 한 편</div>
-    <div class="meta">4회차에는 ① 브이로그 ② 정보성 · 리뷰 ③ 상품 이미지 영상 ④ 공감 상황극을 A to Z로 한 번씩 돌리고, 내 콘텐츠의 메인 스타일을 정했어요. 오늘은 남은 세 카테고리 ⑤ 토크 · 인터뷰 ⑥ 라이브 · 라이브커머스 ⑦ AI 영상을 같은 방식으로 배우고, 끝까지 보게 하는 법과 채널로 묶는 법을 더해 메인 스타일로 대표작 한 편을 만듭니다. 실습은 모두 각자, 막히면 옆자리와 서로 돕기.</div>
+    <div class="orn">오늘 남는 것 = 완성 영상 세 편 + 6회차 대표작 준비 (메인 스타일 · 형식 · 기획 한 줄 · 구조 · 재료 목록)</div>
+    <div class="meta">4회차에는 ① 브이로그 ② 정보성 · 리뷰 ③ 상품 이미지 ④ 공감 상황극을 배우고 메인 스타일을 정했어요. 오늘은 CapCut 실습이 중심입니다. 오전에 브이로그와 AI 상품 릴스를 끝까지 완성하고, 오후에는 ⑤ 토크 · 인터뷰 ⑥ 라이브를 레퍼런스로 보고, ⑦ AI 영상 · AI 드라마의 만드는 과정을 배운 뒤 드라마 한 편을 편집합니다. 대표작은 6회차(12. 10)에 만들어요 — 오늘은 만드는 법과 재료 준비까지. 실습은 각자, 막히면 옆자리와 서로 돕기.</div>
   </div>
 </section>
 
-<!-- 2. 오늘의 흐름 · 메인 스타일 한 줄 · 대표작 재료 점검 -->
+<!-- 2. 오늘의 흐름 · 오늘 남는 것 · 메인 스타일 한 줄 -->
 <section class="page">
-  <div class="kicker">시작</div>
-  <h1>오늘의 흐름 · 대표작 재료 점검</h1>
-  <div class="loop">
-    <div class="st"><b>① 카테고리 카드</b><span>A 정의부터 G 체크까지 한 장에. 강사 설명 · 레퍼런스 해부를 들으며 빈칸 채우기</span></div>
-    <div class="ar">→</div>
-    <div class="st"><b>② 따라하기</b><span>그 카테고리의 CapCut 핵심 기법을 번호 순서대로 · 오늘은 01~05</span></div>
-    <div class="ar">→</div>
-    <div class="st on"><b>③ 확인 · 실습</b><span>확인 □ 체크 → 모두 완료면 다음. 실습은 각자, 막히면 옆자리와 서로 돕기</span></div>
-  </div>
-  <div class="day">
-    <div><i>1교시</i><b>⑤ 토크 · 인터뷰</b>30초 하이라이트</div>
-    <div><i>2교시</i><b>⑥ 라이브커머스</b>1분 하이라이트</div>
-    <div><i>3교시</i><b>⑦ AI 영상</b>20초 광고 초안</div>
-    <div><i>4교시</i><b>끝까지 · 채널</b>브랜딩 한 장</div>
-    <div class="on"><i>5교시</i><b>대표작 ①</b>가편집</div>
-    <div class="on"><i>6교시</i><b>대표작 ②</b>완성 · 숏폼</div>
-    <div><i>7교시</i><b>업로드</b>제작 노트</div>
+  <div class="kicker">시작 · 슬라이드 2–3</div>
+  <h1>오늘의 흐름 · 오늘 남는 것</h1>
+  <div class="day v2">
+    <div class="on"><i>1교시</i><b>브이로그 이어서</b>완성 · 내보내기<br><em>실습</em></div>
+    <div class="on"><i>2교시</i><b>AI 상품 영상</b>15초 릴스<br><em>실습</em></div>
+    <div><i>3교시</i><b>⑤ 토크 · 인터뷰 ⑥ 라이브</b>레퍼런스로 보기<br><em>설명</em></div>
+    <div><i>4교시</i><b>⑦ AI 영상 · AI 드라마</b>만드는 과정 · 편집 설계<br><em>설명</em></div>
+    <div class="on"><i>5교시</i><b>AI 드라마 편집</b>한 편 완성<br><em>실습</em></div>
+    <div><i>6교시</i><b>대표작 만드는 법</b>6회차 준비<br><em>설명</em></div>
+    <div><i>7교시</i><b>업로드 · 6회차 준비</b>링크 · 재료<br><em>정리</em></div>
   </div>
 
-  <h3 class="top">4회차 → 5회차 · 메인 스타일에서 대표작으로</h3>
+  <h3 class="top">4회차 → 5회차 → 6회차</h3>
   <div class="bridge">
-    <div class="s"><b>4회차 · 보여주는 영상</b>① 브이로그 ② 정보성 · 리뷰 ③ 상품 이미지 ④ 공감 상황극</div>
-    <div class="ar">+</div>
-    <div class="s on"><b>5회차 · 말하는 · 만드는 영상</b>⑤ 토크 · 인터뷰 ⑥ 라이브커머스 ⑦ AI 영상</div>
+    <div class="s"><b>4회차 · 보여주는 영상</b>① 브이로그 ② 정보성 · 리뷰 ③ 상품 이미지 ④ 공감 상황극 → 메인 스타일 정하기</div>
     <div class="ar">→</div>
-    <div class="s gd"><b>대표작</b>일곱 중 메인 스타일 하나로 한 편 → 6회차 (12. 10) 상영</div>
+    <div class="s on"><b>5회차 · 말하는 · 만드는 영상</b>⑤ 토크 · 인터뷰 ⑥ 라이브커머스 ⑦ AI 영상 + CapCut 실습 세 편 완성</div>
+    <div class="ar">→</div>
+    <div class="s gd"><b>6회차 · 대표작 (12. 10)</b>메인 스타일로 한 편 만들기 — 재료는 오늘 끝에 정해서 챙겨 오기</div>
   </div>
+
+  <h3 class="top">따라하기 여섯 <span class="opt">슬라이드 화면과 내 화면이 같아지면 확인 □ · 막히면 옆자리와 서로 돕기</span></h3>
+  <div class="fu">
+    <div><i>01 · 1교시</i><b>브이로그 완성 다듬기</b>첫 3초 · 타이틀 · 전환 · 소리 · 자막</div>
+    <div><i>02 · 2교시</i><b>비트에 맞춰 8컷</b>박자 · 스피드 램프 · 한 톤 · 엔딩</div>
+    <div><i>03 · 5교시</i><b>가편집</b>이야기 먼저 · 키프레임</div>
+    <div><i>04 · 5교시</i><b>J컷 · L컷</b>내레이션 먼저 · 얼굴 없는 대사</div>
+    <div><i>05 · 5교시</i><b>소리 두 겹</b>앰비언스 · 음악 큐 · 무음</div>
+    <div><i>06 · 5교시</i><b>색 · 타이틀 · 엔딩</b>두 톤 · 시리즈 타이틀 · 크레딧</div>
+  </div>
+
+  <h3 class="top">오늘 남는 것 <span class="opt">내보내면 □ · 올리면 □ · 7교시에 링크를 마지막 쪽에</span></h3>
+  <table class="out3">
+    <tr><th>완성 영상</th><th>형식 · 완성 기준</th><th style="text-align:center">내보냄</th><th style="text-align:center">올림</th></tr>
+    <tr><td>① 브이로그 롱폼</td><td>16:9 · 1080p · 첫 3초 훅 · 네 구간 · 소리 · 자막</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>② AI 상품 릴스</td><td>9:16 · 15초 · 8컷이 박자 위 · 한 톤 · 엔딩 카드 · AI 생성 표시</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>③ AI 드라마</td><td>16:9 · 2~3분 · 편집 레이어 일곱 + 시그니처 하나 · 크레딧</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
+    <tr class="pre"><td>+ 6회차 대표작 준비</td><td colspan="3">메인 스타일 · 형식 · 기획 한 줄 · 구조 (카드 C) · 재료 목록 → 6교시 · 7교시 쪽</td></tr>
+  </table>
 
   <div class="box gold" style="padding:3mm 4.5mm;margin-bottom:3.5mm">
-    <h3 class="top" style="margin-bottom:1mm">내 메인 스타일 한 줄 <span class="opt">4회차 마지막 쪽에서 정한 것 · 오늘 배우는 것이 더 맞으면 바꿔도 OK · 정하는 건 5교시 전까지</span></h3>
-    <p class="one">"제 메인 스타일은 <span class="blank" style="min-width:8mm"></span>번 <span class="blank" style="min-width:28mm"></span>이고, 대표작은 <span class="blank" style="min-width:22mm"></span>에 올릴 <span class="blank" style="min-width:34mm"></span>입니다."</p>
-    <p style="margin:0;font-size:9.2pt;color:var(--sage)">5교시 전에 바꿨다면 → <span class="blank" style="min-width:60mm"></span> &nbsp;바꾼 이유 <span class="blank" style="min-width:52mm"></span></p>
+    <h3 class="top" style="margin-bottom:1mm">내 메인 스타일 한 줄 <span class="opt">4회차 마지막 쪽에서 정한 것 · 오늘 ⑤ ⑥ ⑦을 보고 더 맞는 게 있으면 바꿔도 OK · 6교시에 다시 확인</span></h3>
+    <p class="one">"제 메인 스타일은 <span class="blank" style="min-width:8mm"></span>번 <span class="blank" style="min-width:30mm"></span>이고, 6회차 대표작은 <span class="blank" style="min-width:24mm"></span>에 올릴 <span class="blank" style="min-width:36mm"></span>입니다."</p>
+    <p style="margin:0;font-size:9.2pt;color:var(--sage)">오늘 바꿨다면 → <span class="blank" style="min-width:60mm"></span> &nbsp;바꾼 이유 <span class="blank" style="min-width:56mm"></span></p>
   </div>
-
-  <h3 class="top">대표작 재료 점검 <span class="opt">무엇으로 만들지 미리 보기 · 있는 것에 체크하고 무엇이 어디에 있는지 메모</span></h3>
-  <table class="mat">
-    <tr><th>#</th><th>재료</th><th>할 일</th><th style="text-align:center">있음</th><th>메모 (무엇 · 어디에 · 몇 개)</th></tr>
-    <tr><td>1</td><td class="nm">찍어 온 소스</td><td>준비해 온 사람은 노트북에 폴더 하나로 옮기기</td><td class="hv"><span class="cb"></span></td><td class="write"></td></tr>
-    <tr><td>2</td><td class="nm">4회차 결과물</td><td>브이로그 · 상품 이미지 · 상황극 프로젝트를 다시 열어 다듬기</td><td class="hv"><span class="cb"></span></td><td class="write"></td></tr>
-    <tr><td>3</td><td class="nm">오늘 실습 결과물</td><td>토크 하이라이트 · 라이브 하이라이트 · AI 광고 초안 <span class="opt">(오늘 채워짐)</span></td><td class="hv"><span class="cb"></span></td><td class="write"></td></tr>
-    <tr><td>4</td><td class="nm">AI 컷</td><td>⑦ AI 영상 마스터 프롬프트로 부족한 장면 만들기</td><td class="hv"><span class="cb"></span></td><td class="write"></td></tr>
-  </table>
-  <div class="box dark" style="margin:0;padding:2.6mm 4.5mm">
-    <p style="margin:0;font-size:9.4pt"><strong>재료 폴더 하나 = 대표작 프로젝트 하나.</strong> 폴더 이름 <span style="color:var(--pale)">"5회차_대표작_내이름"</span> · 가져온 뒤에는 원본 파일을 옮기거나 이름을 바꾸지 않기 (미디어 없음 방지) · 재료가 모자라면 5 · 6교시에 4회차 소스 · 오늘 실습 결과물 · AI 컷으로 보충</p>
+  <div class="box dark" style="margin:0;padding:2.8mm 4.5mm">
+    <p style="margin:0;font-size:9.6pt"><strong>오늘의 원칙 · 새로 찍기보다 끝까지 완성하기.</strong> 내보내기 버튼까지 누르는 날이에요. 완성한 세 편이 6회차 대표작의 연습이자 재료가 됩니다. 완벽보다 완성.</p>
   </div>
 </section>
 
-<!-- 3. 카테고리 카드 ⑤ 토크 · 인터뷰 -->
+<!-- 3. 1교시 · 브이로그 이어서 -->
 <section class="page">
-  <div class="kicker">1교시 · 카테고리 카드 ⑤</div>
-  <div class="cchd">
+  <div class="kicker">1교시 · 브이로그 이어서 · 실습 · 슬라이드 5–7</div>
+  <h1>브이로그 이어서 · 끝까지 완성</h1>
+  <h3 class="top">지난 시간 어디까지? <span class="opt">4회차에 한 것에 체크 · 체크가 끊긴 곳부터 시작 · 다 했으면 아래 도전</span></h3>
+  <table class="prog">
+    <tr><th>#</th><th style="width:30mm">단계</th><th>기준</th><th style="width:12mm;text-align:center">했음</th><th style="width:46mm">메모 (남은 것)</th></tr>
+    <tr><td>1</td><td class="nm">가편집</td><td>인트로 · 흐름 · 하이라이트 · 아웃트로 네 구간 <span class="opt">(4회차 따라하기 07)</span></td><td class="c"><span class="cb"></span></td><td class="w"></td></tr>
+    <tr><td>2</td><td class="nm">L컷 · B롤</td><td>말은 이어지고 화면만 B롤 <span class="opt">(4회차 따라하기 01)</span></td><td class="c"><span class="cb"></span></td><td class="w"></td></tr>
+    <tr><td>3</td><td class="nm">음악 · 덕킹</td><td>말할 때만 음악이 내려감 <span class="opt">(4회차 따라하기 02)</span></td><td class="c"><span class="cb"></span></td><td class="w"></td></tr>
+    <tr><td>4</td><td class="nm">자막 · 타이틀</td><td>자동 캡션 + 강조 하나 · 첫 화면 타이틀</td><td class="c"><span class="cb"></span></td><td class="w"></td></tr>
+    <tr><td>5</td><td class="nm">썸네일 · 내보내기</td><td>썸네일 3안 · 16:9 1080p 내보내기</td><td class="c"><span class="cb"></span></td><td class="w"></td></tr>
+  </table>
+
+  <div class="cyc">
+    <div class="hd"><span class="no">01</span><h3>브이로그 완성 다듬기<span class="why">이미 붙여 둔 브이로그에 다섯 겹 · 새로 찍지 않고 있는 것으로 끝내기</span></h3><span class="tag">따라하기 01 / 6</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>하이라이트 한 컷(1~2초)을 맨 앞으로 복사 → <strong>첫 3초 훅</strong></li>
+        <li>타이틀 텍스트 + 등장 애니메이션 하나 (날짜 · 장소 한 줄)</li>
+        <li>구간이 바뀌는 곳만 전환 하나씩 (종류는 두 가지까지)</li>
+        <li>목소리 0dB · 음악 −18dB, 말하는 구간은 덕킹 · 파형 확인</li>
+        <li>자동 캡션 → 오타 고치기 → 강조 단어 하나에만 색</li>
+      </ol>
+      <div class="aside gold"><b>내 첫 3초</b>맨 앞에 둔 장면 <span class="blank" style="min-width:30mm"></span><br><b style="margin-top:1.2mm">내 타이틀 한 줄</b><span class="blank" style="min-width:52mm"></span><br><b style="margin-top:1.2mm">전환 두 가지</b>① <span class="blank" style="min-width:18mm"></span> ② <span class="blank" style="min-width:18mm"></span></div>
+    </div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>첫 3초 훅 · 타이틀 · 전환 2종 이하 · 소리 레벨 · 자막</span><span class="done">모두 완료 <span class="cb"></span></span></div>
+  </div>
+
+  <div class="box gold" style="padding:3mm 4mm">
+    <h3 class="top">꼭 넣을 것 여섯 <span class="opt">모두 체크되면 내보내기 · 그다음 도전</span></h3>
+    <div class="must">
+      <div><span class="cb"></span><b>첫 3초 훅</b>하이라이트 먼저</div>
+      <div><span class="cb"></span><b>네 구간</b>인트로 · 흐름 · 하이라이트 · 아웃트로</div>
+      <div><span class="cb"></span><b>L컷 · B롤</b>말 위에 화면</div>
+      <div><span class="cb"></span><b>소리</b>목소리 0dB · 음악 −18dB</div>
+      <div><span class="cb"></span><b>자막 · 타이틀</b>강조는 하나만</div>
+      <div><span class="cb"></span><b>내보내기</b>16:9 · 1080p · 폰으로 확인</div>
+    </div>
+    <div class="must ch" style="margin:0;grid-template-columns:1fr 1fr">
+      <div><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>+ 도전 · 9:16 숏폼 하나 더</b>프로젝트 복사 → 비율 바꾸기 → 인물을 가운데로</div>
+      <div><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>+ 도전 · 썸네일 3안</b>옆자리 1초 테스트로 하나 고르기</div>
+    </div>
+  </div>
+
+  <div class="box line" style="margin:0;padding:2.6mm 4mm">
+    <h3 class="top" style="margin-bottom:1mm">내보내기 기록 <span class="opt">오늘의 첫 번째 완성작</span></h3>
+    <div class="exp">
+      <span><b>파일명</b> <span class="blank" style="min-width:56mm"></span></span>
+      <span><b>길이</b> <span class="blank" style="min-width:12mm"></span>분 <span class="blank" style="min-width:10mm"></span>초</span>
+      <span><span class="cb"></span>16:9 · 1080p</span>
+      <span><span class="cb"></span>폰에서 소리 켜고 끝까지 봄</span>
+      <span><b>(도전) 숏폼 파일명</b> <span class="blank" style="min-width:50mm"></span></span>
+      <span><b>다시 보며 고칠 곳 하나</b> <span class="blank" style="min-width:48mm"></span></span>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 2교시 · AI 상품 영상 ① 정보 · 8컷 -->
+<section class="page">
+  <div class="kicker">2교시 · AI 상품 영상 · 실습 · 슬라이드 9</div>
+  <h1>AI 상품 영상 · 사진 한 장에서 릴스까지</h1>
+  <div class="mk v2">
+    <div><i>1</i><span class="cb"></span><b>사진 한 장</b>밝은 창가 · 정면 · 배경 단순 · 라벨이 또렷하게</div>
+    <div><i>2</i><span class="cb"></span><b>ChatGPT</b>4회차 상품 영상 프롬프트 → 컷 리스트 → 이미지 8장</div>
+    <div><i>3</i><span class="cb"></span><b>CapCut AI 동영상</b>이미지 + 영상 프롬프트 → 5초 클립</div>
+    <div><i>4</i><span class="cb"></span><b>편집</b>따라하기 02: 비트 · 램프 · 톤 · 엔딩</div>
+    <div class="e"><i>5</i><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>릴스</b>9:16 · 15초 · AI 생성 표시</div>
+  </div>
+  <p class="muted" style="margin:0 0 3mm">AI 클립 8개는 재료일 뿐 — 박자와 속도가 붙어야 광고가 된다. 4회차에 이미지를 만들어 둔 사람은 3번부터.</p>
+
+  <h3 class="top">상품 정보 네 줄 <span class="opt">4회차 상품 영상 프롬프트 맨 아래 [내 정보] 네 줄 · 여기 먼저 쓰고 옮겨 붙이기</span></h3>
+  <table class="sheet info4" style="margin-bottom:2mm">
+    <tr><td class="lab">상품 이름<span>예: 수제 딸기잼</span></td><td class="write"></td></tr>
+    <tr><td class="lab">어디에 올리나 · 누구에게<span>예: 내 가게 인스타 릴스 / 30대 주부</span></td><td class="write"></td></tr>
+    <tr><td class="lab">원하는 분위기<span>예: 따뜻하고 깔끔하게 / 잘 모르겠음</span></td><td class="write"></td></tr>
+    <tr><td class="lab">꼭 보여 주고 싶은 것<span>예: 딸기 알갱이, 병을 여는 순간</span></td><td class="write"></td></tr>
+  </table>
+  <p style="margin:0 0 3mm;font-size:9pt">고른 콘셉트 <span class="cb"></span>① 깔끔한 스튜디오 &nbsp;<span class="cb"></span>② 자연 · 생활 공간 &nbsp;<span class="cb"></span>③ 과감한 연출 &nbsp;· 이름 <span class="blank" style="min-width:36mm"></span></p>
+
+  <h3 class="top">8컷 표 <span class="opt">ChatGPT 컷 리스트를 옮겨 적고, 이미지 · 영상이 나올 때마다 체크 · 블록은 컷 리스트대로 고쳐 써도 OK</span></h3>
+  <table class="cut8">
+    <tr><th style="width:9mm;text-align:center">번호</th><th style="width:25mm">블록</th><th>장면 (한 줄)</th><th style="width:15mm;text-align:center">이미지 OK</th><th style="width:15mm;text-align:center">영상 OK</th><th style="width:14mm;text-align:right">길이</th></tr>
+    <tr><td class="no">1</td><td class="blk" rowspan="2">훅<span>움직임이 큰 장면 · 붓기 · 물방울</span></td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">2</td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">3</td><td class="blk" rowspan="2">디테일<span>질감 · 재료 · 라벨 매크로</span></td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">4</td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">5</td><td class="blk" rowspan="2">쓰는 장면<span>손으로 들기 · 여는 순간</span></td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">6</td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">7</td><td class="blk">히어로<span>정면 · 가장 예쁜 빛</span></td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td class="no">8</td><td class="blk">엔딩<span>한쪽에 글자 자리</span></td><td></td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td class="sec">초</td></tr>
+    <tr><td colspan="5" style="text-align:right;font-weight:700;color:var(--pine);background:var(--mist) !important">합계 (15초 안팎)</td><td class="sec" style="background:var(--mist) !important">초</td></tr>
+  </table>
+  <p class="muted" style="margin:-2mm 0 0">상품이 원본과 달라진 컷은 바로 "다시". 영상이 안 되는 컷은 이미지 + 키프레임 줌(100% → 110%)으로 대신하고 영상 OK 칸에 "키"라고 적기.</p>
+</section>
+
+<!-- 5. 2교시 · AI 상품 영상 ② 생성 · 편집 · 점검 -->
+<section class="page">
+  <div class="kicker">2교시 · AI 상품 영상 · 생성 · 편집 · 슬라이드 10–12</div>
+  <h1>CapCut AI 동영상 · 비트에 맞춰 15초</h1>
+  <h3 class="top">CapCut AI 동영상 · 이미지를 움직이기 <span class="opt">생성은 기다리는 동안, 편집은 먼저 온 클립부터</span></h3>
+  <table class="run" style="margin-bottom:1.5mm">
+    <tr><th>#</th><th>단계</th><th>요령</th><th style="text-align:center">체크</th></tr>
+    <tr><td>1</td><td>이미지 넣기</td><td>AI 동영상 (이미지 → 영상)에 컷 이미지 한 장</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>2</td><td>프롬프트</td><td>ChatGPT가 써 준 영상 프롬프트 붙여 넣기 (영어)</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>3</td><td>움직임은 하나</td><td>카메라 <b>또는</b> 액체 · 물방울 하나만 — 여러 개면 상품이 녹는다</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>4</td><td>2~3번 만들기</td><td>상품 모양 · 라벨이 바뀐 클립은 버리기</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>5</td><td>안 되면</td><td>이미지 + 키프레임 줌 (100% → 110%)으로 대신</td><td class="c"><span class="cb"></span></td></tr>
+  </table>
+  <p class="muted" style="margin:0 0 3.5mm">메뉴 이름 · 무료 횟수 · 대기 시간은 버전 · 시기마다 다를 수 있어요. 오늘 화면에서 확인한 것 <span class="blank" style="min-width:70mm"></span></p>
+
+  <div class="cyc">
+    <div class="hd"><span class="no">02</span><h3>비트에 맞춰 8컷 → 15초 릴스<span class="why">컷이 박자 위에서 바뀌면 AI 클립이 광고가 된다 · 4회차 상품 이미지 영상의 응용</span></h3><span class="tag">따라하기 02 / 6</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>9:16 프로젝트 → 음악 먼저 깔고 박자 표시(비트) 켜기</li>
+        <li>AI 클립 8개를 컷 리스트 순서대로, 컷이 박자 위에서 바뀌게</li>
+        <li>훅 컷 하나에 곡선 속도 (빠르게 → 느리게 → 빠르게)</li>
+        <li>조정 하나로 밝기 · 색온도 맞추고 전체에 적용 (한 톤)</li>
+        <li>엔딩 카드: 상품명 · 한 줄 · 어디서 → 15초 내보내기</li>
+      </ol>
+      <div class="aside gold"><b>엔딩 카드</b>상품명 <span class="blank" style="min-width:36mm"></span><br>한 줄 <span class="blank" style="min-width:40mm"></span><br>어디서 <span class="blank" style="min-width:36mm"></span><br><b style="margin-top:1.2mm">스피드 램프 넣은 컷</b><span class="blank" style="min-width:12mm"></span>번 컷</div>
+    </div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>컷이 박자 위 · 훅 컷 스피드 램프 · 한 톤 · 엔딩 카드</span><span class="done">모두 완료 <span class="cb"></span></span></div>
+  </div>
+
+  <h3 class="top">올리기 전 점검 <span class="opt">하나라도 아니면 그 컷을 바꾸거나 빼기</span></h3>
+  <div class="rule2" style="margin-bottom:3mm">
+    <div class="ok1"><b class="h">상품 · 첫 1초</b>
+      <ul class="check" style="font-size:8.9pt;margin:0">
+        <li>상품이 실물과 같은가 (모양 · 색 · 라벨 · 크기 과장 X)</li>
+        <li>첫 1초에 상품과 움직임이 보이나</li>
+        <li>컷이 박자 위에서 바뀌나 · 한 색 톤인가</li>
+      </ul>
+    </div>
+    <div class="no1"><b class="h">표시 · 지킬 것</b>
+      <ul class="check" style="font-size:8.9pt;margin:0">
+        <li>올릴 때 플랫폼의 AI 생성 표시 켜기</li>
+        <li>내 상품 (또는 연습용 소지품)으로만 · 남의 브랜드 X</li>
+        <li>음원은 이용 조건 확인 (릴스는 앱 안 음원)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box line" style="margin:0;padding:2.6mm 4mm">
+    <h3 class="top" style="margin-bottom:1mm">내보내기 기록 <span class="opt">오늘의 두 번째 완성작 — 오후 AI 드라마는 이 방법을 이야기로 늘린 것</span></h3>
+    <div class="exp">
+      <span><b>파일명</b> <span class="blank" style="min-width:56mm"></span></span>
+      <span><b>길이</b> <span class="blank" style="min-width:12mm"></span>초</span>
+      <span><span class="cb"></span>9:16</span>
+      <span><span class="cb"></span>폰에서 확인</span>
+      <span><b>영상으로 쓴 컷</b> <span class="blank" style="min-width:10mm"></span>개 · <b>키프레임으로 쓴 컷</b> <span class="blank" style="min-width:10mm"></span>개</span>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 3교시 · 카테고리 카드 ⑤ + 레퍼런스 해부 -->
+<section class="page">
+  <div class="kicker">3교시 · ⑤ 토크 · 인터뷰 · 설명 · 슬라이드 15–19</div>
+  <div class="cchd sm">
     <span class="big">⑤</span>
     <div><h1>토크 · 인터뷰</h1><div class="tags"><span>유튜브 롱폼 5~30분</span><span>숏폼 20~40초 · 센 한 문장</span><span class="g">사람을 보러 오는 영상</span></div></div>
   </div>
-  <div class="cc">
+  <div class="cc cmp">
     <div class="L">A<small>정의</small></div>
-    <div class="R">
-      <p class="def">사람을 보러 오는 영상 — 말이 내용이 된다</p>
-      <p class="kinds"><b style="color:var(--pine)">1인 토크</b> (카메라를 보고 내 이야기 · 노하우) · <b style="color:var(--pine)">인터뷰</b> (질문하고 듣기 · 사장님 · 고객 · 전문가) · <b style="color:var(--pine)">대담 · 팟캐스트</b> (두 사람이 주고받기 · 오디오 중심도 OK). 강사 진로 · 자기소개 포트폴리오 · 가게 사장 · 고객 인터뷰. 얼굴이 부담이면 손 · 뒷모습 · 화면 + 목소리로.</p>
-      <div class="spec"><span><b>롱폼</b>5~30분 (대담은 더 길게) · 소개 → 질문 → 이야기 → 한마디</span><span><b>숏폼</b>20~40초 · 인용 자막 + 표정 클로즈업</span></div>
-    </div>
-    <div class="L">B<small>레퍼런스</small></div>
-    <div class="R">
-      <div class="ref">
-        <div>
-          <div class="hd">강사가 고른 레퍼런스 <span class="opt">· 수업에서 함께 보고 다음 쪽 레퍼런스 해부에 채우기</span></div>
-          <div class="wl">① 제목 · 채널<div></div></div>
-          <div class="wl">② 제목 · 채널<div></div></div>
-          <div class="wl">내 토크 · 인터뷰에 가져올 것 1개<div></div></div>
-        </div>
-        <div class="look"><b>보면서 찾을 것</b>① 처음 30초에 이 사람이 누구인지 알게 되나<br>② 질문은 몇 초, 답은 몇 초?<br>③ 같은 화면이 몇 초마다 바뀌나 (카메라 · B롤)<br>④ 가장 센 한마디는 어디에?</div>
-      </div>
-    </div>
+    <div class="R"><b style="color:var(--pine)">토크의 내용 = 사람.</b> 1인 토크 (카메라를 보고 내 이야기 · 노하우) · 인터뷰 (질문하고 듣기 · 사장님 · 고객 · 전문가) · 대담 · 팟캐스트 (두 사람이 주고받기 · 오디오 중심도 OK)</div>
     <div class="L">C<small>구조</small></div>
     <div class="R">
-      <div class="bartop"><b>누구인지 → 질문 1 · 2 · 3 → 센 한마디</b><span>3분 인터뷰 예: 15초 · 45초 · 60초 · 45초 · 15초</span></div>
-      <div class="bar">
-        <div class="c1" style="flex:0.9"><b>누구인지</b>이름 · 하는 일<br>오늘 이야기 한 줄</div>
-        <div class="c2" style="flex:1.4"><b>질문 1</b>시작 계기<br>처음의 기억</div>
-        <div class="c3" style="flex:1.7"><b>질문 2</b>가장 힘들었던 순간<br>어떻게 넘었나</div>
-        <div class="c5" style="flex:1.4"><b>질문 3</b>지금 · 노하우<br>보는 사람에게 팁</div>
-        <div class="c4" style="flex:0.9"><b>한마디</b>가장 센 문장<br>다음 이야기 예고</div>
+      <div class="bar sm" style="margin:0">
+        <div class="c1" style="flex:0.9"><b>누구인지</b>이름 · 하는 일</div>
+        <div class="c2" style="flex:1.3"><b>질문 1</b>시작 계기 · 처음</div>
+        <div class="c3" style="flex:1.6"><b>질문 2</b>가장 힘들었던 순간</div>
+        <div class="c5" style="flex:1.3"><b>질문 3</b>지금 · 노하우 · 팁</div>
+        <div class="c4" style="flex:0.9"><b>한마디</b>가장 센 문장</div>
       </div>
-      <p class="muted" style="margin:0.5mm 0 0"><b style="color:var(--pine)">1인 토크</b> = 키워드 메모 5줄 (대본 통째로 읽기 X) · <b style="color:var(--pine)">인터뷰</b> = 열린 질문 5 + 꼬리 질문. 꼬리 질문이 진짜 이야기를 끌어낸다.</p>
+      <span style="font-size:8pt;color:var(--sage)">3분 인터뷰 예: 15초 · 45초 · 60초 · 45초 · 15초 · 좋은 인터뷰는 좋은 질문에서, 꼬리 질문이 진짜 이야기를 끌어낸다</span>
     </div>
     <div class="L">D<small>촬영</small></div>
-    <div class="R">
-      <ul class="dl two">
-        <li><b>눈높이 · 삼분할</b> · 카메라를 눈높이에, 얼굴은 위 1/3 선에</li>
-        <li><b>시선</b> · 1인 토크는 렌즈, 인터뷰는 진행자 쪽 (렌즈 옆)</li>
-        <li><b>두 카메라</b> · 폰 한 대는 와이드 (상반신), 한 대는 클로즈업 (얼굴)</li>
-        <li><b>소리</b> · 조용한 곳 · 폰 · 핀마이크는 입에서 한 뼘 · 박수 한 번 (싱크)</li>
-        <li><b>빛 · 배경</b> · 창을 얼굴 앞쪽에 · 배경 정리 + 의미 있는 소품 하나</li>
-        <li style="color:var(--sage)">화면이 흔들려도 보지만, 소리가 나쁘면 끕니다</li>
-      </ul>
-    </div>
+    <div class="R">눈높이 · 시선 (토크는 렌즈, 인터뷰는 진행자 쪽) · 두 카메라 (와이드 + 클로즈업) · 마이크는 입에서 한 뼘 — 화면이 흔들려도 보지만, 소리가 나쁘면 끈다</div>
     <div class="L e">E<small>편집</small></div>
-    <div class="R">
-      <div class="ed">
-        <div><b>군말 · 공백 지우기</b>"음, 어" · 긴 침묵을 지우면 1.5배 빨라진 느낌. 자동 캡션 → 군말 찾기 (3회차 연결)<br><em>따라하기 01</em></div>
-        <div><b>두 카메라 컷</b>와이드 · 클로즈업을 위아래 트랙에, 말하는 사람 · 감정에 따라 바꾸기<br><em>따라하기 02</em></div>
-        <div><b>센 문장 강조</b>강조 자막 + 천천히 줌인 + 그 말 위에 B롤 (L컷, 4회차 따라하기 01)</div>
-      </div>
-      <p class="muted" style="margin:1mm 0 0">다 지우지 말기: 생각하는 한 박자는 진짜처럼 보이게 남겨 두기.</p>
-    </div>
+    <div class="R"><b style="color:var(--pine)">군말 · 공백 지우기</b> (자동 캡션 → 군말 찾기, 생각하는 한 박자는 남기기) · <b style="color:var(--pine)">두 카메라 컷</b> (위아래 트랙, 말하는 사람 · 감정에 따라) · <b style="color:var(--pine)">센 문장 강조</b> (강조 자막 + 천천히 줌인 + 그 말 위에 B롤 = L컷)</div>
     <div class="L">F<small>발행</small></div>
-    <div class="R">
-      <div class="fpub">
-        <div class="lo"><b>롱폼</b>제목: 사람 + 인용 한 문장 ("15년 차 미용사가 말하는 '다듬기만요'의 진실") · 썸네일: 표정 클로즈업 + 인용 3~5단어 · 챕터: 질문 = 챕터 (00:00 소개 / 01:10 시작 계기 …)</div>
-        <div class="sh"><b>숏폼 · 동의</b>센 문장 하나 = 숏폼 하나, 첫 1초에 그 문장 · 롱폼 인터뷰 하나에서 숏폼 세 개 · <strong>출연자 동의</strong>, 이름 · 숫자 · 사실 확인</div>
-      </div>
-    </div>
+    <div class="R">인용 제목 · 표정 클로즈업 썸네일 · 질문 = 챕터 · 센 문장 하나 = 숏폼 하나 · 출연자 동의</div>
     <div class="L last">G<small>체크</small></div>
-    <div class="R last">
-      <ul class="check gck">
-        <li>첫 30초에 이 사람이 누구인지</li>
-        <li>소리가 깨끗함 (파형 · 폰으로 확인)</li>
-        <li>같은 화면이 1분 넘게 가지 않음</li>
-        <li>출연자 동의</li>
-        <li>이름 · 숫자 · 사실 확인</li>
-      </ul>
-    </div>
+    <div class="R last"><div class="gline"><span><span class="cb"></span>첫 30초에 이 사람이 누구인지</span><span><span class="cb"></span>소리가 깨끗함</span><span><span class="cb"></span>같은 화면이 1분 넘게 가지 않음</span><span><span class="cb"></span>출연자 동의</span><span><span class="cb"></span>이름 · 숫자 · 사실 확인</span></div></div>
   </div>
-  <p class="ccfoot"><b>내 토크 · 인터뷰 한 줄 메모</b> 가장 센 한마디가 될 문장 <span class="blank" style="min-width:104mm"></span></p>
-</section>
 
-<!-- 3-2. 레퍼런스 해부 ⑤ (강사가 수업에서 채움) -->
-<section class="page">
-  <div class="kicker">1교시 · ⑤ 토크 · 인터뷰 · B 레퍼런스</div>
-  <h1>레퍼런스 해부 · 토크 · 인터뷰</h1>
-  <div class="lookbar"><b>보면서 찾을 것</b><span>① 처음 30초에 이 사람이 누구인지 알게 되나</span><span>② 질문은 몇 초, 답은 몇 초?</span><span>③ 같은 화면이 몇 초마다 바뀌나</span><span>④ 가장 센 한마디는 어디에?</span></div>
-  <p class="note" style="margin:-1mm 0 2.5mm">강사가 고른 영상을 함께 보며 채우는 칸이에요. <b>제목 · 링크는 화면에 띄운 것을 받아 적고</b>, 시간 · 장면은 멈춰 가며 같이 적기.</p>
-  <div class="rf rfb">
-    <div class="top"><span class="no">1</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>1인 토크</span><span><span class="cb"></span>인터뷰</span><span><span class="cb"></span>대담 · 팟캐스트</span><span><span class="cb"></span>롱폼 <span class="cb"></span>숏폼 · 길이 <span class="blank" style="min-width:14mm"></span></span></div>
-    </div></div>
-    <table class="rtl bl"><tr><th>시간</th><th>장면</th><th>무엇을 배울까 <span style="font-weight:400">(A~G)</span></th></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr></table>
-    <div class="tlh">타임라인에 구간을 그려 보기 <span class="opt">(몇 초에 무엇이)</span></div><div class="tl"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="tlx"><span>0초</span><span>끝</span></div>
-    <div class="four ans"><div><b>① 누구인지</b>처음 30초에 알게 되나 · 몇 초에<div class="ln"></div></div><div><b>② 질문 · 답</b>질문 몇 개 · 답은 몇 초<div class="ln"></div></div><div><b>③ 화면 바뀜</b>컷이 몇 초마다 (카메라 · B롤)<div class="ln"></div></div><div><b>④ 센 한마디</b>어디에 · 무슨 말<div class="ln"></div></div></div>
-    
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
-  </div>
+  <h3 style="margin-top:4mm">B · 레퍼런스 해부 <span class="opt">강사 화면을 함께 보며 채우기 · 멈춰 가며 시간도 같이 적기</span></h3>
   <div class="rf rfb" style="margin:0">
-    <div class="top"><span class="no">2</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>1인 토크</span><span><span class="cb"></span>인터뷰</span><span><span class="cb"></span>대담 · 팟캐스트</span><span><span class="cb"></span>롱폼 <span class="cb"></span>숏폼 · 길이 <span class="blank" style="min-width:14mm"></span></span></div>
+    <div class="top"><span class="no">⑤</span><div style="flex:1">
+      <div class="chan1">뜬뜬 DdeunDdeun · 핑계고<span class="url">youtube.com/@ddeunddeun</span></div>
+      <div class="wl"><b style="color:var(--pine);font-size:9pt">본 영상 제목</b><div></div>길이<div style="flex:0.25"></div></div>
+      <div class="kind"><span><span class="cb"></span>1인 토크</span><span><span class="cb"></span>인터뷰</span><span><span class="cb"></span>대담 · 팟캐스트</span><span>출연 <span class="blank" style="min-width:8mm"></span>명</span></div>
     </div></div>
-    <table class="rtl bl"><tr><th>시간</th><th>장면</th><th>무엇을 배울까 <span style="font-weight:400">(A~G)</span></th></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr></table>
-    <div class="tlh">타임라인에 구간을 그려 보기 <span class="opt">(몇 초에 무엇이)</span></div><div class="tl"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="tlx"><span>0초</span><span>끝</span></div>
-    <div class="four ans"><div><b>① 누구인지</b>처음 30초에 알게 되나 · 몇 초에<div class="ln"></div></div><div><b>② 질문 · 답</b>질문 몇 개 · 답은 몇 초<div class="ln"></div></div><div><b>③ 화면 바뀜</b>컷이 몇 초마다 (카메라 · B롤)<div class="ln"></div></div><div><b>④ 센 한마디</b>어디에 · 무슨 말<div class="ln"></div></div></div>
-    
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
-  </div>
-
-</section>
-
-<!-- 4. ⑤ 질문지 · 키워드 메모 · 세팅 체크 -->
-<section class="page">
-  <div class="kicker">1교시 · ⑤ 토크 · 인터뷰 · C 기획 · D 촬영</div>
-  <h1>질문지 · 키워드 메모 · 세팅 체크</h1>
-  <p class="lead" style="margin-bottom:2mm;font-size:10.2pt">실습은 둘 중 하나. 고른 쪽의 표만 채우면 돼요. 나머지 표는 대표작이 토크 · 인터뷰일 때 다시 쓰기.</p>
-  <div class="pick2">
-    <div><span class="cb"></span><b>A · 셀프 토크 1분</b> &nbsp;"제 메인 스타일과 이유" · 카메라(렌즈)를 보고 혼자 · 키워드 메모 5줄</div>
-    <div><span class="cb"></span><b>B · 옆자리 인터뷰 3분</b> &nbsp;서로 묻고 답하기 · 열린 질문 5 + 꼬리 질문 · 찍기 전에 동의</div>
-  </div>
-
-  <h3 class="top">A · 1인 토크 키워드 메모 5줄 <span class="opt">문장이 아니라 한두 단어 · 대본을 통째로 읽으면 눈이 종이로 가요</span></h3>
-  <table class="qs" style="margin-bottom:3mm">
-    <tr><th style="width:8mm">#</th><th style="width:27mm">구조</th><th>키워드 (한두 단어)</th><th style="width:52mm">보여 줄 것 (B롤 · 손 · 화면)</th></tr>
-    <tr><td class="n">1</td><td class="lab2">누구인지<span>이름 · 하는 일</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">2</td><td class="lab2">시작 계기<span>왜 이 스타일?</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">3</td><td class="lab2">힘들었던 순간<span>또는 잘 되던 순간</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">4</td><td class="lab2">지금 · 노하우<span>보는 사람에게 팁</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">5</td><td class="lab2">센 한마디<span>마지막 문장</span></td><td class="w"></td><td class="w"></td></tr>
-  </table>
-
-  <h3 class="top">B · 인터뷰 질문지 · 열린 질문 5 + 꼬리 질문 <span class="opt">"예 · 아니요"로 끝나지 않게 · 꼬리 질문은 답을 듣고 바로</span></h3>
-  <div class="oq">
-    <div class="x"><b>닫힌 질문</b> "힘드셨어요?" → "네." 하고 끝</div>
-    <div class="o"><b>열린 질문</b> "가장 힘들었던 날은 어땠어요?" · 꼬리: "그때 뭐가 제일 떠올랐어요?" "예를 들면요?"</div>
-  </div>
-  <table class="qs" style="margin-bottom:3mm">
-    <tr><th style="width:8mm">#</th><th style="width:27mm">구조</th><th>열린 질문</th><th style="width:52mm">꼬리 질문 (답을 듣고)</th></tr>
-    <tr><td class="n">1</td><td class="lab2">누구인지<span>소개 부탁</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">2</td><td class="lab2">질문 1<span>시작 계기 · 처음</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">3</td><td class="lab2">질문 2<span>힘들었던 순간</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">4</td><td class="lab2">질문 3<span>지금 · 노하우 · 팁</span></td><td class="w"></td><td class="w"></td></tr>
-    <tr><td class="n">5</td><td class="lab2">한마디<span>"한 문장으로 하면?"</span></td><td class="w"></td><td class="w"></td></tr>
-  </table>
-
-  <div class="box" style="padding:2.6mm 4mm;margin:0">
-    <h3 class="top" style="margin-bottom:1mm">세팅 체크 <span class="opt">찍기 전 1분 · 화면이 흔들려도 보지만, 소리가 나쁘면 끕니다</span></h3>
-    <ul class="check" style="margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 5mm;font-size:9.2pt">
-      <li><strong>눈높이</strong> · 폰을 눈높이에, 얼굴은 위 1/3 선</li>
-      <li><strong>시선</strong> · 토크는 렌즈, 인터뷰는 진행자 쪽 (렌즈 옆)</li>
-      <li><strong>두 카메라</strong> · 와이드 (상반신) + 클로즈업 (얼굴) <span class="opt">· 한 대면 와이드만</span></li>
-      <li><strong>소리</strong> · 조용한 곳 · 폰은 입에서 한 뼘 · 시작할 때 박수 한 번</li>
-      <li><strong>빛</strong> · 창을 얼굴 앞쪽에 (등 뒤 창 X)</li>
-      <li><strong>배경</strong> · 정리하고 의미 있는 소품 하나 · 얼굴이 부담이면 손 · 뒷모습</li>
-    </ul>
+    <div class="four ans tall">
+      <div><b>① 누구인지</b>처음 30초에 알게 되나 · 몇 초에<div class="ln"></div><div class="ln"></div></div>
+      <div><b>② 질문 · 답</b>질문은 몇 초, 답은 몇 초?<div class="ln"></div><div class="ln"></div></div>
+      <div><b>③ 화면 바뀜</b>같은 화면이 몇 초마다 바뀌나 (카메라 · B롤)<div class="ln"></div><div class="ln"></div></div>
+      <div><b>④ 센 한마디</b>가장 센 한마디는 어디에 · 무슨 말<div class="ln"></div><div class="ln"></div></div>
+    </div>
+    <div class="tlh">타임라인에 구간을 그려 보기 <span class="opt">(몇 초에 무엇이 — 누구인지 · 질문 · 한마디 위치에 표시)</span></div>
+    <div class="tl"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="tlx"><span>0초</span><span>끝</span></div>
+    <div class="tlh">C 구조로 나누면 <span class="opt">각 구간이 몇 분 몇 초에 시작하나 · 없는 블록은 비워 두기</span></div>
+    <div class="five">
+      <div><b>누구인지</b>시작<div class="ln"></div></div>
+      <div><b>질문 1</b>시작<div class="ln"></div></div>
+      <div><b>질문 2</b>시작<div class="ln"></div></div>
+      <div><b>질문 3</b>시작<div class="ln"></div></div>
+      <div><b>한마디</b>시작<div class="ln"></div></div>
+    </div>
+    <div class="take">내 영상 (대표작)에 가져올 것 1개<div></div></div>
   </div>
 </section>
 
-<!-- 5. ⑤ 따라하기 01 · 02 -->
+<!-- 7. 3교시 · 카테고리 카드 ⑥ + 레퍼런스 해부 -->
 <section class="page">
-  <div class="kicker">1교시 · ⑤ 토크 · 인터뷰 · E 편집</div>
-  <h1>군말 지우기 · 두 카메라 · 센 문장 강조</h1>
-  <div class="cyc">
-    <div class="hd"><span class="no">01</span><h3>군말 · 공백 지우기<span class="why">"음, 어" · 긴 침묵을 지우면 1.5배 빨라진 느낌 · 3회차 자동 캡션 · 대본으로 편집의 응용</span></h3><span class="tag">따라하기 01 / 5</span></div>
-    <div class="body">
-      <ol class="steps">
-        <li>토크 클립 선택 → 텍스트(또는 캡션) → 자동 캡션 → 한국어</li>
-        <li>옵션에서 '군말 찾기' 켜기 (있으면)</li>
-        <li>자막 목록에서 "음 · 어 · 그" 표시된 곳 확인 → 지우기</li>
-        <li>긴 침묵은 파형이 평평한 곳 → <kbd>Ctrl</kbd> + <kbd>B</kbd>로 자르고 지우기</li>
-        <li>처음부터 다시 보며 너무 빨라진 곳은 되돌리기 (<kbd>Ctrl</kbd> + <kbd>Z</kbd>)</li>
-      </ol>
-      <div class="aside gold"><b>다 지우지 말기</b>생각하는 한 박자는 진짜처럼 보이게 남겨 두기<br><b style="margin-top:1mm">메뉴 이름</b>군말 찾기 · 대본으로 편집 같은 기능은 버전 · 시기마다 이름 · 위치가 다를 수 있음 (없으면 파형으로)<br>원본 <span class="blank" style="min-width:10mm"></span>초 → <span class="blank" style="min-width:10mm"></span>초</div>
-    </div>
-    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>말이 끊기지 않고 빈 곳 없이 이어짐</span><span class="done">모두 완료 <span class="cb"></span></span></div>
-    <div class="memo">내 메모<div></div></div>
-  </div>
-
-  <div class="cyc">
-    <div class="hd"><span class="no">02</span><h3>두 카메라로 화면 바꾸기<span class="why">와이드 ↔ 클로즈업 · 3회차 레이어 원리(위 트랙이 앞에 보임)를 그대로</span></h3><span class="tag">따라하기 02 / 5</span></div>
-    <div class="body">
-      <ol class="steps">
-        <li>와이드 클립은 메인 트랙, 클로즈업 클립은 바로 위 트랙에</li>
-        <li>박수 소리(파형의 뾰족한 곳)를 두 클립에서 같은 위치로 맞추기</li>
-        <li>클로즈업 클립의 소리는 음소거 (소리는 와이드 하나만)</li>
-        <li>감정이 커지는 곳 · 센 문장에서만 클로즈업이 보이게, 나머지는 잘라내기</li>
-        <li>센 문장 위에 강조 자막 하나</li>
-      </ol>
-      <div class="aside"><b>폰이 한 대뿐이면</b>와이드 클립을 복사해 위 트랙에 놓고 크기 120% 정도로 키우면 클로즈업처럼 (화질이 깨지지 않는 만큼만)<br><b style="margin-top:1mm">박수를 못 쳤으면</b>같은 단어의 파형 모양으로 맞추기</div>
-    </div>
-    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>소리는 끊기지 않고 화면만 와이드 ↔ 클로즈업</span><span class="done">모두 완료 <span class="cb"></span></span></div>
-    <div class="memo">내 메모<div></div></div>
-  </div>
-
-  <div class="box" style="padding:3mm 4mm;margin:0">
-    <h3 class="top">③ 센 문장 강조 <span class="opt">따라하기 02의 5번에 이어서 · 영상 하나에 두세 번만</span></h3>
-    <div class="ed">
-      <div><b>강조 자막</b>센 문장만 크게 · 색 하나 · 그 말이 나오는 순간에 등장</div>
-      <div><b>천천히 줌인</b>크기 키프레임 두 개로 100% → 110% (3회차 키프레임)</div>
-      <div><b>그 말 위에 B롤</b>말은 이어지고 화면만 B롤로 = L컷 (4회차 따라하기 01)</div>
-    </div>
-    <p style="margin:1.5mm 0 0;font-size:9.2pt">내 영상의 센 문장 <span class="blank" style="min-width:96mm"></span> &nbsp;몇 초에 <span class="blank" style="min-width:12mm"></span></p>
-  </div>
-
-  <div class="box line" style="padding:3mm 4mm;margin:3.5mm 0 0">
-    <h3 class="top">얼굴이 부담이면 <span class="opt">토크 · 인터뷰는 얼굴 없이도 됩니다 · 내가 쓸 방법에 체크</span></h3>
-    <div class="ed">
-      <div><span class="cb"></span><b style="display:inline">손 · 작업 화면</b><br>말하는 동안 손 · 만드는 과정 · 화면 녹화를 B롤로 계속</div>
-      <div><span class="cb"></span><b style="display:inline">뒷모습 · 실루엣</b><br>창가 역광 · 뒤에서 · 어깨 너머 · 목소리는 입에서 한 뼘</div>
-      <div><span class="cb"></span><b style="display:inline">오디오 + 사진 · 자막</b><br>팟캐스트형: 사진 · 자료 화면 위에 큰 인용 자막</div>
-    </div>
-  </div>
-</section>
-
-<!-- 6. ⑤ 실습 · 30초 하이라이트 -->
-<section class="page">
-  <div class="kicker">1교시 · ⑤ 토크 · 인터뷰 · 실습</div>
-  <h1>실습 · 30초 하이라이트 기록표</h1>
-  <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">셀프 토크 1분 또는 옆자리 인터뷰 3분을 찍고, 가장 센 부분만 남겨 <strong>30초 하이라이트</strong>로. 얼굴이 부담이면 손 · 뒷모습 · 화면 + 목소리로.</p>
-  <table class="run">
-    <tr><th>#</th><th>단계</th><th>할 일</th><th style="text-align:center">기준</th><th style="text-align:center">체크</th></tr>
-    <tr><td>1</td><td>고르기</td><td>A 셀프 토크 1분 "제 메인 스타일과 이유" / B 옆자리 인터뷰 3분</td><td class="tm"></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>2</td><td>메모</td><td>키워드 5줄 또는 질문 5개 (앞쪽 표)</td><td class="tm">5분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>3</td><td>촬영</td><td>눈높이 · 조용한 곳 · 폰 입에서 한 뼘 · 박수 한 번</td><td class="tm">5분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>4</td><td>편집</td><td>군말 지우기 → (두 카메라) → 센 문장 강조 → 30초</td><td class="tm">15분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>5</td><td>보기</td><td>옆자리에게 보여 주고 "가장 센 한마디" 듣기</td><td class="tm"></td><td class="c"><span class="cb"></span></td></tr>
-  </table>
-
-  <h3 class="top">길이 기록 <span class="opt">줄어드는 만큼 보는 사람이 편해져요</span></h3>
-  <div class="len" style="margin:0 0 3.5mm">
-    <span class="box2"><b>찍은 원본</b> <span class="blank" style="min-width:14mm"></span></span><span class="ar">→</span>
-    <span class="box2"><b>군말 · 공백 지운 뒤</b> <span class="blank" style="min-width:14mm"></span></span><span class="ar">→</span>
-    <span class="box2"><b>하이라이트</b> <span class="blank" style="min-width:14mm"></span> <span class="opt">(30초 안팎)</span></span>
-  </div>
-
-  <h3 class="top">하이라이트 후보 구간 <span class="opt">자막 목록을 훑으며 센 문장 찾기 · 남길 구간에 체크</span></h3>
-  <table class="hl">
-    <tr><th>#</th><th style="width:18mm;text-align:center">시작</th><th style="width:18mm;text-align:center">끝</th><th>무슨 말 (한 줄)</th><th style="width:13mm;text-align:center">남김</th></tr>
-    <tr><td>1</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>2</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>3</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>4</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>5</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="c"><span class="cb"></span></td></tr>
-  </table>
-
-  <h3 class="top" style="margin-bottom:1mm">30초로 묶는 순서 <span class="opt">숏폼은 첫 1초에 그 문장 · 4교시 훅 공식과 이어짐</span></h3>
-  <div class="bar" style="margin:0 0 3.5mm">
-    <div class="c4" style="flex:1"><b>센 문장 먼저</b>첫 1~3초 · 강조 자막</div>
-    <div class="c1" style="flex:1"><b>누구인지</b>이름 · 하는 일 한 줄</div>
-    <div class="c2" style="flex:1.6"><b>이야기</b>왜 그 말이 나왔나 · B롤 · 클로즈업</div>
-    <div class="c5" style="flex:1"><b>한마디</b>마무리 · 다음 이야기</div>
-  </div>
-
-  <div class="grid2" style="gap:4mm">
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">옆자리가 고른 가장 센 한마디</h3>
-      <div class="wln"></div><div class="wln"></div>
-      <p style="margin:1.5mm 0 0;font-size:9pt">내가 고른 것과 <span class="cb"></span>같음 <span class="cb"></span>다름</p>
-    </div>
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">G 체크 <span class="opt">카테고리 카드 ⑤</span></h3>
-      <ul class="check" style="margin:0;font-size:9pt">
-        <li style="margin-bottom:0.6mm">첫 30초(숏폼은 첫 3초)에 누구인지</li>
-        <li style="margin-bottom:0.6mm">소리가 깨끗함 (파형 · 폰)</li>
-        <li style="margin-bottom:0.6mm">같은 화면이 오래 가지 않음</li>
-        <li style="margin-bottom:0.6mm">출연자 동의 · 사실 확인</li>
-        <li style="margin:0"><strong>대표작 재료로 쓸까?</strong> <span class="opt">재료 점검 3번에 체크</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 7. 카테고리 카드 ⑥ 라이브 · 라이브커머스 -->
-<section class="page">
-  <div class="kicker">2교시 · 카테고리 카드 ⑥</div>
-  <div class="cchd">
+  <div class="kicker">3교시 · ⑥ 라이브 · 라이브커머스 · 설명 · 슬라이드 20–24</div>
+  <div class="cchd sm">
     <span class="big">⑥</span>
     <div><h1>라이브 · 라이브커머스</h1><div class="tags"><span>라이브 방송 · 다시보기</span><span>하이라이트 숏폼 9:16</span><span class="g">지금 같이 있는 영상</span></div></div>
   </div>
-  <div class="cc">
+  <div class="cc cmp">
     <div class="L">A<small>정의</small></div>
-    <div class="R">
-      <p class="def">지금 같이 있는 영상 — 큐시트로 준비하고, 하이라이트로 남긴다</p>
-      <p class="kinds"><b style="color:var(--pine)">소통 라이브</b> (질문 받기 · 작업 과정 공개 · 같이 보기) · <b style="color:var(--pine)">라이브커머스</b> (상품을 보여 주며 실시간 판매 · 혜택) · <b style="color:var(--pine)">하이라이트</b> (라이브 다시보기에서 잘라 낸 숏폼). 쇼핑 플랫폼 라이브는 스토어와 연결된 판매 방송 · 예약 · 알림, 유튜브 · 인스타 · 틱톡 라이브는 구독자 · 팔로워와 소통하고 다시보기로 남김 <span class="opt">(기능 · 조건은 바뀔 수 있으니 확인)</span>.</p>
-      <div class="spec"><span><b>공식</b>라이브 한 번 = 다시보기 1 + 하이라이트 숏폼 3</span><span><b>오늘</b>혼자 3분 리허설 → 1분 하이라이트</span></div>
-    </div>
-    <div class="L">B<small>레퍼런스</small></div>
-    <div class="R">
-      <div class="ref">
-        <div>
-          <div class="hd">강사가 고른 레퍼런스 <span class="opt">· 다음 쪽 레퍼런스 해부에 채우기</span></div>
-          <div class="wl">① 제목 · 채널<div></div></div>
-          <div class="wl">② 제목 · 채널<div></div></div>
-          <div class="wl">내 라이브에 가져올 것 1개<div></div></div>
-        </div>
-        <div class="look"><b>보면서 찾을 것</b>① 처음 1분에 무엇을 말하나 (인사 · 혜택 · 상품)<br>② 상품을 어떻게 보여 주나 (손 · 클로즈업 · 비교)<br>③ 혜택 · 가격은 몇 번 말하나<br>④ 마감 멘트는 어떻게 하나</div>
-      </div>
-    </div>
+    <div class="R"><b style="color:var(--pine)">라이브 한 번 = 다시보기 1 + 하이라이트 숏폼 3.</b> 소통 라이브 (질문 받기 · 작업 과정 공개) · 라이브커머스 (상품을 보여 주며 실시간 판매 · 혜택) · 하이라이트 (다시보기에서 잘라 낸 숏폼). 쇼핑 플랫폼 라이브 / 유튜브 · 인스타 · 틱톡 라이브 <span class="opt">(기능 · 조건은 바뀔 수 있으니 확인)</span></div>
     <div class="L">C<small>기획</small></div>
     <div class="R">
-      <div class="bartop"><b>큐시트 · 판매 멘트 구조</b><span>30분 라이브라면 이 흐름을 두세 번 반복 (새로 들어온 사람을 위해)</span></div>
-      <div class="bar">
-        <div class="c1" style="flex:1"><b>오프닝</b>인사 · 오늘 혜택 한 줄 예고</div>
-        <div class="c3" style="flex:1"><b>문제</b>이런 적 있죠? 공감</div>
-        <div class="c2" style="flex:1.2"><b>보여 주기</b>상품 · 손 · 클로즈업 · 써 보기</div>
-        <div class="c5" style="flex:1"><b>증거</b>후기 · 비교 · 과정</div>
-        <div class="c4" style="flex:1"><b>혜택</b>가격 · 사은품 · 오늘만</div>
-        <div class="c6" style="flex:1.1"><b>질문 · 마감</b>질문 받기 · 지금 사야 하는 이유</div>
+      <div class="bar sm" style="margin:0">
+        <div class="c1" style="flex:1"><b>오프닝</b>인사 · 혜택 예고</div>
+        <div class="c3" style="flex:1"><b>문제</b>이런 적 있죠?</div>
+        <div class="c2" style="flex:1.15"><b>보여 주기</b>손 · 클로즈업</div>
+        <div class="c5" style="flex:1"><b>증거</b>후기 · 비교</div>
+        <div class="c4" style="flex:1"><b>혜택</b>가격 · 오늘만</div>
+        <div class="c6" style="flex:1.1"><b>질문 · 마감</b>지금 사는 이유</div>
       </div>
-      <p class="muted" style="margin:0.5mm 0 0">큐시트 = 시간 · 내용 · 화면 · 멘트 · 준비물. 혜택은 여러 번 말하기 — 라이브는 중간에 들어오는 사람이 많다.</p>
+      <span style="font-size:8pt;color:var(--sage)">30분 라이브라면 이 흐름을 두세 번 반복 · 혜택은 여러 번 말하기 — 중간에 들어오는 사람이 많다</span>
     </div>
     <div class="L">D<small>촬영</small></div>
-    <div class="R">
-      <ul class="dl two">
-        <li><b>폰 고정</b> · 거치대 · 세로/가로 정하기 · 화면 꺼짐 방지 · 알림 끄기</li>
-        <li><b>빛 하나</b> · 얼굴 앞 조명 또는 창가 · 상품 클로즈업용 작은 조명</li>
-        <li><b>상품 자리</b> · 카메라 앞 표시된 자리 · 꺼낼 순서대로 정리</li>
-        <li><b>두 번째 화면</b> · 채팅 보는 폰 · 태블릿 (질문 놓치지 않기)</li>
-        <li><b>소리 · 리허설</b> · 조용한 곳 · 마이크 테스트 · 10분 전 혼자 리허설</li>
-        <li style="color:var(--sage)">큐시트 · 상품 · 조명 · 채팅 화면이 손 닿는 곳에</li>
-      </ul>
-    </div>
+    <div class="R">폰 고정 · 빛 하나 · 상품 자리 · 채팅 보는 두 번째 화면 · 소리 테스트 · 리허설</div>
     <div class="L e">E<small>편집</small></div>
-    <div class="R">
-      <div class="ed">
-        <div><b>하이라이트 찾기</b>자동 캡션 → 자막 목록에서 "오늘만" "직접 써 보면" 같은 말 찾기<br><em>따라하기 03</em></div>
-        <div><b>숏폼으로</b>하이라이트 3개를 9:16으로, 첫 1초에 가장 센 장면<br><em>따라하기 03</em></div>
-        <div><b>정보 카드</b>가격 · 혜택 · 기간 카드 (4회차 따라하기 04처럼 같은 디자인)</div>
-      </div>
-      <p class="muted" style="margin:1mm 0 0">숏폼 끝에 "다음 라이브 ○일 ○시" 한 줄.</p>
-    </div>
+    <div class="R"><b style="color:var(--pine)">하이라이트 찾기</b> (자동 캡션 → "오늘만" "직접 써 보면" 같은 말 찾기 → 9:16 숏폼 3개) · <b style="color:var(--pine)">정보 카드</b> (가격 · 혜택 · 기간, 같은 디자인 · 같은 자리)</div>
     <div class="L">F<small>발행</small></div>
-    <div class="R">
-      <div class="fpub">
-        <div class="lo"><b>알리고 → 방송하고 → 잘라서 다시 쓰기</b>예고: 날짜 · 시간 · 혜택 한 줄 + 예고 숏폼 · 썸네일 · 다시보기: 제목 · 챕터 (상품별) · 설명에 상품 링크 · 하이라이트: 숏폼 3편, 끝에 다음 라이브 일정</div>
-        <div class="sh"><b>표시 · 개인정보</b><strong>광고 · 협찬 · 제공 표시</strong>, 가격 · 혜택 · 기간 정확히 · <strong>채팅 닉네임 · 주문 정보 · 다른 사람 얼굴 가리기</strong> (다시보기 · 하이라이트 모두)</div>
-      </div>
-    </div>
+    <div class="R">알리고 → 방송하고 → 잘라서 다시 쓰기 · <b style="color:var(--pine)">광고 · 협찬 표시, 가격 정확히, 채팅 닉네임 · 주문 정보 · 남의 얼굴 가리기</b></div>
     <div class="L last">G<small>체크</small></div>
-    <div class="R last">
-      <ul class="check gck">
-        <li>큐시트대로 흘러갔나</li>
-        <li>가격 · 혜택 · 기간 정확히</li>
-        <li>광고 · 협찬 표시</li>
-        <li>채팅 닉네임 · 개인정보 가림</li>
-        <li>소리 테스트 · 리허설</li>
-      </ul>
-    </div>
+    <div class="R last"><div class="gline"><span><span class="cb"></span>큐시트대로 흘러갔나</span><span><span class="cb"></span>가격 · 혜택 · 기간 정확히</span><span><span class="cb"></span>광고 · 협찬 표시</span><span><span class="cb"></span>채팅 닉네임 · 개인정보 가림</span><span><span class="cb"></span>소리 테스트 · 리허설</span></div></div>
   </div>
-  <p class="ccfoot"><b>내 라이브 한 줄 메모</b> 오늘 들고 할 상품 (또는 소지품) <span class="blank" style="min-width:96mm"></span></p>
-</section>
 
-<!-- 7-2. 레퍼런스 해부 ⑥ (강사가 수업에서 채움) -->
-<section class="page">
-  <div class="kicker">2교시 · ⑥ 라이브 · 라이브커머스 · B 레퍼런스</div>
-  <h1>레퍼런스 해부 · 라이브커머스</h1>
-  <div class="lookbar"><b>보면서 찾을 것</b><span>① 처음 1분에 무엇을 말하나</span><span>② 상품을 어떻게 보여 주나</span><span>③ 혜택 · 가격은 몇 번 말하나</span><span>④ 마감 멘트는 어떻게 하나</span></div>
-  <p class="note" style="margin:-1mm 0 2.5mm">긴 라이브는 강사가 고른 구간만 함께 봐요. <b>C 흐름(오프닝 → 문제 → 보여 주기 → 증거 → 혜택 → 질문 · 마감)이 몇 분에 나오는지</b> 적어 보면 큐시트가 보입니다.</p>
-  <div class="rf rfb">
-    <div class="top"><span class="no">1</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>쇼핑 플랫폼 라이브</span><span><span class="cb"></span>유튜브 · 인스타 · 틱톡 라이브</span><span><span class="cb"></span>하이라이트 숏폼</span><span>본 구간 <span class="blank" style="min-width:12mm"></span> ~ <span class="blank" style="min-width:12mm"></span></span></div>
+  <h3 style="margin-top:4mm">B · 레퍼런스 해부 <span class="opt">긴 라이브는 강사가 고른 구간만 · 다시보기와 하이라이트 숏폼을 나란히</span></h3>
+  <div class="rf rfb" style="margin:0 0 3mm">
+    <div class="top"><span class="no">⑥</span><div style="flex:1">
+      <div class="chan1">달수네라이브 · 라이브 방송 속 상품 판매<span class="url">youtube.com/channel/UCRDowcnvz5ZVh-3NVAdfiqg</span></div>
+      <div class="wl"><b style="color:var(--pine);font-size:9pt">본 방송 · 상품</b><div></div>본 구간<div style="flex:0.35"></div></div>
     </div></div>
-    <table class="rtl bl"><tr><th>시간</th><th>장면</th><th>무엇을 배울까 <span style="font-weight:400">(A~G)</span></th></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr></table>
-    
-    <div class="four ans"><div><b>① 처음 1분</b>인사 · 혜택 · 상품 중 무엇을<div class="ln"></div></div><div><b>② 보여 주는 법</b>손 · 클로즈업 · 비교<div class="ln"></div></div><div><b>③ 혜택 · 가격</b>몇 번 말하나 · 정보 카드는<div class="ln"></div></div><div><b>④ 마감 멘트</b>지금 사야 하는 이유는<div class="ln"></div></div></div>
-    <div class="six"><div><b>오프닝</b>몇 분에<div class="ln"></div></div><div><b>문제</b>몇 분에<div class="ln"></div></div><div><b>보여 주기</b>몇 분에<div class="ln"></div></div><div><b>증거</b>몇 분에<div class="ln"></div></div><div><b>혜택</b>몇 분에<div class="ln"></div></div><div><b>질문 · 마감</b>몇 분에<div class="ln"></div></div></div>
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
-  </div>
-  <div class="rf rfb" style="margin:0">
-    <div class="top"><span class="no">2</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>쇼핑 플랫폼 라이브</span><span><span class="cb"></span>유튜브 · 인스타 · 틱톡 라이브</span><span><span class="cb"></span>하이라이트 숏폼</span><span>본 구간 <span class="blank" style="min-width:12mm"></span> ~ <span class="blank" style="min-width:12mm"></span></span></div>
-    </div></div>
-    <table class="rtl bl"><tr><th>시간</th><th>장면</th><th>무엇을 배울까 <span style="font-weight:400">(A~G)</span></th></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr><tr><td class="t">:</td><td></td><td class="k"></td></tr></table>
-    
-    <div class="four ans"><div><b>① 처음 1분</b>인사 · 혜택 · 상품 중 무엇을<div class="ln"></div></div><div><b>② 보여 주는 법</b>손 · 클로즈업 · 비교<div class="ln"></div></div><div><b>③ 혜택 · 가격</b>몇 번 말하나 · 정보 카드는<div class="ln"></div></div><div><b>④ 마감 멘트</b>지금 사야 하는 이유는<div class="ln"></div></div></div>
-    <div class="six"><div><b>오프닝</b>몇 분에<div class="ln"></div></div><div><b>문제</b>몇 분에<div class="ln"></div></div><div><b>보여 주기</b>몇 분에<div class="ln"></div></div><div><b>증거</b>몇 분에<div class="ln"></div></div><div><b>혜택</b>몇 분에<div class="ln"></div></div><div><b>질문 · 마감</b>몇 분에<div class="ln"></div></div></div>
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
+    <div class="four ans tall">
+      <div><b>① 처음 1분</b>무엇을 말하나 (인사 · 혜택 · 상품)<div class="ln"></div><div class="ln"></div></div>
+      <div><b>② 보여 주는 법</b>상품을 어떻게 (손 · 클로즈업 · 비교)<div class="ln"></div><div class="ln"></div></div>
+      <div><b>③ 혜택 · 가격</b>몇 번 말하나 · 정보 카드는<div class="ln"></div><div class="ln"></div></div>
+      <div><b>④ 하이라이트</b>숏폼은 어디를 잘랐나<div class="ln"></div><div class="ln"></div></div>
+    </div>
+    <div class="tlh">타임라인에 구간을 그려 보기 <span class="opt">(몇 분에 무엇이 — 혜택을 말한 곳마다 표시)</span></div>
+    <div class="tl"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="tlx"><span>0분</span><span>끝</span></div>
+    <div class="take">내 영상 (대표작)에 가져올 것 1개<div></div></div>
   </div>
 
-</section>
-
-<!-- 8. ⑥ 큐시트 · 판매 멘트 구조 -->
-<section class="page">
-  <div class="kicker">2교시 · ⑥ 라이브 · 라이브커머스 · C 기획</div>
-  <h1>3분 리허설 큐시트 · 판매 멘트</h1>
-  <p class="lead" style="margin-bottom:2mm;font-size:10.2pt">내 상품(없으면 오늘 가방 속 소지품 하나)으로 <strong>혼자 3분 라이브 리허설</strong>. 큐시트는 5분 안에, 멘트는 문장 말고 키워드로.<br>오늘 들고 할 상품 <span class="blank" style="min-width:70mm"></span> &nbsp;가격 · 혜택 <span class="blank" style="min-width:44mm"></span></p>
-
-  <h3 class="top">판매 멘트 구조 먼저 <span class="opt">이 다섯 칸이 큐시트의 '멘트' 칸으로 들어갑니다</span></h3>
-  <div class="say">
-    <div class="f"><b>문제</b>이런 적 있죠?<div class="ln"></div><div class="ln"></div></div>
-    <div class="op">→</div>
-    <div class="f"><b>보여 주기</b>손 · 클로즈업 · 써 보기<div class="ln"></div><div class="ln"></div></div>
-    <div class="op">→</div>
-    <div class="f"><b>증거</b>후기 · 비교 · 과정<div class="ln"></div><div class="ln"></div></div>
-    <div class="op">→</div>
-    <div class="f"><b>혜택</b>가격 · 사은품 · 오늘만<div class="ln"></div><div class="ln"></div></div>
-    <div class="op">→</div>
-    <div class="f me"><b>지금 사야 하는 이유</b>마감 한마디<div class="ln"></div><div class="ln"></div></div>
-  </div>
-  <p class="eg"><b>예 · 핸드크림</b> "손 씻고 나면 금방 당기죠?" → 손등에 짜서 바르는 클로즈업 → 내가 한 달 써 본 손등 사진 · 다른 제품과 발림 비교 → "라이브 중에만 미니 하나 더" → "방송 끝나면 혜택도 끝나요". <span class="opt">혜택 · 증거는 사실만 · 없는 효과 X</span></p>
-
-  <h3 class="top">큐시트 · 3분 리허설용 <span class="opt">시간은 예시 · 증거가 없으면 보여 주기를 늘리기 · 혜택은 두 번 이상</span></h3>
-  <table class="cue">
-    <tr><th style="width:23mm">순서</th><th style="width:17mm">시간</th><th style="width:32mm">내용</th><th style="width:27mm">화면</th><th>멘트 (키워드)</th><th style="width:22mm">준비물</th></tr>
-    <tr><td class="st">오프닝<span>인사 · 혜택 예고</span></td><td class="tm">0:00~0:20</td><td></td><td></td><td></td><td></td></tr>
-    <tr><td class="st">문제<span>공감</span></td><td class="tm">0:20~0:40</td><td></td><td></td><td></td><td></td></tr>
-    <tr><td class="st">보여 주기<span>손 · 클로즈업</span></td><td class="tm">0:40~1:40</td><td></td><td></td><td></td><td></td></tr>
-    <tr><td class="st">증거<span>있으면</span></td><td class="tm">1:40~2:10</td><td></td><td></td><td></td><td></td></tr>
-    <tr><td class="st">혜택<span>가격 · 오늘만</span></td><td class="tm">2:10~2:40</td><td></td><td></td><td></td><td></td></tr>
-    <tr><td class="st">질문 · 마감<span>지금 사야 하는 이유</span></td><td class="tm">2:40~3:00</td><td></td><td></td><td></td><td></td></tr>
-  </table>
-  <div class="box gold" style="margin:0;padding:2.4mm 4mm">
-    <ul class="check" style="margin:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 4mm;font-size:9pt">
-      <li style="margin:0">혜택을 두 번 이상 넣음</li>
-      <li style="margin:0">옆자리 질문 하나 받을 자리</li>
-      <li style="margin:0">가격 · 혜택 · 기간 숫자 확인</li>
-    </ul>
+  <h3 class="top" style="margin-bottom:1mm">판매 멘트 구조 · 들은 말 한 줄씩 <span class="opt">레퍼런스에서 블록마다 들은 말 · 몇 분에</span></h3>
+  <div class="six" style="margin:0">
+    <div><b>오프닝</b>인사 · 혜택 예고<div class="ln"></div><div class="ln"></div></div>
+    <div><b>문제</b>공감<div class="ln"></div><div class="ln"></div></div>
+    <div><b>보여 주기</b>상품 · 써 보기<div class="ln"></div><div class="ln"></div></div>
+    <div><b>증거</b>후기 · 비교<div class="ln"></div><div class="ln"></div></div>
+    <div><b>혜택</b>가격 · 오늘만<div class="ln"></div><div class="ln"></div></div>
+    <div><b>질문 · 마감</b>지금 사는 이유<div class="ln"></div><div class="ln"></div></div>
   </div>
 </section>
 
-<!-- 9. ⑥ 세팅 체크 · 따라하기 03 -->
+<!-- 8. 4교시 · 카테고리 카드 ⑦ AI 영상 -->
 <section class="page">
-  <div class="kicker">2교시 · ⑥ 라이브 · 라이브커머스 · D 촬영 · E 편집</div>
-  <h1>라이브 세팅 · 녹화본에서 하이라이트</h1>
-  <h3 class="top">라이브 세팅 체크 <span class="opt">리허설 전 · 큐시트 · 상품 · 조명 · 채팅 화면이 손 닿는 곳에</span></h3>
-  <div class="shoot">
-    <div><span class="cb"></span><b>폰 고정</b>거치대 · 세로/가로 정하기 · 화면 꺼짐 방지 · 알림 끄기</div>
-    <div><span class="cb"></span><b>빛 하나</b>얼굴 앞 조명 또는 창가 · 상품용 작은 조명</div>
-    <div><span class="cb"></span><b>상품 자리</b>카메라 앞 표시된 자리 · 꺼낼 순서대로</div>
-    <div><span class="cb"></span><b>두 번째 화면</b>채팅 보는 폰 · 태블릿 (오늘은 옆자리 질문)</div>
-    <div><span class="cb"></span><b>소리 · 리허설</b>조용한 곳 · 마이크 테스트 · 10분 전 혼자 한 번</div>
-  </div>
-  <p style="margin:0 0 3.5mm;font-size:9.2pt">내 화면 방향 <span class="cb"></span>세로 9:16 <span class="cb"></span>가로 16:9 &nbsp; · 상품 자리 표시 (테이프 · 종이) <span class="cb"></span> &nbsp; · 녹화 시작 전 박수 한 번 <span class="cb"></span></p>
-
-  <div class="cyc">
-    <div class="hd"><span class="no">03</span><h3>녹화본에서 하이라이트 1분<span class="why">긴 녹화본은 눈으로 다 보지 말고 자막으로 훑기 · 3회차 자동 캡션 + 배경 흐림 응용</span></h3><span class="tag">따라하기 03 / 5</span></div>
-    <div class="body">
-      <ol class="steps">
-        <li>리허설 녹화본을 16:9(또는 9:16) 프로젝트에</li>
-        <li>자동 캡션 → 자막 목록을 훑어 '보여 주기 · 혜택' 문장 찾기</li>
-        <li>그 문장 앞뒤로 <kbd>Ctrl</kbd> + <kbd>B</kbd>, 하이라이트 3구간만 남기기</li>
-        <li>9:16으로 바꾸고 상품이 가운데 오게 위치 조정 (배경 흐림)</li>
-        <li>가격 · 혜택 정보 카드 하나 → 1분 안팎으로 내보내기</li>
-      </ol>
-      <div class="aside gold"><b>찾을 말</b>"오늘만" · "직접 써 보면" · "보세요" · 가격 숫자<br><b style="margin-top:1mm">정보 카드</b>4회차 따라하기 04의 내 카드 디자인을 복사해 글자만 바꾸기<br><b style="margin-top:1mm">메뉴 이름</b>버전 · 시기마다 다를 수 있음</div>
-    </div>
-    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>3구간 · 1분 · 상품이 가운데 · 정보 카드</span><span class="done">모두 완료 <span class="cb"></span></span></div>
-    <div class="memo">내 메모<div></div></div>
-  </div>
-
-  <div class="box line" style="padding:3mm 4mm;margin-bottom:3mm">
-    <h3 class="top">정보 카드 쓰기 <span class="opt">숫자는 정확히 · 다시보기 · 하이라이트 모두 같은 카드</span></h3>
-    <div class="grid3" style="gap:4mm">
-      <p style="margin:0;font-size:9.2pt">가격 <span class="blank" style="min-width:34mm"></span></p>
-      <p style="margin:0;font-size:9.2pt">혜택 <span class="blank" style="min-width:34mm"></span></p>
-      <p style="margin:0;font-size:9.2pt">기간 <span class="blank" style="min-width:34mm"></span></p>
-    </div>
-    <p style="margin:2mm 0 0;font-size:9.2pt">숏폼 끝 한 줄 "다음 라이브 <span class="blank" style="min-width:12mm"></span>일 <span class="blank" style="min-width:12mm"></span>시 <span class="blank" style="min-width:50mm"></span>"</p>
-  </div>
-  <div class="grid2" style="gap:4mm;margin-bottom:3mm">
-    <div class="box" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">하이라이트 숏폼 3편 계획 <span class="opt">편마다 한 장면</span></h3>
-      <p style="margin:0 0 1.2mm;font-size:9pt">① <span class="blank" style="min-width:66mm"></span></p>
-      <p style="margin:0 0 1.2mm;font-size:9pt">② <span class="blank" style="min-width:66mm"></span></p>
-      <p style="margin:0;font-size:9pt">③ <span class="blank" style="min-width:66mm"></span></p>
-    </div>
-    <div class="box" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">다시보기 챕터 <span class="opt">상품별 · 설명란에</span></h3>
-      <p style="margin:0 0 1.2mm;font-size:9pt">00:00 <span class="blank" style="min-width:56mm"></span></p>
-      <p style="margin:0 0 1.2mm;font-size:9pt"><span class="blank" style="min-width:10mm"></span> <span class="blank" style="min-width:56mm"></span></p>
-      <p style="margin:0;font-size:9pt"><span class="blank" style="min-width:10mm"></span> <span class="blank" style="min-width:56mm"></span></p>
-    </div>
-  </div>
-  <div class="box dark" style="margin:0;padding:2.8mm 4.5mm">
-    <p style="margin:0;font-size:9.4pt"><strong>라이브 한 번 = 다시보기 1 + 하이라이트 숏폼 3.</strong> 오늘은 하이라이트 1분 하나만. 나머지 두 개는 같은 방법으로 집에서. 실제 라이브는 집에서 한 번 — 오늘은 준비와 하이라이트까지.</p>
-  </div>
-</section>
-
-<!-- 10. ⑥ 실습 · 3분 라이브 리허설 → 1분 하이라이트 -->
-<section class="page">
-  <div class="kicker">2교시 · ⑥ 라이브 · 라이브커머스 · F 발행 · 실습</div>
-  <h1>실습 · 3분 리허설 → 1분 하이라이트</h1>
-  <table class="run">
-    <tr><th>#</th><th>단계</th><th>할 일</th><th style="text-align:center">기준</th><th style="text-align:center">체크</th></tr>
-    <tr><td>1</td><td>큐시트</td><td>오프닝 · 문제 · 보여 주기 · 혜택 · 마감 5줄 (앞쪽 큐시트)</td><td class="tm">5분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>2</td><td>세팅</td><td>폰 고정 · 빛 · 상품 자리 · 조용한 곳</td><td class="tm"></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>3</td><td>녹화</td><td>3분 리허설 (옆자리 질문 하나 받기)</td><td class="tm">3분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>4</td><td>편집</td><td>자동 캡션으로 하이라이트 3구간 → 9:16 1분 (따라하기 03)</td><td class="tm">15분</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>5</td><td>보기</td><td>옆자리에게 "사고 싶어진 순간" 듣기</td><td class="tm"></td><td class="c"><span class="cb"></span></td></tr>
-  </table>
-
-  <h3 class="top">1분 하이라이트 기록 <span class="opt">세 구간 · 각 구간이 C 흐름의 어디인지 동그라미</span></h3>
-  <table class="hl" style="--h:11mm">
-    <tr><th>#</th><th style="width:18mm;text-align:center">시작</th><th style="width:18mm;text-align:center">끝</th><th>자막에서 찾은 문장</th><th style="width:46mm">흐름</th></tr>
-    <tr><td>1</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="opt">문제 · 보여 주기 · 증거 · 혜택 · 마감</td></tr>
-    <tr><td>2</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="opt">문제 · 보여 주기 · 증거 · 혜택 · 마감</td></tr>
-    <tr><td>3</td><td class="tm">:</td><td class="tm">:</td><td></td><td class="opt">문제 · 보여 주기 · 증거 · 혜택 · 마감</td></tr>
-  </table>
-  <div class="grid2" style="gap:4mm;margin-bottom:3.5mm">
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">옆자리 한마디</h3>
-      <p style="margin:0 0 1.2mm;font-size:9.2pt">"사고 싶어진 순간" <span class="blank" style="min-width:42mm"></span></p>
-      <p style="margin:0 0 1.2mm;font-size:9.2pt">첫 1초에 둘 장면 <span class="blank" style="min-width:44mm"></span></p>
-      <p style="margin:0;font-size:9.2pt">큐시트에서 빠진 것 <span class="blank" style="min-width:42mm"></span></p>
-    </div>
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">G 체크 <span class="opt">카테고리 카드 ⑥</span></h3>
-      <ul class="check" style="margin:0;font-size:9pt">
-        <li style="margin-bottom:0.6mm">큐시트대로 흘러갔나</li>
-        <li style="margin-bottom:0.6mm">가격 · 혜택 · 기간 정확히</li>
-        <li style="margin-bottom:0.6mm">소리 테스트 · 리허설</li>
-        <li style="margin:0"><strong>대표작 재료로 쓸까?</strong> <span class="opt">재료 점검 3번</span></li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="box line" style="padding:2.6mm 4mm;margin:0 0 3mm">
-    <h3 class="top" style="margin-bottom:1mm">다음 라이브 예고 한 줄 <span class="opt">F 발행 · 날짜 · 시간 · 혜택 + 예고 숏폼 · 썸네일</span></h3>
-    <p style="margin:0;font-size:9.2pt"><span class="blank" style="min-width:12mm"></span>월 <span class="blank" style="min-width:10mm"></span>일 <span class="blank" style="min-width:10mm"></span>시 · 혜택 <span class="blank" style="min-width:52mm"></span> · 썸네일 문구 <span class="blank" style="min-width:36mm"></span></p>
-  </div>
-  <h3 class="top">올리기 전 · 표시와 개인정보 <span class="opt">하이라이트 숏폼도 다시보기도 똑같이 · 메뉴 위치는 버전 · 시기마다 다를 수 있음</span></h3>
-  <div class="rule2">
-    <div class="ok1"><b class="h">광고 · 협찬 표시</b>
-      <ul class="check" style="font-size:9pt">
-        <li>대가(협찬 · 제공 · 할인)를 받았다면 처음에 "광고" "협찬" 표시 + 플랫폼 유료 광고 표시</li>
-        <li>내 가게 · 내 상품이면 내 것임을 밝히기</li>
-        <li>가격 · 혜택 · 기간은 말과 카드가 같은지</li>
-      </ul>
-    </div>
-    <div class="no1"><b class="h">개인정보 가리기</b>
-      <ul class="check" style="font-size:9pt">
-        <li>채팅 닉네임 · 프로필 사진 (모자이크 · 스티커 · 잘라내기)</li>
-        <li>주문 정보 · 전화번호 · 주소가 보이는 화면</li>
-        <li>동의하지 않은 다른 사람 얼굴</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 11. 카테고리 카드 ⑦ AI 영상 -->
-<section class="page">
-  <div class="kicker">3교시 · 카테고리 카드 ⑦</div>
+  <div class="kicker">4교시 · 카테고리 카드 ⑦ · 슬라이드 26–40</div>
   <div class="cchd">
     <span class="big">⑦</span>
-    <div><h1>AI 영상</h1><div class="tags"><span>AI 숏드라마 광고 20~30초</span><span>9:16 · 6컷 + 내레이션</span><span class="g">찍을 수 없는 장면을 만드는 영상</span></div></div>
+    <div><h1>AI 영상 · AI 드라마</h1><div class="tags"><span>AI 상품 · 광고 15~30초</span><span>AI 드라마 2~3분 · 10씬 · 에피소드</span><span class="g">찍을 수 없는 이야기를 만드는 영상</span></div></div>
   </div>
   <div class="cc">
     <div class="L">A<small>정의</small></div>
     <div class="R">
-      <p class="def">찍을 수 없는 장면을 만드는 영상 — 이야기는 사람이, 장면은 AI가</p>
-      <p class="kinds"><b style="color:var(--pine)">AI 숏드라마 광고</b> (짧은 이야기 + 제품 · 가게 · 서비스) · <b style="color:var(--pine)">브랜드 필름</b> (말보다 분위기 · 세계관, 4회차 상품 영상의 확장) · <b style="color:var(--pine)">AI 단편 · 설명</b> (상상 장면 · 과정 설명 · 뮤직비디오). 이야기 · 기획 · 검수는 사람, 장면 · 목소리는 AI.</p>
-      <div class="spec"><span><b>④ 상황극</b>공감 · 공유 · 반전 한마디로 끝 · 일러스트 4컷 + 말풍선</span><span><b>⑦ 숏드라마 광고</b>제품 · 가게를 기억하게 · 제품이 해결 → 엔딩 카드 · 실사풍 6컷 + 내레이션</span></div>
+      <p class="def">이야기는 사람이, 장면은 AI가, 재미는 편집이</p>
+      <p class="kinds"><b style="color:var(--pine)">AI 상품 · 광고</b> (사진 한 장 → 15~30초, 오전 실습) · <b style="color:var(--pine)">브랜드 필름</b> (말보다 분위기 · 세계관) · <b style="color:var(--pine)">AI 드라마 · 단편</b> (캐릭터 + 이야기 + 에피소드, 오후 실습). 이야기 · 기획 · 검수 · 편집은 사람, 장면 · 목소리는 AI.</p>
+      <div class="spec"><span><b>④ 공감 상황극</b>숏폼 15~30초 · 일러스트 4컷 + 말풍선 · 반전 한마디</span><span><b>⑦ AI 드라마</b>롱폼 2~3분 · 실사풍 씬 + 인서트 + 내레이션 · 같은 인물 · 소리 · 편집 리듬</span></div>
     </div>
     <div class="L">B<small>레퍼런스</small></div>
     <div class="R">
       <div class="ref">
         <div>
-          <div class="hd">메이킹 해부 · 3회차 한강 단풍 + 강사가 고른 AI 광고 <span class="opt">· 다음 쪽</span></div>
-          <p style="margin:0.5mm 0 0;font-size:8.8pt">대본 → 스토리보드 → 기준 이미지 → 이미지 → 영상 → 목소리 · 편집. <b style="color:var(--pine)">가장 중요한 단계는 기준 이미지</b> — 흔들리면 모든 컷이 흔들린다.</p>
-          <div class="wl">레퍼런스 제목 · 채널<div></div></div>
-          <div class="wl">내 AI 광고에 가져올 것 1개<div></div></div>
+          <div class="hd">메이킹 해부 · 3회차 한강 단풍 샘플</div>
+          <p style="margin:0.5mm 0 0;font-size:8.8pt">대본 → 스토리보드 → <b style="color:var(--pine)">기준 이미지</b> → 이미지 → 영상 → 목소리 · 편집 (Fish Audio · CapCut). 드라마는 여기에 <b style="color:var(--pine)">⓪ 캐릭터 시트</b>가 먼저. 기준 이미지가 흔들리면 모든 컷이 흔들린다.</p>
+          <div class="wl">강사 화면에서 본 것 한 줄<div></div></div>
         </div>
-        <div class="look"><b>보면서 찾을 것</b>① 이야기가 한 줄로 설명되나<br>② 제품은 몇 초에 등장하나<br>③ 컷 수 · 한 컷 몇 초<br>④ 인물 · 빛이 컷마다 같은가</div>
+        <div class="look"><b>AI 드라마 레퍼런스 → 다음 쪽</b>씬나루 AI Studio · 장군님 출근하십니다 (연재형 AI 드라마) · 오늘의 실습 드라마 「그 빌라의 하루」</div>
       </div>
     </div>
     <div class="L">C<small>기획</small></div>
     <div class="R">
-      <div class="bartop"><b>20~30초 AI 광고 구조 · 6컷</b><span>24초 예: 4초 × 6컷</span></div>
+      <div class="bartop"><b>② 대본 · 10씬 구조</b><span>EP1 예: 지하철 · 사무실 · 회의 · 계단 · 밤 사무실 · 골목 · 편의점 · 창가 · 방 · 천변</span></div>
       <div class="bar">
-        <div class="c1" style="flex:1"><b>상황</b>누가 · 어디서<br>평범한 하루</div>
-        <div class="c3" style="flex:1"><b>문제</b>불편 · 고민<br>표정으로</div>
-        <div class="c4" style="flex:1"><b>제품 등장</b>손 · 클로즈업<br>가장 예쁜 순간</div>
-        <div class="c2" style="flex:1"><b>변화</b>써 본 뒤<br>달라진 모습</div>
-        <div class="c5" style="flex:1"><b>감정</b>웃음 · 여유<br>한 장면</div>
-        <div class="c6" style="flex:1"><b>엔딩 카드</b>제품명 · 한 줄<br>어디서</div>
+        <div class="c1" style="flex:0.9"><b>1 · 상황</b>3초 안에<br>누가 · 어디서</div>
+        <div class="c2" style="flex:1.3"><b>2~4 · 하루</b>반복 · 쌓이는<br>작은 문제</div>
+        <div class="c3" style="flex:1.3"><b>5~7 · 전환</b>한계 · 만남<br>(크로스오버)</div>
+        <div class="c4" style="flex:1.1"><b>8~9 · 변화</b>멈춤 · 작은 선택<br>무음 → 음악</div>
+        <div class="c5" style="flex:0.9"><b>10 · 여운</b>마지막 표정<br>다음 화</div>
       </div>
-      <p class="muted" style="margin:0.5mm 0 0">제품이 문제를 해결하는 순간이 이야기의 중심. 감정 컷은 변화의 두 번째 컷 (변화 1~2컷).</p>
+      <p class="muted" style="margin:0.5mm 0 0">AI는 입을 못 맞춘다 → 대본 단계에서 대사를 얼굴 없이 쓰기 (뒷모습 · 전화 · 메신저 · 내레이션).</p>
     </div>
     <div class="L">D<small>생성</small></div>
     <div class="R">
       <ul class="dl two">
-        <li><b>기준 인물 1장</b> · 얼굴 · 머리 · 옷 고정, 모든 컷에 참고 이미지로</li>
-        <li><b>제품은 내 사진</b> · 모양 · 라벨은 사진 그대로 (4회차 상품 프롬프트 규칙)</li>
-        <li><b>카메라를 말로</b> · close-up · wide shot · low angle · slow push-in (1회차 용어)</li>
-        <li><b>움직임은 하나</b> · 한 컷에 동작 하나 · 카메라 움직임 하나</li>
-        <li><b>2~3번 만들고 고르기</b> · 손 · 얼굴 · 글자가 이상하면 다시</li>
-        <li><b>프롬프트 공식 여섯 칸</b> · 누가 · 어디서 · 동작 · 카메라 · 빛 · 하지 말 것 (3회차)</li>
+        <li><b>① 캐릭터 시트</b> · 전신 3면 · 표정 셋 · 옷 · 소품 · 기준 얼굴 1장</li>
+        <li><b>③ 씬 이미지</b> · 한 편 = 한 채팅 · 매번 두 장 첨부 · 공통 스타일 문장</li>
+        <li><b>카메라를 말로</b> · wide · medium · close-up · over-the-shoulder</li>
+        <li><b>④ 영상</b> · 움직임은 작게 하나 · "no talking, no lip movement"</li>
+        <li><b>편당 5개만 영상</b> · 나머지 이미지는 편집에서 키프레임으로</li>
+        <li><b>⑤ 내레이션</b> · 주인공 목소리 고정 · 한 줄씩 따로 파일</li>
       </ul>
     </div>
     <div class="L e">E<small>편집</small></div>
     <div class="R">
       <div class="ed">
-        <div><b>잇기 · 색 통일</b>컷 순서대로 붙이고 필터 · 조정 하나로 같은 톤 (3회차 사이클 7)<br><em>따라하기 04</em></div>
-        <div><b>내레이션 · 효과음</b>Fish Audio 내레이션 + 장면마다 효과음 하나 + 잔잔한 음악 (덕킹)<br><em>따라하기 04</em></div>
-        <div><b>자막 · 엔딩 카드</b>내레이션 자동 캡션 → 강조 단어 하나 → 제품명 · 한 줄 · 어디서</div>
+        <div><b>편집 레이어 일곱</b>타이틀 · J컷 · 대사 처리 · 소리 두 겹 · 음악 큐 · 색 두 톤 · 엔딩<br><em>따라하기 03–06</em></div>
+        <div><b>대사 처리</b>말하는 얼굴 대신 뒷모습 · 전화 · 메신저 · 속마음 (L컷)<br><em>따라하기 04</em></div>
+        <div><b>시그니처 하나</b>편마다 다른 기법 하나 · 편집자가 고르는 것 (정답 없음)</div>
       </div>
-      <p class="muted" style="margin:1mm 0 0">이상한 손 · 얼굴이 보이는 프레임은 잘라 내기 (0.5초라도).</p>
+      <p class="muted" style="margin:1mm 0 0">재미는 컷이 아니라 소리와 타이밍에서 나온다. 이상한 손 · 얼굴 · 글자가 보이는 프레임은 잘라 내기.</p>
     </div>
     <div class="L">F<small>발행</small></div>
     <div class="R">
       <div class="fpub">
-        <div class="lo"><b>꼭 할 것</b>플랫폼의 AI 생성 표시 켜기 · 제품 모양 · 색 · 크기는 실물대로 · 광고 · 협찬이면 표시 · 쓴 도구 · 음원 이용 조건 확인</div>
-        <div class="sh"><b>하지 않을 것</b>실존 인물 · 유명인 닮은 얼굴 · 목소리 · 남의 상표 · 캐릭터 · 작품 · 없는 효과 · 가짜 후기 · 가짜 전문가 · 실제 고객인 척하는 AI 인물</div>
+        <div class="lo"><b>꼭 할 것</b>플랫폼의 AI 생성 표시 켜기 · 크레딧 "이미지 · 영상 AI 생성 · 편집 ○○○" · 상품이면 모양 · 색 · 크기는 실물대로 · 쓴 도구 · 음원 이용 조건 확인</div>
+        <div class="sh"><b>하지 않을 것</b>실존 인물 · 유명인 닮은 얼굴 · 목소리 · 남의 상표 · 캐릭터 · 작품 · 실제 사건 · 뉴스처럼 보이게 만들기 · 없는 효과 · 가짜 후기</div>
       </div>
     </div>
     <div class="L last">G<small>체크</small></div>
     <div class="R last">
       <ul class="check gck">
-        <li>인물이 컷마다 같은 사람</li>
-        <li>손 · 얼굴 · 글자 오류 없음</li>
-        <li>이야기가 한 줄로 설명됨</li>
-        <li>AI 생성 표시 켬</li>
-        <li>실존 인물 · 남의 상표 · 거짓 효과 없음</li>
+        <li>인물이 씬마다 같은 사람</li>
+        <li>손 · 얼굴 · 글자 오류 없음 (보이면 잘라 내기)</li>
+        <li>말하는 얼굴 없이 대사 처리</li>
+        <li>소리 · 음악 · 무음으로 리듬이 있음</li>
+        <li>AI 생성 표시 · 크레딧</li>
       </ul>
     </div>
   </div>
-  <p class="ccfoot"><b>AI로 만들었다고 밝혀도, 거짓 정보는 거짓 정보.</b> 오늘 쓸 제품 사진 <span class="cb" style="margin-left:1mm"></span>있음 · 무엇 <span class="blank" style="min-width:70mm"></span></p>
+  <p class="ccfoot"><b>AI로 만들었다고 밝혀도, 거짓 정보는 거짓 정보.</b> 6회차에 AI 영상으로 대표작을 만들 생각이면 <span class="cb" style="margin-left:1mm"></span>예 → 다음 두 쪽의 다섯 단계를 재료 준비 순서로</p>
 </section>
 
-<!-- 11-2. 메이킹 해부 + 레퍼런스 ⑦ -->
+<!-- 9. 4교시 · AI 드라마 레퍼런스 · 그 빌라의 하루 · 고르기 -->
 <section class="page">
-  <div class="kicker">3교시 · ⑦ AI 영상 · B 레퍼런스</div>
-  <h1>메이킹 해부 · 3회차 한강 단풍 샘플</h1>
-  <p class="note" style="margin-bottom:2mm">3회차에 함께 편집한 공통 샘플 "한강 단풍, 지금이에요"가 어떤 순서로 만들어졌는지 다시 보기. <b>단계마다 강사 화면에서 본 것을 한 줄씩</b>.</p>
-  <div class="mk">
-    <div><i>1</i><b>대본</b>장면 순서 · 내레이션<div class="ln"></div></div>
-    <div><i>2</i><b>스토리보드</b>컷마다 화면 · 카메라 · 길이 (12컷)<div class="ln"></div></div>
-    <div class="e"><i>3</i><b>기준 이미지</b>인물 · 장소 먼저 고정 (기준 이미지 5장)<div class="ln"></div></div>
-    <div><i>4</i><b>이미지 → 영상</b>움직임만 프롬프트로 · 공통 스타일 한 줄<div class="ln"></div></div>
-    <div><i>5</i><b>목소리 · 편집</b>Fish Audio · CapCut · 글자는 편집에서<div class="ln"></div></div>
-  </div>
-  <p class="muted" style="margin:0 0 3.5mm">가장 중요한 단계는 3번: 기준 이미지가 흔들리면 모든 컷이 흔들린다. 영상 안에는 글자 · 로고를 넣지 않고, 글자는 CapCut에서.</p>
-  <div class="rf rfb">
-    <div class="top"><span class="no">1</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>AI 숏드라마 광고</span><span><span class="cb"></span>브랜드 필름</span><span><span class="cb"></span>AI 단편 · 설명</span><span>길이 <span class="blank" style="min-width:14mm"></span> 컷 수 <span class="blank" style="min-width:10mm"></span></span></div>
+  <div class="kicker">4교시 · ⑦ AI 영상 · B 레퍼런스 · 슬라이드 28–29 · 42</div>
+  <h1>AI 드라마 레퍼런스 · 오늘 편집할 드라마</h1>
+  <div class="rf rfb" style="margin:0 0 3.5mm">
+    <div class="top"><span class="no">⑦</span><div style="flex:1">
+      <div class="chan1">씬나루 AI Studio · 장군님 출근하십니다<span class="url">youtube.com/@SceneNaruStudio</span></div>
+      <div class="wl"><b style="color:var(--pine);font-size:9pt">본 화</b><div></div>길이<div style="flex:0.25"></div>컷 수<div style="flex:0.2"></div></div>
     </div></div>
-    
-    
-    <div class="four ans"><div><b>① 이야기 한 줄</b>무슨 광고인지 한 줄로<div class="ln"></div></div><div><b>② 제품 등장</b>몇 초에 · 어떻게<div class="ln"></div></div><div><b>③ 컷 · 길이</b>컷 수 · 한 컷 몇 초<div class="ln"></div></div><div><b>④ 같은 인물 · 빛</b>컷마다 같은가<div class="ln"></div></div></div>
-    <div class="tlh">이 광고를 6컷 구조로 나누면 <span class="opt">C 기획과 맞춰 보기 · 없는 블록은 비워 두기</span></div><div class="six"><div><b>상황</b>몇 초 · 무엇<div class="ln"></div></div><div><b>문제</b>몇 초 · 무엇<div class="ln"></div></div><div><b>제품 등장</b>몇 초 · 무엇<div class="ln"></div></div><div><b>변화</b>몇 초 · 무엇<div class="ln"></div></div><div><b>감정</b>몇 초 · 무엇<div class="ln"></div></div><div><b>엔딩 카드</b>몇 초 · 무엇<div class="ln"></div></div></div>
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
-  </div>
-  <div class="rf rfb">
-    <div class="top"><span class="no">2</span><div style="flex:1">
-      <div class="wl" style="margin-top:0"><b style="color:var(--pine);font-size:9pt">영상 제목</b><div></div></div>
-      <div class="wl">채널<div style="flex:0.55"></div>링크<div></div></div>
-      <div class="kind"><span><span class="cb"></span>AI 숏드라마 광고</span><span><span class="cb"></span>브랜드 필름</span><span><span class="cb"></span>AI 단편 · 설명</span><span>길이 <span class="blank" style="min-width:14mm"></span> 컷 수 <span class="blank" style="min-width:10mm"></span></span></div>
-    </div></div>
-    
-    
-    <div class="four ans"><div><b>① 이야기 한 줄</b>무슨 광고인지 한 줄로<div class="ln"></div></div><div><b>② 제품 등장</b>몇 초에 · 어떻게<div class="ln"></div></div><div><b>③ 컷 · 길이</b>컷 수 · 한 컷 몇 초<div class="ln"></div></div><div><b>④ 같은 인물 · 빛</b>컷마다 같은가<div class="ln"></div></div></div>
-    <div class="tlh">이 광고를 6컷 구조로 나누면 <span class="opt">C 기획과 맞춰 보기 · 없는 블록은 비워 두기</span></div><div class="six"><div><b>상황</b>몇 초 · 무엇<div class="ln"></div></div><div><b>문제</b>몇 초 · 무엇<div class="ln"></div></div><div><b>제품 등장</b>몇 초 · 무엇<div class="ln"></div></div><div><b>변화</b>몇 초 · 무엇<div class="ln"></div></div><div><b>감정</b>몇 초 · 무엇<div class="ln"></div></div><div><b>엔딩 카드</b>몇 초 · 무엇<div class="ln"></div></div></div>
-    <div class="take">내 영상에 가져올 것 1개<div></div></div>
+    <div class="four ans tall">
+      <div><b>① 처음 30초</b>세계관 · 주인공이 보이나<div class="ln"></div><div class="ln"></div></div>
+      <div><b>② 같은 인물</b>얼굴 · 옷이 컷마다 같은가<div class="ln"></div><div class="ln"></div></div>
+      <div><b>③ 대사 장면</b>입 모양 · 클로즈업을 어떻게 피하나<div class="ln"></div><div class="ln"></div></div>
+      <div><b>④ 다음 화로</b>넘기는 장치 (자막 · 마지막 장면)<div class="ln"></div><div class="ln"></div></div>
+    </div>
+    <div class="tlh">타임라인에 구간을 그려 보기 <span class="opt">(몇 초에 무엇이 — 음악이 바뀌는 곳 · 대사 장면 표시)</span></div>
+    <div class="tl"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="tlx"><span>0초</span><span>끝</span></div>
+    <div class="take">내 AI 드라마 편집에 가져올 것 1개<div></div></div>
   </div>
 
-  <div class="box gold" style="padding:2.4mm 4mm;margin:0">
-    <p style="margin:0;font-size:9.2pt"><strong style="color:var(--pine)">자동화 맛보기 (강사 시연)</strong> 기획 → 대본 · 프롬프트 → 이미지 · 영상 → 고르기 · 검수 → 편집 · 자막 → 올리기 · 표시를 AI 도구로 이어도, <strong style="color:var(--pine)">기획 · 검수 · 책임</strong>은 사람이 꼭 하는 일. 시연에서 사람이 멈춰 본 곳 <span class="blank" style="min-width:52mm"></span></p>
+  <h3 class="top">오늘의 실습 드라마 · 「그 빌라의 하루」 <span class="opt">서울의 오래된 빌라 한 동, 같은 목요일을 사는 세 젊은이 · 모두 가상 인물</span></h3>
+  <div class="vil">
+    <div><div class="ep">EP1 · 302호 <span><span class="cb"></span>고름</span></div><b class="t">퇴근은 9시</b><span class="who2">지우 · 27 · 광고대행사 마케터</span><br>하루 종일 "네, 알겠습니다"만 한 날, 1년 묵은 러닝화를 꺼낸다<span class="sg"><b>시간 · 반복</b> 점프컷 몽타주 · 화면 분할 · 알림음 리듬 · 무음 한 번</span></div>
+    <div><div class="ep">EP2 · B01호 <span><span class="cb"></span>고름</span></div><b class="t">알바 세 개</b><span class="who2">도윤 · 24 · 졸업 유예 취준생</span><br>알바 사이 면접에서 막힌 질문, 그 답은 오늘 하루였다<span class="sg"><b>리듬 · 교차</b> 비트 몽타주 · 스피드 램프 · 교차편집 · J컷 전화 · 회상 흑백</span></div>
+    <div><div class="ep">EP3 · 401호 <span><span class="cb"></span>고름</span></div><b class="t">편집자의 밤</b><span class="who2">민호 · 29 · 프리랜서 영상 편집자</span><br>남의 인생을 편집하던 사람이 처음으로 자기 하루를 찍는다<span class="sg"><b>화면 · 메타</b> 프리즈 프레임 · 화면 속 화면 · 타임랩스 · 16:9 → 9:16 전환</span></div>
   </div>
-</section>
+  <p class="muted" style="margin:0 0 3mm">16:9 · 편당 2~3분 · 10씬 · 세 편 모두 21시 30분 같은 편의점에서 스친다 (크로스오버) · 공통 엔딩: 불 켜진 창문 세 개.</p>
 
-<!-- 12. ⑦ 이야기 한 줄 · AI 6컷 표 · 일관성 체크 -->
-<section class="page">
-  <div class="kicker">3교시 · ⑦ AI 영상 · C 기획 · D 생성</div>
-  <h1>이야기 한 줄 · AI 6컷 표</h1>
-  <h3 class="top">이야기 한 줄 <span class="opt">프롬프트는 이야기를 대신 만들어 주지 않는다 — 이야기 한 줄은 내가 · 마스터 프롬프트의 맨 처음 칸</span></h3>
-  <div class="story">
-    <div><b>[ 누가 ]</b>나이대 · 하는 일<div class="ln"></div></div>
-    <div><b>[ 어디서 ]</b>평범한 하루의 장소<div class="ln"></div></div>
-    <div><b>[ 문제 ]</b>불편 · 고민<div class="ln"></div></div>
-    <div class="me"><b>[ 제품 ]</b>내 제품 · 가게 · 서비스<div class="ln"></div></div>
-    <div><b>[ 변화 ]</b>어떻게 달라지나<div class="ln"></div></div>
+  <div class="box gold" style="padding:3mm 4.5mm;margin-bottom:3.5mm">
+    <h3 class="top" style="margin-bottom:1.2mm">내가 고른 편</h3>
+    <p class="one" style="line-height:2">EP <span class="blank" style="min-width:10mm"></span> · <span class="blank" style="min-width:46mm"></span> &nbsp;&nbsp; 고른 이유 한 줄 <span class="blank" style="min-width:76mm"></span></p>
+    <p style="margin:0;font-size:9pt;color:var(--sage)">이 편에서 가장 해 보고 싶은 기법 <span class="blank" style="min-width:58mm"></span> &nbsp; → 5교시 편집표 · 시그니처 쪽에서 이어서</p>
   </div>
-  <p class="eg" style="margin-bottom:2.5mm"><b>예</b> [퇴근길 30대 직장인] [만원 지하철에서] [손이 트고 당겨서 신경 쓰임] → [핸드크림 한 번] [손을 펴고 웃으며 창밖을 봄] · 옆자리에게 읽어 주고 "무슨 광고인지" 한 줄로 돌아오면 통과 <span class="cb"></span></p>
 
-  <h3 class="top">AI 6컷 표 <span class="opt">24초 = 4초 × 6컷 · 이미지 OK 다음에 영상 · 컷마다 2~3번 만들고 고르기</span></h3>
-  <table class="ai6">
-    <tr><th style="width:7mm">컷</th><th style="width:25mm">블록</th><th>장면 (무엇이 보이나 · 인물 행동 · 표정)</th><th style="width:34mm">카메라 (영어로)</th><th style="width:11mm;text-align:right">초</th><th style="width:13mm;text-align:center">이미지<br>OK</th><th style="width:13mm;text-align:center">영상<br>OK</th></tr>
-    <tr><td class="no">1</td><td class="blk">상황<span>누가 · 어디서 · 와이드</span></td><td></td><td class="cam">wide shot · eye-level</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td class="no">2</td><td class="blk">문제<span>불편 · 표정 클로즈업</span></td><td></td><td class="cam">close-up</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td class="no">3</td><td class="blk">제품 등장<span>손 · 라벨이 보이게</span></td><td></td><td class="cam">close-up · slow push-in</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td class="no">4</td><td class="blk">변화<span>써 본 뒤 달라진 모습</span></td><td></td><td class="cam">medium shot</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td class="no">5</td><td class="blk">감정<span>변화 2 · 웃음 · 여유</span></td><td></td><td class="cam">medium close-up</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td class="no">6</td><td class="blk">엔딩 카드<span>제품 + 글자 넣을 빈 공간</span></td><td></td><td class="cam">static · product on one side</td><td class="sec">4초</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td></tr>
+  <h3 class="top">5교시 실습 안내 <span class="opt">슬라이드 42</span></h3>
+  <table class="run" style="margin:0">
+    <tr><th>#</th><th>단계</th><th>할 일</th><th style="text-align:center">체크</th></tr>
+    <tr><td>1</td><td>고르기</td><td>EP1 302호 퇴근은 9시 / EP2 B01호 알바 세 개 / EP3 401호 편집자의 밤</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>2</td><td>재료</td><td>공용 폴더 "5회차 AI 드라마"에서 내 편 + 공통 폴더 복사: 씬 이미지 · 영상 · 내레이션 mp3 · 공통 컷</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>3</td><td>편집표</td><td>이 워크북의 내 편 편집표 — 씬 · 길이 · 소리 · 효과</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>4</td><td>목표</td><td>16:9 · 2~3분 · 일곱 겹 + 시그니처 하나</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>5</td><td>끝나면</td><td>내보내기 → 옆자리와 크로스오버 장면 비교 · 같은 편을 고른 사람끼리 막히면 서로 돕기</td><td class="c"><span class="cb"></span></td></tr>
   </table>
-  <div class="chips"><b>프롬프트 공식 여섯 칸 (3회차)</b><span>누가 · 무엇</span><span>어디서</span><span>동작</span><span>카메라</span><span>빛 · 분위기</span><span>하지 말 것</span> · 마스터 프롬프트가 영어로 바꿔 줌</div>
+</section>
 
-  <div class="grid2" style="gap:4mm;grid-template-columns:1.1fr 1fr">
-    <div class="box" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">일관성 체크 <span class="opt">같은 인물 · 같은 제품 · 같은 빛 = 한 편의 광고</span></h3>
-      <ul class="check" style="margin:0;font-size:9pt">
-        <li style="margin-bottom:0.8mm">인물 기준 이미지 한 장을 정하고 저장</li>
-        <li style="margin-bottom:0.8mm">모든 컷에 기준 이미지 + 제품 사진 첨부</li>
-        <li style="margin-bottom:0.8mm">제품 모양 · 라벨이 사진 그대로</li>
-        <li style="margin-bottom:0.8mm">6컷이 같은 시간대 · 빛 · 색 톤</li>
-        <li style="margin:0">한 컷에 동작 하나 · 카메라 움직임 하나</li>
-      </ul>
+<!-- 10. 4교시 · 다섯 단계 · 편집 레이어 일곱 -->
+<section class="page">
+  <div class="kicker">4교시 · ⑦ AI 드라마 · D 생성 · E 편집 · 슬라이드 30–36</div>
+  <h1>AI 드라마 만드는 다섯 단계 · 편집 레이어 일곱</h1>
+  <p class="lead" style="margin-bottom:2mm;font-size:10pt">오늘 편집할 재료는 강사가 ①~⑤를 해 둔 것. <strong>6회차에 AI로 대표작을 만들 사람</strong>은 이 순서대로 재료를 준비해 오면 돼요.</p>
+  <div class="st5">
+    <div><i>①</i><b>캐릭터 시트</b><span class="tool">ChatGPT 이미지</span><ul><li>전신 3면 · 표정 셋</li><li>옷 · 소품 · 색으로 알아볼 표시</li><li>정면 기준 얼굴 1장 → 씬마다 첨부</li></ul></div>
+    <div><i>②</i><b>대본 10씬</b><span class="tool">사람 + ChatGPT</span><ul><li>씬마다 화면 · 내레이션 · 소리</li><li>1씬 3초 안에 상황, 8~9씬 변화, 10씬 여운</li><li>대사는 얼굴 없이</li></ul></div>
+    <div><i>③</i><b>씬 이미지</b><span class="tool">ChatGPT 이미지</span><ul><li>한 편 = 한 채팅</li><li>시트 + 기준 얼굴 매번 첨부</li><li>공통 스타일 문장 · 가로 3:2</li></ul></div>
+    <div><i>④</i><b>영상</b><span class="tool">CapCut AI 동영상</span><ul><li>5초 · 움직임은 작게 하나</li><li>no talking, no lip movement</li><li>편당 5개 · 컷마다 2~3번</li></ul></div>
+    <div><i>⑤</i><b>내레이션</b><span class="tool">Fish Audio</span><ul><li>주인공 목소리 고정</li><li>한 줄씩 파일 (EP1_N1.mp3)</li><li>1초에 4~5글자</li></ul></div>
+    <div class="e"><i>⑥</i><b>편집</b><span class="tool">CapCut · 사람</span>오늘의 실습 · 아래 일곱 겹</div>
+  </div>
+  <p class="muted" style="margin:0 0 3mm">편당 이미지 17장 (메인 10 + 인서트 7) 중 영상은 5개만 — 나머지는 편집에서 키프레임으로 살린다. 실존 인물을 닮지 않은 가상 인물이라고 프롬프트에 꼭 적기.</p>
+
+  <h3 class="top">그냥 붙이면 재미없다 · 편집 레이어 일곱 <span class="opt">5교시에 넣을 때마다 체크 · 재미는 컷이 아니라 소리와 타이밍에서</span></h3>
+  <table class="lay" style="margin-bottom:3mm">
+    <tr><th>#</th><th style="width:29mm">레이어</th><th>무엇을</th><th style="width:50mm">CapCut에서</th><th style="width:15mm;text-align:center">따라하기</th><th style="width:11mm;text-align:center">넣음</th></tr>
+    <tr><td>1</td><td class="nm">오프닝 타이틀</td><td>시리즈 제목 + 편 제목, 세 편 같은 디자인</td><td class="cc2">텍스트 템플릿 → 내 스타일 저장</td><td class="f">06</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>2</td><td class="nm">내레이션 J컷</td><td>목소리가 장면보다 0.5~1초 먼저</td><td class="cc2">오디오 클립을 앞으로 당기기</td><td class="f">04</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>3</td><td class="nm">대사 처리</td><td>말하는 얼굴 대신 뒷모습 · 전화 · 메신저</td><td class="cc2">L컷 · 텍스트 팝업</td><td class="f">04</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>4</td><td class="nm">소리 두 겹</td><td>앰비언스 + 효과음</td><td class="cc2">앰비언스 −25dB · 효과음</td><td class="f">05</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>5</td><td class="nm">음악 큐 2~3개</td><td>바뀌는 지점에서만 · 무음 한 번</td><td class="cc2">−15~−20dB · 덕킹</td><td class="f">05</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>6</td><td class="nm">색 두 톤</td><td>현재 (차분) / 따뜻한 순간 · 회상</td><td class="cc2">조정 레이어 · 필터 30~50%</td><td class="f">06</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>7</td><td class="nm">엔딩 · 다음 화</td><td>공통 엔딩 컷 + 다음 화 한 줄 + 크레딧</td><td class="cc2">엔딩 카드 · AI 생성 표시</td><td class="f">06</td><td class="c"><span class="cb"></span></td></tr>
+  </table>
+
+  <h3 class="top">대사 처리 · AI는 입을 맞추지 못한다 <span class="opt">내 편에서 쓴 방법에 체크</span></h3>
+  <div class="dlg">
+    <div><span class="cb"></span><b style="display:inline">뒷모습 · 어깨 너머</b><br>말하는 사람은 뒷모습, 화면은 듣는 사람 표정 <span>(EP1 회의실)</span></div>
+    <div><span class="cb"></span><b style="display:inline">전화 · 영상통화</b><br>전화 필터(EQ)로 목소리, 화면은 옆모습 <span>(EP2 엄마)</span></div>
+    <div><span class="cb"></span><b style="display:inline">메신저 팝업</b><br>알림음 + 텍스트 애니메이션, 썼다 지우기 <span>(EP1 계단)</span></div>
+    <div><span class="cb"></span><b style="display:inline">내레이션 · 속마음</b><br>말 대신 생각 — 대사보다 더 솔직하게</div>
+  </div>
+  <p class="muted" style="margin:0">L컷: 목소리는 이어지고 화면은 듣는 사람에게 — 4회차 브이로그와 같은 기술.</p>
+</section>
+
+<!-- EP1 편집표 -->
+<section class="page">
+  <div class="kicker">5교시 · AI 드라마 편집 · 편집표 EP1 · 슬라이드 42</div>
+  <h1>EP1 · 302호 · 퇴근은 9시 <span style="font-size:13pt;color:var(--sage);font-weight:700">편집표</span></h1>
+  <div class="eph">
+    <div><b>주인공</b>서지우 · 27 · 광고대행사 2년 차 마케터 · 302호<br><span style="color:var(--sage)">지우: 20대 후반 여성 · 낮고 차분 · 조금 지친 톤</span></div>
+    <div><b>한 줄</b>하루 종일 "네, 알겠습니다"만 말한 날, 나한테 하나쯤 해 주기로 한다<br><span style="color:var(--sage)"><b style="display:inline;font-size:8.2pt">색</b> 낮 사무실은 차갑게 (청회색) → 8씬부터 따뜻하게 (주황 가로등)</span></div>
+    <div class="sig"><b>시그니처 · 시간 · 반복</b>점프컷 몽타주 · 시계 인서트 · 화면 분할 (아침 vs 밤) · 메신저 알림 리듬 · 무음 한 번</div>
+  </div>
+  <div class="legend"><span><i class="vd">영상</i><b>영상 컷 (5초)</b> S01_main · S05_insert · S08_main · S08_insert2 · S10_main</span><span><i class="kf">키프</i><b>이미지 컷</b> 키프레임으로 천천히 확대 (100% → 110%) 또는 옆으로 조금 이동 · 짧은 인서트 (2초 안팎)는 그대로 OK</span></div>
+  <table class="ept" style="margin-bottom:2.5mm">
+    <tr><th style="text-align:center">#</th><th>씬 · 컷</th><th>영상 · 이미지</th><th style="text-align:center">길이</th><th>소리</th><th>화면 효과</th><th style="text-align:center">확인</th></tr>
+    <tr><td>0</td><td class="cut">오프닝 타이틀 「그 빌라의 하루 · EP1 302호 · 퇴근은 9시」</td><td class="vi"><i class="tx">텍스트</i>타이틀</td><td class="len">3초</td><td class="snd">지하철 앰비언스 먼저 (J컷)</td><td>시리즈 텍스트 템플릿</td><td class="c"><span class="cb"></span></td></tr><tr><td>1</td><td class="cut">S01 main → insert</td><td class="vi"><i class="vd">영상</i>S01 main<br><i class="kf">키프</i>insert</td><td class="len">8초</td><td class="snd">N1 · 알림음</td><td>알림 팝업 자막</td><td class="c"><span class="cb"></span></td></tr><tr><td>2</td><td class="cut">S02 main ×3 점프컷 + insert</td><td class="vi"><i class="kf">키프</i>S02 main<br><i class="kf">키프</i>insert</td><td class="len">8초</td><td class="snd">키보드 · 알림음 3번</td><td>알림음 박자에 컷</td><td class="c"><span class="cb"></span></td></tr><tr><td>3</td><td class="cut">S03 main</td><td class="vi"><i class="kf">키프</i>S03 main</td><td class="len">8초</td><td class="snd">D1 → 정적 1초 → D2</td><td>팀장 얼굴 없음</td><td class="c"><span class="cb"></span></td></tr><tr><td>4</td><td class="cut">S04 main → insert</td><td class="vi"><i class="kf">키프</i>S04 main<br><i class="kf">키프</i>insert</td><td class="len">10초</td><td class="snd">N2</td><td>썼다 지우는 메시지</td><td class="c"><span class="cb"></span></td></tr><tr><td>5</td><td class="cut">S05 main → 화면 분할 (S02 / S05) → insert</td><td class="vi"><i class="kf">키프</i>S05 main<br><i class="vd">영상</i>insert</td><td class="len">12초</td><td class="snd">N3 · 엔터 "탁"</td><td>분할 → 매치 컷</td><td class="c"><span class="cb"></span></td></tr><tr><td>6</td><td class="cut">S06 main → 공통 S03 (편의점 외관)</td><td class="vi"><i class="kf">키프</i>S06 main<br><i class="kf">키프</i>공통 S03</td><td class="len">8초</td><td class="snd">N4 · 발소리</td><td>디졸브</td><td class="c"><span class="cb"></span></td></tr><tr><td>7</td><td class="cut">S07 main</td><td class="vi"><i class="kf">키프</i>S07 main</td><td class="len">6초</td><td class="snd">D3 · D4 · 바코드</td><td>—</td><td class="c"><span class="cb"></span></td></tr><tr><td>8</td><td class="cut">S08 main → insert → insert2 <span class="opt">(선택: 공통 S04 2초)</span></td><td class="vi"><i class="vd">영상</i>S08 main<br><i class="kf">키프</i>insert<br><i class="vd">영상</i>insert2<br><i class="vd">영상</i>공통 S04</td><td class="len">14초</td><td class="snd">빗소리 → <b>무음 2초</b> → 음악</td><td>메시지 자막</td><td class="c"><span class="cb"></span></td></tr><tr><td>9</td><td class="cut">S09 main → insert</td><td class="vi"><i class="kf">키프</i>S09 main<br><i class="kf">키프</i>insert</td><td class="len">10초</td><td class="snd">N6</td><td>색온도 따뜻하게</td><td class="c"><span class="cb"></span></td></tr><tr><td>10</td><td class="cut">S10 main → 공통 S02 (창문 셋)</td><td class="vi"><i class="vd">영상</i>S10 main<br><i class="kf">키프</i>공통 S02</td><td class="len">10초</td><td class="snd">N7 · 음악 크게</td><td>엔딩 카드 · 다음 화</td><td class="c"><span class="cb"></span></td></tr><tr><td>11</td><td class="cut">크레딧</td><td class="vi"><i class="tx">텍스트</i>크레딧</td><td class="len">4초</td><td class="snd">음악 페이드</td><td>"이미지 · 영상 AI 생성 · 편집 ○○○"</td><td class="c"><span class="cb"></span></td></tr>
+    <tr class="tot"><td></td><td colspan="2">내 완성 길이 <span class="blank" style="min-width:12mm"></span>분 <span class="blank" style="min-width:10mm"></span>초 <span class="opt">(목표 2~3분)</span></td><td colspan="4" style="font-weight:400;color:var(--sage)">N = 내레이션 · D = 대사 · 공통 S02 창문 셋 · S03 편의점 외관 · S04 창가 와이드</td></tr>
+  </table>
+  <h3 class="top" style="margin-bottom:1mm">내레이션 · 대사 파일 순서 <span class="opt">mp3 한 줄씩 · 해당 씬 아래 오디오 트랙에 · <b style="color:var(--blue)">N</b> 내레이션 · <b style="color:var(--green)">D</b> 대사</span></h3>
+  <div class="files"><span class=""><b>EP1_N1</b>지우</span><span class="d"><b>EP1_D1</b>팀장</span><span class="d"><b>EP1_D2</b>지우</span><span class=""><b>EP1_N2</b>지우</span><span class=""><b>EP1_N3</b>지우</span><span class=""><b>EP1_N4</b>지우</span><span class="d"><b>EP1_D3</b>알바생 · EP2 도윤</span><span class="d"><b>EP1_D4</b>지우</span><span class=""><b>EP1_N6</b>지우</span><span class=""><b>EP1_N7</b>지우</span></div>
+  <div class="box" style="padding:2.4mm 3.5mm;margin:0 0 2.5mm"><p style="margin:0;font-size:8.8pt;line-height:1.45">8씬이 이 편의 핵심: 빗소리 → 모든 소리 끊김 2초 → 작은 웃음과 함께 음악. 캔커피는 누가 놓았는지 보여 주지 않기 (EP2에서 공개).</p></div>
+  <div class="rec">
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">콜드 오픈 선택안</b> <span style="font-size:8.6pt">10씬 달리는 컷 3초 → 자막 "13시간 전" → 1씬</span></p>
+      <p style="margin:0"><span class="cb"></span>시간순으로 &nbsp; <span class="cb"></span>콜드 오픈으로 &nbsp;→ 이유는 편집자의 선택 쪽에</p>
     </div>
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">내레이션 · 엔딩 카드 <span class="opt">컷마다 한 문장 이하</span></h3>
-      <p style="margin:0 0 1.2mm;font-size:9pt">마지막 문장 (제품 이름) <span class="blank" style="min-width:34mm"></span></p>
-      <p style="margin:0 0 1.2mm;font-size:9pt">목소리 느낌 <span class="blank" style="min-width:52mm"></span></p>
-      <p style="margin:0 0 1.2mm;font-size:9pt">엔딩 카드 · 제품명 <span class="blank" style="min-width:40mm"></span></p>
-      <p style="margin:0;font-size:9pt">한 줄 <span class="blank" style="min-width:22mm"></span> 어디서 <span class="blank" style="min-width:22mm"></span></p>
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">엔딩 카드</b> <span style="font-size:8.6pt">다음 화 · B01호 · 알바 세 개</span></p>
+      <p style="margin:0">파일명 <span class="blank" style="min-width:52mm"></span> <span class="cb" style="margin-left:2mm"></span>내보냄</p>
     </div>
   </div>
 </section>
 
-<!-- 13. ⑦ 마스터 프롬프트 · 따라하기 04 · 지킬 선 -->
+<!-- EP2 편집표 -->
 <section class="page">
-  <div class="kicker">3교시 · ⑦ AI 영상 · D 생성 · E 편집 · 실습</div>
-  <h1>마스터 프롬프트 · 6컷 → 20초 광고</h1>
-  <div class="box" style="padding:3mm 4mm;margin-bottom:3mm">
-    <h3 class="top">마스터 프롬프트 쓰는 법 <span class="opt">프롬프트 전문은 따로 나눠 준 한 장 배포물 "AI 숏드라마 광고 마스터 프롬프트" · 단톡방 파일 "AI숏드라마광고_만들기_프롬프트"</span></h3>
-    <div class="mp">
-      <div><b>① 이야기 한 줄</b>앞쪽 다섯 칸 · 내가 씀</div>
-      <div><b>② 인물 기준 이미지</b>얼굴 · 옷 · 분위기 고정</div>
-      <div><b>③ 6컷 이미지</b>한 장씩, 제품은 사진 그대로</div>
-      <div><b>④ 영상 프롬프트</b>컷마다 5초, 움직임 하나</div>
-      <div><b>⑤ 내레이션 · 자막</b>Fish Audio용 대본 · 엔딩 카드</div>
-      <div><b>⑥ 편집표</b>순서 · 초 · 효과 · 음악</div>
+  <div class="kicker">5교시 · AI 드라마 편집 · 편집표 EP2 · 슬라이드 42</div>
+  <h1>EP2 · B01호 · 알바 세 개 <span style="font-size:13pt;color:var(--sage);font-weight:700">편집표</span></h1>
+  <div class="eph">
+    <div><b>주인공</b>한도윤 · 24 · 졸업 유예 취준생 · B01호 반지하<br><span style="color:var(--sage)">도윤: 20대 중반 남성 · 밝지만 살짝 쉰 톤 · 조금 빠르게</span></div>
+    <div><b>한 줄</b>알바 세 개 사이에 면접 하나. 대답하지 못한 질문의 답은 오늘 하루였다<br><span style="color:var(--sage)"><b style="display:inline;font-size:8.2pt">색</b> 아침 회색 → 낮 밝게 → 면접 차갑게 → 밤 편의점 형광 흰색 → 마지막 반지하 창 따뜻하게</span></div>
+    <div class="sig"><b>시그니처 · 리듬 · 교차</b>음악 박자에 맞춘 알바 몽타주 · 스피드 램프 · 면접과 알바의 교차편집 · 전화 J컷 · 회상 흑백</div>
+  </div>
+  <div class="legend"><span><i class="vd">영상</i><b>영상 컷 (5초)</b> S01_insert · S03_main · S06_main · S09_main · S10_insert</span><span><i class="kf">키프</i><b>이미지 컷</b> 키프레임으로 천천히 확대 (100% → 110%) 또는 옆으로 조금 이동 · 짧은 인서트 (2초 안팎)는 그대로 OK</span></div>
+  <table class="ept" style="margin-bottom:2.5mm">
+    <tr><th style="text-align:center">#</th><th>씬 · 컷</th><th>영상 · 이미지</th><th style="text-align:center">길이</th><th>소리</th><th>화면 효과</th><th style="text-align:center">확인</th></tr>
+    <tr><td>0</td><td class="cut">오프닝 타이틀 「그 빌라의 하루 · EP2 B01호 · 알바 세 개」</td><td class="vi"><i class="tx">텍스트</i>타이틀</td><td class="len">3초</td><td class="snd">알람 소리 먼저 (J컷)</td><td>시리즈 텍스트 템플릿</td><td class="c"><span class="cb"></span></td></tr><tr><td>1</td><td class="cut">S01 main → insert (2배속)</td><td class="vi"><i class="kf">키프</i>S01 main<br><i class="vd">영상</i>insert</td><td class="len">10초</td><td class="snd">N1 · 발소리</td><td>속도 대비</td><td class="c"><span class="cb"></span></td></tr><tr><td>2</td><td class="cut">S02 main · insert</td><td class="vi"><i class="kf">키프</i>S02 main<br><i class="kf">키프</i>insert</td><td class="len">6초</td><td class="snd">음악 시작 · 스팀</td><td><b>박자마다 컷</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>3</td><td class="cut">S03 main · insert</td><td class="vi"><i class="vd">영상</i>S03 main<br><i class="kf">키프</i>insert</td><td class="len">8초</td><td class="snd">바람 · 진동</td><td><b>스피드 램프</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>4</td><td class="cut">S04 main</td><td class="vi"><i class="kf">키프</i>S04 main</td><td class="len">7초</td><td class="snd">N2 · 음악 뚝</td><td>—</td><td class="c"><span class="cb"></span></td></tr><tr><td>5</td><td class="cut">S05 main → insert</td><td class="vi"><i class="kf">키프</i>S05 main<br><i class="kf">키프</i>insert</td><td class="len">8초</td><td class="snd">초침</td><td>색 차갑게</td><td class="c"><span class="cb"></span></td></tr><tr><td>6</td><td class="cut">S06 main + 흑백 플래시 (S01 · S02 · S03 각 0.5초)</td><td class="vi"><i class="vd">영상</i>S06 main<br><i class="kf">키프</i>플래시는 앞 컷</td><td class="len">10초</td><td class="snd">D1 → 정적 → D2 (L컷)</td><td><b>교차편집 · 흑백</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>7</td><td class="cut">S07 main</td><td class="vi"><i class="kf">키프</i>S07 main</td><td class="len">10초</td><td class="snd">벨소리 (J컷) · D3 · D4</td><td>노을 색</td><td class="c"><span class="cb"></span></td></tr><tr><td>8</td><td class="cut">S08 main → 공통 S04 (창가 와이드) → insert</td><td class="vi"><i class="kf">키프</i>S08 main<br><i class="vd">영상</i>공통 S04<br><i class="kf">키프</i>insert</td><td class="len">14초</td><td class="snd">D5 · D6 · D7 · 빗소리</td><td>크로스오버</td><td class="c"><span class="cb"></span></td></tr><tr><td>9</td><td class="cut">S09 main → insert2 → 컬러 플래시</td><td class="vi"><i class="vd">영상</i>S09 main<br><i class="kf">키프</i>insert2</td><td class="len">12초</td><td class="snd">냉장고 웅 → 음악</td><td>메시지 자막 · 같은 컷 컬러로</td><td class="c"><span class="cb"></span></td></tr><tr><td>10</td><td class="cut">S10 main → insert → 공통 S02 (창문 셋)</td><td class="vi"><i class="kf">키프</i>S10 main<br><i class="vd">영상</i>insert<br><i class="kf">키프</i>공통 S02</td><td class="len">12초</td><td class="snd">N4 · 음악</td><td>1씬과 같은 구도 · 엔딩 카드</td><td class="c"><span class="cb"></span></td></tr><tr><td>11</td><td class="cut">크레딧</td><td class="vi"><i class="tx">텍스트</i>크레딧</td><td class="len">4초</td><td class="snd">음악 페이드</td><td>"이미지 · 영상 AI 생성 · 편집 ○○○"</td><td class="c"><span class="cb"></span></td></tr>
+    <tr class="tot"><td></td><td colspan="2">내 완성 길이 <span class="blank" style="min-width:12mm"></span>분 <span class="blank" style="min-width:10mm"></span>초 <span class="opt">(목표 2~3분)</span></td><td colspan="4" style="font-weight:400;color:var(--sage)">N = 내레이션 · D = 대사 · 공통 S02 창문 셋 · S03 편의점 외관 · S04 창가 와이드</td></tr>
+  </table>
+  <h3 class="top" style="margin-bottom:1mm">내레이션 · 대사 파일 순서 <span class="opt">mp3 한 줄씩 · 해당 씬 아래 오디오 트랙에 · <b style="color:var(--blue)">N</b> 내레이션 · <b style="color:var(--green)">D</b> 대사</span></h3>
+  <div class="files"><span class=""><b>EP2_N1</b>도윤</span><span class=""><b>EP2_N2</b>도윤</span><span class="d"><b>EP2_D1</b>면접관</span><span class="d"><b>EP2_D2</b>도윤</span><span class="d"><b>EP2_D3</b>엄마 · 전화</span><span class="d"><b>EP2_D4</b>도윤</span><span class="d"><b>EP2_D5</b>도윤</span><span class="d"><b>EP2_D6</b>지우 · EP1</span><span class="d"><b>EP2_D7</b>도윤 · 작게</span><span class=""><b>EP2_N4</b>도윤</span></div>
+  <div class="box" style="padding:2.4mm 3.5mm;margin:0 0 2.5mm"><p style="margin:0;font-size:8.8pt;line-height:1.45">6씬 면접 정적에 오늘 아침 컷을 0.5초씩 흑백으로 → 9씬에서 같은 컷을 컬러로 다시. 7씬 벨소리는 6씬 끝에 미리 (J컷).</p></div>
+  <div class="rec">
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">콜드 오픈 선택안</b> <span style="font-size:8.6pt">6씬 "도윤 씨만의 강점은 뭔가요?" 소리 + 검은 화면 2초 → 1씬</span></p>
+      <p style="margin:0"><span class="cb"></span>시간순으로 &nbsp; <span class="cb"></span>콜드 오픈으로 &nbsp;→ 이유는 편집자의 선택 쪽에</p>
     </div>
-    <ol class="steps" style="margin:0;font-size:9.3pt">
-      <li>ChatGPT 새 채팅 → 제품 사진 한 장 첨부 + 배포물의 프롬프트를 통째로 붙여 넣기</li>
-      <li>맨 아래 [내 정보]만 내 것으로 바꾸기 · 이야기 한 줄은 앞쪽 다섯 칸 그대로</li>
-      <li>한 단계씩: 이상하면 "다시", 괜찮으면 "다음" · 이미지가 나올 때마다 6컷 표의 '이미지 OK'에 체크</li>
-      <li>이미지 + 영상 프롬프트 → CapCut 이미지 → 영상 · 내레이션 대본 → Fish Audio · 편집표대로 따라하기 04</li>
-    </ol>
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">엔딩 카드</b> <span style="font-size:8.6pt">다음 화 · 401호 · 편집자의 밤</span></p>
+      <p style="margin:0">파일명 <span class="blank" style="min-width:52mm"></span> <span class="cb" style="margin-left:2mm"></span>내보냄</p>
+    </div>
+  </div>
+</section>
+
+<!-- EP3 편집표 -->
+<section class="page">
+  <div class="kicker">5교시 · AI 드라마 편집 · 편집표 EP3 · 슬라이드 42</div>
+  <h1>EP3 · 401호 · 편집자의 밤 <span style="font-size:13pt;color:var(--sage);font-weight:700">편집표</span></h1>
+  <div class="eph">
+    <div><b>주인공</b>강민호 · 29 · 프리랜서 영상 편집자 · 401호<br><span style="color:var(--sage)">민호: 20대 후반 남성 · 낮고 건조 · 느리게, 끝을 흐리듯</span></div>
+    <div><b>한 줄</b>남의 인생을 편집하던 사람이, 처음으로 자기 하루를 편집한다<br><span style="color:var(--sage)"><b style="display:inline;font-size:8.2pt">색</b> 방 안 차가운 모니터 청색 → 회상은 따뜻한 필름 → 옥상 밤은 도시 불빛 주황</span></div>
+    <div class="sig"><b>시그니처 · 화면 · 메타</b>프리즈 프레임 자기소개 · 화면 속 화면 · 렌더링 타임랩스 · 회상 필름 톤 · 마지막 16:9 → 9:16</div>
+  </div>
+  <div class="legend"><span><i class="vd">영상</i><b>영상 컷 (5초)</b> S01_main · S05_insert · S06_main · S09_insert · S10_main</span><span><i class="kf">키프</i><b>이미지 컷</b> 키프레임으로 천천히 확대 (100% → 110%) 또는 옆으로 조금 이동 · 짧은 인서트 (2초 안팎)는 그대로 OK</span></div>
+  <table class="ept" style="margin-bottom:2.5mm">
+    <tr><th style="text-align:center">#</th><th>씬 · 컷</th><th>영상 · 이미지</th><th style="text-align:center">길이</th><th>소리</th><th>화면 효과</th><th style="text-align:center">확인</th></tr>
+    <tr><td>0</td><td class="cut">오프닝 타이틀 「그 빌라의 하루 · EP3 401호 · 편집자의 밤」</td><td class="vi"><i class="tx">텍스트</i>타이틀</td><td class="len">3초</td><td class="snd">키보드 소리 먼저 (J컷)</td><td>시리즈 텍스트 템플릿</td><td class="c"><span class="cb"></span></td></tr><tr><td>1</td><td class="cut">S01 main → insert</td><td class="vi"><i class="vd">영상</i>S01 main<br><i class="kf">키프</i>insert</td><td class="len">9초</td><td class="snd">키보드 · 클릭</td><td><b>프리즈 프레임 + 자기소개 자막</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>2</td><td class="cut">S02 main → insert</td><td class="vi"><i class="kf">키프</i>S02 main<br><i class="kf">키프</i>insert</td><td class="len">9초</td><td class="snd">N1 · 결혼식 음악 작게</td><td><b>화면 속 화면</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>3</td><td class="cut">S03 main</td><td class="vi"><i class="kf">키프</i>S03 main</td><td class="len">10초</td><td class="snd">연결음 · D1 (전화 필터) · D2</td><td>노트북 프레임</td><td class="c"><span class="cb"></span></td></tr><tr><td>4</td><td class="cut">S04 main → insert</td><td class="vi"><i class="kf">키프</i>S04 main<br><i class="kf">키프</i>insert</td><td class="len">9초</td><td class="snd">냉장고 웅 · N2</td><td>한 박자 쉬고 자막</td><td class="c"><span class="cb"></span></td></tr><tr><td>5</td><td class="cut">S05 main → insert (폰 → 전체 화면)</td><td class="vi"><i class="kf">키프</i>S05 main<br><i class="vd">영상</i>insert</td><td class="len">12초</td><td class="snd">N3 · 파도</td><td><b>회상 필름 톤</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>6</td><td class="cut">S06 main</td><td class="vi"><i class="vd">영상</i>S06 main</td><td class="len">8초</td><td class="snd">N4 · 팬 소리</td><td><b>타임랩스 4~8배</b></td><td class="c"><span class="cb"></span></td></tr><tr><td>7</td><td class="cut">S07 main → insert → 공통 S04 (창가 와이드)</td><td class="vi"><i class="kf">키프</i>S07 main<br><i class="kf">키프</i>insert<br><i class="vd">영상</i>공통 S04</td><td class="len">12초</td><td class="snd">N5 · 빗소리 · 바코드</td><td>시선 컷 · 크로스오버</td><td class="c"><span class="cb"></span></td></tr><tr><td>8</td><td class="cut">S08 main → insert</td><td class="vi"><i class="kf">키프</i>S08 main<br><i class="kf">키프</i>insert</td><td class="len">9초</td><td class="snd">바람</td><td>손떨림 효과</td><td class="c"><span class="cb"></span></td></tr><tr><td>9</td><td class="cut">S09 main → insert</td><td class="vi"><i class="kf">키프</i>S09 main<br><i class="vd">영상</i>insert</td><td class="len">10초</td><td class="snd">N6 · 음악 시작</td><td>폰 프레임 → 줌인</td><td class="c"><span class="cb"></span></td></tr><tr><td>10</td><td class="cut">S10 main → <b>9:16 전환</b> → 세로 인트로 (S08 · S09 컷) → 공통 S02</td><td class="vi"><i class="vd">영상</i>S10 main<br><i class="kf">키프</i>공통 S02</td><td class="len">15초</td><td class="snd">N7 · 엔터 · 음악</td><td><b>비율 전환</b> · 엔딩 카드</td><td class="c"><span class="cb"></span></td></tr><tr><td>11</td><td class="cut">크레딧</td><td class="vi"><i class="tx">텍스트</i>크레딧</td><td class="len">4초</td><td class="snd">음악 페이드</td><td>"이미지 · 영상 AI 생성 · 편집 ○○○"</td><td class="c"><span class="cb"></span></td></tr>
+    <tr class="tot"><td></td><td colspan="2">내 완성 길이 <span class="blank" style="min-width:12mm"></span>분 <span class="blank" style="min-width:10mm"></span>초 <span class="opt">(목표 2~3분)</span></td><td colspan="4" style="font-weight:400;color:var(--sage)">N = 내레이션 · D = 대사 · 공통 S02 창문 셋 · S03 편의점 외관 · S04 창가 와이드</td></tr>
+  </table>
+  <h3 class="top" style="margin-bottom:1mm">내레이션 · 대사 파일 순서 <span class="opt">mp3 한 줄씩 · 해당 씬 아래 오디오 트랙에 · <b style="color:var(--blue)">N</b> 내레이션 · <b style="color:var(--green)">D</b> 대사</span></h3>
+  <div class="files"><span class=""><b>EP3_N1</b>민호</span><span class="d"><b>EP3_D1</b>클라이언트 · 전화</span><span class="d"><b>EP3_D2</b>민호</span><span class=""><b>EP3_N2</b>민호</span><span class=""><b>EP3_N3</b>민호</span><span class=""><b>EP3_N4</b>민호</span><span class=""><b>EP3_N5</b>민호</span><span class=""><b>EP3_N6</b>민호</span><span class=""><b>EP3_N7</b>민호</span></div>
+  <div class="box" style="padding:2.4mm 3.5mm;margin:0 0 2.5mm"><p style="margin:0;font-size:8.8pt;line-height:1.45"><b>9:16 전환:</b> 10씬에서 프로젝트 복사 → 복사본 비율 9:16 → 내보낸 세로 영상을 원래 16:9 위에 올려 가운데 (양옆 검정) → 엔터 소리에 맞춰 키프레임으로 등장.</p></div>
+  <div class="rec">
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">콜드 오픈 선택안</b> <span style="font-size:8.6pt">10씬 9:16 세로 브이로그 컷 3초 → 자막 "13시간 전" → 16:9로 1씬</span></p>
+      <p style="margin:0"><span class="cb"></span>시간순으로 &nbsp; <span class="cb"></span>콜드 오픈으로 &nbsp;→ 이유는 편집자의 선택 쪽에</p>
+    </div>
+    <div class="box line" style="margin:0;padding:2.4mm 3.5mm">
+      <p><b style="color:var(--pine)">엔딩 카드</b> <span style="font-size:8.6pt">시리즈 마지막 편 — 엔딩 한 줄은 직접 정하기</span></p>
+      <p style="margin:0">파일명 <span class="blank" style="min-width:52mm"></span> <span class="cb" style="margin-left:2mm"></span>내보냄</p>
+    </div>
+  </div>
+</section>
+
+<!-- 따라하기 03 · 04 -->
+<section class="page">
+  <div class="kicker">5교시 · AI 드라마 편집 · 따라하기 · 슬라이드 43–44</div>
+  <h1>가편집 · 내레이션 J컷 · 대사 L컷</h1>
+  <div class="cyc">
+    <div class="hd"><span class="no">03</span><h3>가편집 · 이야기 먼저<span class="why">효과는 나중에 · 먼저 메인 컷 10개와 내레이션으로 이야기가 흐르게</span></h3><span class="tag">따라하기 03 / 6</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>16:9 새 프로젝트 → 재료 폴더 전체 가져오기</li>
+        <li>편집표 순서대로 씬 메인 컷만 메인 트랙에 (씬당 5~10초)</li>
+        <li>이미지 컷은 키프레임으로 천천히 확대 (100% → 110%)</li>
+        <li>내레이션 mp3를 해당 씬 아래 오디오 트랙에</li>
+        <li>처음부터 보며 길이만 맞추기 → 2분 안팎</li>
+      </ol>
+      <div class="aside"><b>키프레임 두 개</b>클립 맨 앞에서 크기 100% 키프레임 → 맨 끝으로 가서 110%. 영상 컷 (5초)은 그대로 두기.<br><b style="margin-top:1mm">미디어 없음 방지</b>가져온 뒤에는 원본 폴더 · 파일 이름을 바꾸지 않기</div>
+    </div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>메인 컷 10개 + 내레이션이 순서대로 · 2분 안팎</span><span class="done">가편집 길이 <span class="blank" style="min-width:14mm"></span> · 완료 <span class="cb"></span></span></div>
   </div>
 
   <div class="cyc">
-    <div class="hd"><span class="no">04</span><h3>AI 6컷 → 20초 광고 잇기<span class="why">3회차 색 · 키프레임 · 자동 캡션 + 4회차 덕킹을 한 번에</span></h3><span class="tag">따라하기 04 / 5</span></div>
+    <div class="hd"><span class="no">04</span><h3>내레이션 J컷 · 대사 L컷<span class="why">말하는 얼굴이 안 보여도 대사가 자연스럽게 · 4회차 브이로그 L컷과 같은 기술</span></h3><span class="tag">따라하기 04 / 6</span></div>
     <div class="body">
       <ol class="steps">
-        <li>9:16 새 프로젝트 → AI 영상 6컷을 순서대로 메인 트랙 (컷당 3~4초)</li>
-        <li>이상한 프레임(손 · 얼굴 · 글자) 있는 부분은 <kbd>Q</kbd> · <kbd>W</kbd>로 잘라 내기</li>
-        <li>조정으로 밝기 · 색온도 맞추고 전체에 복사 (같은 톤)</li>
-        <li>내레이션 mp3 → 오디오 트랙 → 자동 캡션 → 강조 단어 하나</li>
-        <li>음악 <strong>−20dB</strong> + 엔딩 카드 (제품명 · 한 줄 · 어디서)</li>
+        <li>내레이션 클립을 장면 시작보다 0.5~1초 앞으로 (J컷)</li>
+        <li>대사 장면: 말하는 사람 화면 대신 뒷모습 · 손 · 듣는 사람 컷</li>
+        <li>목소리는 이어지게 두고 화면만 다음 컷으로 (L컷)</li>
+        <li>전화 목소리는 오디오 → 음성 효과 (전화 · 라디오 류)</li>
+        <li>메신저는 텍스트 + 팝 애니메이션 + 알림 효과음</li>
       </ol>
-      <div class="aside gold"><b>영상이 안 만들어지면</b>이미지 6장에 천천히 줌인 키프레임 (4회차 따라하기 06처럼)으로도 초안 OK<br><b style="margin-top:1mm">0.5초라도</b>이상한 손 · 얼굴 프레임은 잘라 내기<br>총 길이 <span class="blank" style="min-width:12mm"></span>초</div>
+      <div class="aside gold"><b>내 편의 대사 장면</b>씬 <span class="blank" style="min-width:10mm"></span> 처리 <span class="blank" style="min-width:28mm"></span><br>씬 <span class="blank" style="min-width:10mm"></span> 처리 <span class="blank" style="min-width:28mm"></span><br><b style="margin-top:1mm">메뉴 이름</b>음성 효과 · 텍스트 애니메이션 이름 · 위치는 버전마다 다를 수 있음</div>
     </div>
-    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>6컷이 한 톤으로 이어지고 내레이션 · 자막 · 엔딩 카드까지 20초</span><span class="done">모두 완료 <span class="cb"></span></span></div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>말하는 얼굴이 안 보이는데 대사가 자연스럽게 들림</span><span class="done">모두 완료 <span class="cb"></span></span></div>
   </div>
 
-  <h3 class="top">실습 · 20초 AI 광고 초안 <span class="opt">대표작이 AI 영상이면 이 초안을 5 · 6교시에 완성</span></h3>
-  <table class="run">
-    <tr><th>#</th><th>단계</th><th>할 일</th><th style="text-align:center">체크</th></tr>
-    <tr><td>1</td><td>이야기 한 줄</td><td>[누가] [어디서] [문제] → [제품] [변화] (앞쪽)</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>2</td><td>마스터 프롬프트</td><td>사진 첨부 + 프롬프트 붙여 넣기 → 인물 기준 이미지</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>3</td><td>6컷</td><td>이미지 → (가능하면) 영상, 컷마다 2~3번</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>4</td><td>편집</td><td>따라하기 04: 잇기 · 색 · 내레이션 · 엔딩</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>5</td><td>보기</td><td>옆자리에게 "무슨 광고인지 한 줄로" 들어 보기 <span class="blank" style="min-width:44mm"></span></td><td class="c"><span class="cb"></span></td></tr>
-  </table>
-
-  <h3 class="top" style="margin-bottom:1mm">지킬 선 <span class="opt">올리기 전에 하나씩 · AI로 만들었다고 밝혀도, 거짓 정보는 거짓 정보</span></h3>
-  <div class="rule2">
-    <div class="ok1"><b class="h">꼭 할 것</b>
-      <ul class="check" style="font-size:8.9pt">
-        <li>플랫폼의 AI 생성 표시 켜기</li>
-        <li>제품 모양 · 색 · 크기는 실물대로</li>
-        <li>광고 · 협찬이면 표시 · 쓴 도구 · 음원 이용 조건 확인</li>
-      </ul>
+  <h3 class="top">J컷 · L컷 한눈에 <span class="opt">위 = 화면 트랙 · 아래 = 소리 트랙</span></h3>
+  <div class="jl" style="margin:0 0 3mm">
+    <div>
+      <div class="t">J컷 <span>소리가 먼저 — 내레이션 · 앰비언스 · 벨소리</span></div>
+      <div class="trk"><div class="va" style="flex:1.2">씬 A 화면</div><div class="vb" style="flex:1">씬 B 화면</div></div>
+      <div class="trk"><div class="aa" style="flex:0.8">씬 A 소리</div><div class="ab" style="flex:1.4">씬 B 소리 (0.5~1초 먼저)</div></div>
     </div>
-    <div class="no1"><b class="h">하지 않을 것 (없으면 체크)</b>
-      <ul class="check" style="font-size:8.9pt">
-        <li>실존 인물 · 유명인 닮은 얼굴 · 목소리</li>
-        <li>남의 상표 · 캐릭터 · 작품</li>
-        <li>없는 효과 · 가짜 후기 · 실제 고객인 척하는 AI 인물</li>
-      </ul>
+    <div>
+      <div class="t">L컷 <span>화면이 먼저 — 목소리는 이어지고 화면만 듣는 사람에게</span></div>
+      <div class="trk"><div class="va" style="flex:0.8">말하는 사람 (뒷모습)</div><div class="vb" style="flex:1.4">듣는 사람 · 손 · 표정</div></div>
+      <div class="trk"><div class="aa" style="flex:1.6">대사 (끊기지 않게)</div><div class="ab" style="flex:0.6">다음</div></div>
     </div>
+  </div>
+  <div class="box line" style="margin:0;padding:2.4mm 4mm">
+    <p style="margin:0;font-size:9pt"><strong style="color:var(--pine)">막힌 곳 메모</strong> <span class="opt">옆자리 · 같은 편을 고른 사람에게 물어보기</span> <span class="blank" style="min-width:104mm"></span></p>
   </div>
 </section>
 
-<!-- 14. 4교시 · 훅 공식 다섯 · 끝까지 보게 하는 장치 -->
+<!-- 따라하기 05 · 06 -->
 <section class="page">
-  <div class="kicker">4교시 · 끝까지 보게 하는 법</div>
+  <div class="kicker">5교시 · AI 드라마 편집 · 따라하기 · 슬라이드 45–46</div>
+  <h1>소리 두 겹 · 색 두 톤 · 타이틀 · 엔딩</h1>
+  <div class="cyc">
+    <div class="hd"><span class="no">05</span><h3>소리 두 겹 · 음악 큐 · 무음<span class="why">슬라이드쇼가 드라마가 되는 곳 · 가장 강한 효과음은 무음</span></h3><span class="tag">따라하기 05 / 6</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>씬마다 앰비언스 하나 (지하철 · 사무실 · 비) −25dB로 깔기</li>
+        <li>효과음 하나씩 (알림 · 문 · 젓가락 · 엔터)</li>
+        <li>음악 큐 2~3개: 바뀌는 씬에서만 교체, 내레이션 때 덕킹</li>
+        <li>핵심 장면에서 모든 소리를 2초 끄기 (무음)</li>
+        <li>파형 · dB 확인 → 내보내서 폰으로 듣기</li>
+      </ol>
+      <div class="aside gold"><b>내 음악 큐</b>① 씬 <span class="blank" style="min-width:8mm"></span>부터 <span class="blank" style="min-width:22mm"></span><br>② 씬 <span class="blank" style="min-width:8mm"></span>부터 <span class="blank" style="min-width:22mm"></span><br>③ 씬 <span class="blank" style="min-width:8mm"></span>부터 <span class="blank" style="min-width:22mm"></span><br><b style="margin-top:1mm">무음 2초</b>씬 <span class="blank" style="min-width:10mm"></span> · 무엇 직전 <span class="blank" style="min-width:18mm"></span></div>
+    </div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>소리가 두 겹 · 음악 2~3개 · 무음 한 번</span><span class="done">모두 완료 <span class="cb"></span></span></div>
+  </div>
+
+  <div class="cyc">
+    <div class="hd"><span class="no">06</span><h3>색 두 톤 · 타이틀 · 엔딩<span class="why">세 편이 한 시리즈로 보이게 · 같은 타이틀 · 같은 엔딩 · 크레딧</span></h3><span class="tag">따라하기 06 / 6</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>조정 레이어 하나를 전체에 → 밝기 · 색온도로 "현재 톤"</li>
+        <li>따뜻한 순간 · 회상 구간에만 두 번째 조정 (색온도 + · 필름)</li>
+        <li>오프닝 타이틀 「그 빌라의 하루 · EP○」 → 텍스트 템플릿으로 저장</li>
+        <li>공통 엔딩 컷 (창문 셋) + "다음 화: ○○" 한 줄</li>
+        <li>크레딧: 이미지 · 영상 AI 생성 · 편집 ○○○ → 내보내기</li>
+      </ol>
+      <div class="aside"><b>두 번째 톤 구간</b>씬 <span class="blank" style="min-width:10mm"></span> ~ 씬 <span class="blank" style="min-width:10mm"></span><br><b style="margin-top:1mm">다음 화 한 줄</b>EP1 → B01호 · 알바 세 개<br>EP2 → 401호 · 편집자의 밤<br>EP3 → 직접 정하기 <span class="blank" style="min-width:20mm"></span></div>
+    </div>
+    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>두 톤 · 시리즈 타이틀 · 엔딩 카드 · 크레딧</span><span class="done">모두 완료 <span class="cb"></span></span></div>
+  </div>
+
+  <h3 class="top">소리 레벨 한 장 <span class="opt">말이 가장 크게 · 나머지는 아래로 · 폰 스피커로 꼭 한 번 듣기</span></h3>
+  <div class="sound" style="margin:0 0 3mm">
+    <div style="background:var(--mist)"><b>내레이션 · 대사</b>0dB 근처 · 가장 크게 · 전화 목소리는 음성 효과</div>
+    <div style="background:var(--mist)"><b>음악</b>−15~−20dB · 내레이션 나올 때 덕킹 · 큐 2~3개</div>
+    <div style="background:var(--mist)"><b>앰비언스</b>−25dB · 씬마다 하나 · 씬이 바뀌면 같이 바뀜</div>
+    <div style="background:var(--mist)"><b>효과음</b>씬에 하나씩 · 알림 · 문 · 엔터 · 바코드</div>
+  </div>
+  <div class="box dark" style="margin:0;padding:2.8mm 4.5mm">
+    <p style="margin:0;font-size:9.4pt"><strong>크레딧 문구</strong> 「그 빌라의 하루 · EP<span class="blank" style="min-width:8mm;border-color:var(--pale)"></span>」 이미지 · 영상 AI 생성 · 편집 <span class="blank" style="min-width:30mm;border-color:var(--pale)"></span> &nbsp;— 올릴 때 플랫폼의 AI 생성 표시도 켜기</p>
+  </div>
+</section>
+
+<!-- 시그니처 · 편집자의 선택 · 크로스오버 -->
+<section class="page">
+  <div class="kicker">5교시 · AI 드라마 편집 · 실습 · 슬라이드 37–38 · 47–48</div>
+  <h1>내 편의 시그니처 · 편집자의 선택</h1>
+  <h3 class="top">시그니처 하나 · CapCut에서 <span class="opt">내 편 칸만 하면 OK · 시그니처는 6회차 대표작에도 하나 가져가기</span></h3>
+  <div class="sig3">
+    <div><span class="ep">EP1 · 시간 · 반복</span><b class="t">화면 분할</b>아침 사무실 컷과 밤 사무실 컷을 위아래 트랙에 → 각각 크기 50% · 좌우 배치 → 2초 뒤 엔터 소리에 한쪽만 남기기</div>
+    <div><span class="ep">EP2 · 리듬 · 교차</span><b class="t">스피드 램프 + 흑백 플래시</b>자전거 컷 곡선 속도 · 면접 정적 3초 동안 아침 컷 0.5초씩 흑백 필터 → 9씬에서 같은 컷을 컬러로 다시</div>
+    <div><span class="ep">EP3 · 화면 · 메타</span><b class="t">프리즈 + 9:16 전환</b>고개 돌리는 순간 프레임 고정 + 자기소개 자막 · 마지막에 세로로 내보낸 영상을 16:9 위에 키프레임으로 등장</div>
+  </div>
+  <p style="margin:0 0 3.5mm;font-size:9.2pt"><span class="cb"></span>내 편 시그니처 넣음 · 위치 <span class="blank" style="min-width:16mm"></span>초 &nbsp; · 6회차 대표작에 가져갈 시그니처 <span class="blank" style="min-width:58mm"></span></p>
+
+  <h3 class="top">편집자가 고르는 것 · 내 선택 기록 <span class="opt">정답 없음 · 왜 그렇게 골랐는지 한 줄로 말할 수 있으면 된다</span></h3>
+  <table class="pickt" style="margin-bottom:3.5mm">
+    <tr><th>#</th><th style="width:24mm">고를 것</th><th style="width:76mm">내 선택</th><th>이유 한 줄</th></tr>
+    <tr><td>1</td><td class="nm">오프닝 구조</td><td class="op"><span class="cb"></span>시간순 &nbsp;<span class="cb"></span>결과 먼저 (콜드 오픈: 마지막 장면 3초 → "13시간 전")</td><td class="w"></td></tr>
+    <tr><td>2</td><td class="nm">인서트</td><td class="op"><span class="cb"></span>넣음 (느려지고 감정이 깊어짐) &nbsp;<span class="cb"></span>뺌 (빨라짐) · 씬 <span class="blank" style="min-width:12mm"></span></td><td class="w"></td></tr>
+    <tr><td>3</td><td class="nm">무음 위치</td><td class="op">씬 <span class="blank" style="min-width:10mm"></span> · <span class="blank" style="min-width:10mm"></span>초 · 무엇 직전 <span class="blank" style="min-width:24mm"></span></td><td class="w"></td></tr>
+    <tr><td>4</td><td class="nm">엔딩</td><td class="op"><span class="cb"></span>공통 엔딩 컷 (창문 셋) &nbsp;<span class="cb"></span>주인공의 마지막 표정에서 끊기</td><td class="w"></td></tr>
+    <tr><td>5</td><td class="nm">음악</td><td class="op"><span class="blank" style="min-width:8mm"></span>개 · 바꾸는 씬 <span class="blank" style="min-width:30mm"></span></td><td class="w"></td></tr>
+  </table>
+
+  <h3 class="top">같은 순간, 다른 편집 · 크로스오버 이어 보기 <span class="opt">21시 30분 편의점 장면을 세 편 차례로 · 옆자리 것과 비교</span></h3>
+  <table class="xo" style="margin-bottom:2.5mm">
+    <tr><th style="width:40mm">질문</th><th>EP1 지우</th><th>EP2 도윤</th><th>EP3 민호</th></tr>
+    <tr class="sc"><td style="color:var(--pine)">이 편에서 보이는 것</td><td>창가 컵라면 · 캔커피는 누가 놓았는지 모름</td><td>캔커피를 놓은 손 · "유통기한 임박이라서요"</td><td>계산대에서 그 장면을 봄 · "연출로는 안 나온다"</td></tr>
+    <tr><td>어디서 음악이 들어왔나</td><td class="w"></td><td class="w"></td><td class="w"></td></tr>
+    <tr><td>무음은 있었나</td><td class="w"></td><td class="w"></td><td class="w"></td></tr>
+    <tr><td>누구의 얼굴에서 끝났나</td><td class="w"></td><td class="w"></td><td class="w"></td></tr>
+  </table>
+  <div class="box dark" style="margin:0;padding:2.6mm 4.5mm">
+    <p style="margin:0;font-size:9.4pt"><strong>편집자가 바뀌면 같은 장면의 주인공이 바뀐다.</strong> 오늘의 세 번째 완성작. 시간이 남으면 다른 편의 크로스오버 컷을 내 편에 3초 넣어 시리즈로 잇기 (도전) <span class="cb" style="border-color:var(--pale);background:transparent;margin-left:1mm"></span></p>
+  </div>
+</section>
+
+<!-- 6교시 · 훅 공식 다섯 · 끝까지 보게 하는 장치 -->
+<section class="page">
+  <div class="kicker">6교시 · 대표작 만드는 법 · 슬라이드 50–51</div>
   <h1>훅 공식 다섯 · 내 대표작 훅 3안</h1>
   <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">숏폼은 <strong>첫 3초</strong>, 롱폼은 <strong>첫 30초</strong>가 승부. 훅은 약속 — 약속한 것을 영상 안에서 반드시 지키기.</p>
   <div class="hook5">
     <div><i>1</i><b>질문</b>"이거 나만 그래요?" · "왜 다들 ○○할까?"</div>
-    <div><i>2</i><b>결과 먼저</b>완성된 모습 · 비포 애프터를 첫 장면에</div>
+    <div><i>2</i><b>결과 먼저</b>완성된 모습 · 마지막 장면을 첫 장면에 (콜드 오픈)</div>
     <div><i>3</i><b>반전</b>예상과 다른 한마디 · 장면 (④ 상황극)</div>
     <div><i>4</i><b>숫자</b>"3가지만" · "15년 차" · "10분 만에"</div>
-    <div><i>5</i><b>공감</b>"월요일 아침 직장인" — 내 얘기 같은 상황</div>
+    <div><i>5</i><b>공감</b>"퇴근 9시 직장인" — 내 얘기 같은 상황</div>
   </div>
 
-  <h3 class="top">내 대표작 훅 3안 <span class="opt">공식을 다르게 골라 세 개 · 옆자리에게 읽어 주고 "다음이 궁금한" 안에 체크</span> &nbsp; <span style="font-size:9pt;font-weight:400"><span class="cb"></span>첫 3초 (숏폼) <span class="cb"></span>첫 30초 (롱폼)</span></h3>
+  <h3 class="top">6회차 대표작 훅 3안 <span class="opt">공식을 다르게 골라 세 개 · 가장 "다음이 궁금한" 안에 체크</span> &nbsp; <span style="font-size:9pt;font-weight:400"><span class="cb"></span>첫 3초 (숏폼) <span class="cb"></span>첫 30초 (롱폼)</span></h3>
   <table class="hk">
     <tr><th style="width:9mm">안</th><th style="width:24mm">공식</th><th>화면 (첫 장면에 무엇이 보이나)</th><th>말 · 자막 (첫 문장)</th><th style="width:34mm">약속을 지키는 곳</th><th style="width:14mm;text-align:center">고름</th></tr>
     <tr><td>1</td><td class="f">① ② ③ ④ ⑤</td><td></td><td></td><td class="opt" style="vertical-align:bottom">몇 초 · 어느 장면</td><td class="c"><span class="cb"></span></td></tr>
     <tr><td>2</td><td class="f">① ② ③ ④ ⑤</td><td></td><td></td><td class="opt" style="vertical-align:bottom">몇 초 · 어느 장면</td><td class="c"><span class="cb"></span></td></tr>
     <tr><td>3</td><td class="f">① ② ③ ④ ⑤</td><td></td><td></td><td class="opt" style="vertical-align:bottom">몇 초 · 어느 장면</td><td class="c"><span class="cb"></span></td></tr>
   </table>
-  <p class="muted" style="margin:-2mm 0 3.5mm">로고 · 인사 · "안녕하세요 오늘은"으로 시작하지 않기. 카테고리별로: ⑤ 센 한마디 먼저 · ⑥ 혜택 · 결과 먼저 · ⑦ 문제 표정 클로즈업 · ③ 가장 예쁜 움직임 · ④ 첫 1초에 누가 · 어디서.</p>
+  <p class="muted" style="margin:-2mm 0 3.5mm">로고 · 인사 · "안녕하세요 오늘은"으로 시작하지 않기. 카테고리별로: ① 하이라이트 먼저 · ③ 가장 예쁜 움직임 · ④ 첫 1초에 누가 · 어디서 · ⑤ 센 한마디 먼저 · ⑥ 혜택 · 결과 먼저 · ⑦ 마지막 장면 3초 (콜드 오픈).</p>
 
-  <h3 class="top">끝까지 보게 하는 장치 <span class="opt">내 대표작에 넣을 것에 체크하고 어디에 넣을지 한 줄</span></h3>
+  <h3 class="top">끝까지 보게 하는 장치 <span class="opt">대표작에 넣을 것에 체크하고 어디에 넣을지 한 줄</span></h3>
   <div class="keep">
     <div><span class="cb"></span><b>열린 고리</b>"마지막에 ○○도 보여 드릴게요"<div class="q">내 대표작에서는</div><div class="ln"></div><div class="ln"></div></div>
     <div><span class="cb"></span><b>장면 바꾸기</b>같은 화면 10초 이상 X · B롤 · 줌 · 각도<div class="q">내 대표작에서는</div><div class="ln"></div><div class="ln"></div></div>
     <div><span class="cb"></span><b>챕터</b>롱폼은 구간 나누기, 숏폼은 한 메시지<div class="q">내 대표작에서는</div><div class="ln"></div><div class="ln"></div></div>
     <div><span class="cb"></span><b>다음 편</b>끝에 시리즈 다음 편 · 관련 영상<div class="q">내 대표작에서는</div><div class="ln"></div><div class="ln"></div></div>
   </div>
-  <div class="box line" style="margin:0 0 3mm;padding:2.6mm 4mm">
-    <h3 class="top" style="margin-bottom:1mm">옆자리 3초 테스트 <span class="opt">고른 훅으로 첫 장면만 보여 주거나 읽어 주고 반응 듣기</span></h3>
-    <p style="margin:0 0 1mm;font-size:9.2pt">"다음이 궁금해요?" <span class="cb"></span>네 <span class="cb"></span>글쎄 &nbsp; · 무슨 영상인지 3초 안에 알았나 <span class="cb"></span>네 <span class="cb"></span>아니요</p>
-    <p style="margin:0;font-size:9.2pt">옆자리 한마디 <span class="blank" style="min-width:70mm"></span> → 고칠 곳 <span class="blank" style="min-width:48mm"></span></p>
+  <div class="box gold" style="margin:0 0 3mm;padding:2.6mm 4mm">
+    <h3 class="top" style="margin-bottom:1mm">오늘 만든 세 편에서 찾아보기 <span class="opt">이미 쓴 훅 · 장치가 있으면 대표작에 그대로 가져가기</span></h3>
+    <p style="margin:0 0 1mm;font-size:9.2pt">브이로그 첫 3초 <span class="blank" style="min-width:48mm"></span> &nbsp; AI 상품 릴스 첫 1초 <span class="blank" style="min-width:42mm"></span></p>
+    <p style="margin:0;font-size:9.2pt">AI 드라마 오프닝 · 다음 화 <span class="blank" style="min-width:60mm"></span> &nbsp; → 대표작에 쓸 것 <span class="blank" style="min-width:30mm"></span></p>
   </div>
   <div class="box dark" style="margin:0;padding:2.8mm 4.5mm">
-    <p style="margin:0;font-size:9.6pt"><strong>끝까지 본 사람이 다음 영상을 누른다 = 채널이 자란다.</strong> 오늘 고른 훅 한 안은 6교시 "꼭 넣을 것"의 첫 칸, 장치는 따라하기 05의 엔딩 카드(다음 편 한 줄)로 이어집니다.</p>
+    <p style="margin:0;font-size:9.6pt"><strong>끝까지 본 사람이 다음 영상을 누른다 = 채널이 자란다.</strong> 고른 훅 한 안은 6회차 준비물 "훅 하나 · 시그니처 하나"의 훅 칸으로 (마지막 쪽).</p>
   </div>
 </section>
 
-<!-- 15. 4교시 · 성공 채널 해부 · 수익화 경로 -->
+<!-- 6교시 · 성공 채널 해부 · 수익화 경로 -->
 <section class="page">
-  <div class="kicker">4교시 · 채널로 묶기 · B 레퍼런스</div>
+  <div class="kicker">6교시 · 대표작 만드는 법 · B 레퍼런스 · 슬라이드 52 · 55</div>
   <h1>성공 채널 해부 · 수익화 경로</h1>
   <div class="lookbar"><b>보면서 찾을 것</b><span>① 채널 소개 한 줄은?</span><span>② 썸네일 · 커버에 반복되는 규칙은?</span><span>③ 시리즈 이름 · 업로드 주기는?</span><span>④ 내가 가져올 것 하나는?</span></div>
-  <p class="note" style="margin:-1mm 0 2mm">강사 예시 채널을 함께 본 뒤, <b>내 메인 스타일과 같은 카테고리의 채널 하나</b>를 각자 골라 해부해요. 영상 한 편이 아니라 채널 홈 · 영상 목록 · 쇼츠 탭을 봅니다. &nbsp; 강사 예시 채널 <span class="blank" style="min-width:46mm"></span></p>
-  <table class="sheet chan" style="margin-bottom:3mm">
-    <tr><th style="width:32mm">칸</th><th>쓰기</th></tr>
-    <tr><td class="lab">채널명<span>카테고리 ①~⑦</span></td><td class="write"><span class="opt">채널 이름 · 링크</span></td></tr>
-    <tr><td class="lab">구독자 · 영상 수</td><td class="write" style="height:8.5mm"><span class="opt">구독자 (팔로워) <span class="blank" style="min-width:24mm"></span> &nbsp; 영상 <span class="blank" style="min-width:16mm"></span>개 &nbsp; 가장 많이 본 영상 <span class="blank" style="min-width:40mm"></span></span></td></tr>
-    <tr><td class="lab">채널 소개 한 줄</td><td class="write"></td></tr>
-    <tr><td class="lab">업로드 주기<span>최근 영상 날짜로</span></td><td class="write" style="height:8.5mm"><span class="opt">롱폼 주 <span class="blank" style="min-width:10mm"></span>회 · 숏폼 주 <span class="blank" style="min-width:10mm"></span>회 · 요일 · 시간 <span class="blank" style="min-width:30mm"></span></span></td></tr>
-    <tr><td class="lab">썸네일 · 커버 규칙<span>최근 6개를 나란히</span></td><td class="write" style="height:15mm"><span class="opt">색 · 글꼴 · 글자 위치 · 얼굴 / 제품 위치 · 늘 같은 것</span></td></tr>
-    <tr><td class="lab">시리즈<span>반복되는 코너</span></td><td class="write"><span class="opt">시리즈 이름 · 재생목록</span></td></tr>
-    <tr><td class="lab">가져올 것 하나</td><td class="write" style="height:12mm;background:#fbf1d3 !important"><span class="opt">내 채널 브랜딩 한 장(다음 쪽)에 바로 옮기기</span></td></tr>
+  <p class="note" style="margin:-1mm 0 2mm">강사 예시 채널을 함께 본 뒤, <b>내 메인 스타일과 같은 카테고리의 채널 하나</b>를 골라 오른쪽 칸에. 영상 한 편이 아니라 채널 홈 · 영상 목록 · 쇼츠 탭을 봅니다.</p>
+  <table class="ch2" style="margin-bottom:3mm">
+    <tr><th style="width:30mm">칸</th><th style="width:66mm">예시 · CONNECT AI LAB <span style="font-weight:400;font-size:7.8pt">youtube.com/@CONNECT-AI-LAB</span></th><th>내 메인 스타일 채널 <span style="font-weight:400;font-size:7.8pt">· 카테고리 <span class="blank" style="min-width:6mm;border-color:#fff"></span>번</span></th></tr>
+    <tr><td class="lab">채널 이름 · 링크</td><td class="write ex" style="height:9mm"></td><td class="write" style="height:9mm"></td></tr>
+    <tr><td class="lab">① 소개 한 줄<span>누구에게 · 무엇을</span></td><td class="write ex"></td><td class="write"></td></tr>
+    <tr><td class="lab">② 썸네일 · 커버 규칙<span>최근 6개를 나란히</span></td><td class="write ex"></td><td class="write"></td></tr>
+    <tr><td class="lab">③ 시리즈 · 업로드 주기<span>최근 영상 날짜로</span></td><td class="write ex"></td><td class="write"></td></tr>
+    <tr><td class="lab">④ 가져올 것 하나</td><td class="write ex"></td><td class="write" style="background:#fbf1d3 !important"></td></tr>
   </table>
 
-  <h3 class="top">수익화 경로 지도 <span class="opt">오늘은 콘텐츠 안에서 할 일까지 · 내 메인 스타일에 맞는 경로 하나에 체크</span></h3>
+  <h3 class="top">수익화 경로 지도 <span class="opt">내 메인 스타일에 맞는 경로 하나에 동그라미 (체크)</span></h3>
   <table class="money" style="margin-bottom:2.5mm">
     <tr><th>경로</th><th>어떻게</th><th>콘텐츠에서 할 일</th><th style="width:12mm;text-align:center">내 것</th></tr>
     <tr><td>플랫폼 광고 수익</td><td>조건을 채우면 영상에 광고</td><td>꾸준한 업로드 · 시청 시간</td><td class="c"><span class="cb"></span></td></tr>
@@ -1429,11 +1462,11 @@
   <p class="muted" style="margin:1mm 0 0">광고 수익 조건 · 제휴 프로그램 규칙은 플랫폼 · 시기마다 다를 수 있음. 신청 전에 공식 안내에서 확인.</p>
 </section>
 
-<!-- 16. 4교시 · 채널 브랜딩 한 장 -->
+<!-- 6교시 · 채널 브랜딩 한 장 -->
 <section class="page">
-  <div class="kicker">4교시 · 채널로 묶기 · 실습</div>
+  <div class="kicker">6교시 · 대표작 만드는 법 · 기획 · 슬라이드 53–54</div>
   <h1>채널 브랜딩 한 장</h1>
-  <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">규칙이 있으면 다음 영상이 빨라진다. 이 한 장이 따라하기 05(인트로 · 엔딩 · 자막)와 7교시 채널 정리의 기준이에요.</p>
+  <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">규칙이 있으면 다음 영상이 빨라진다. 이 한 장이 6회차 대표작의 타이틀 · 엔딩 · 자막 스타일 · 썸네일과 채널 정리의 기준이에요.</p>
   <div class="brand">
     <div class="bh"><b>내 채널 브랜딩 한 장</b><span>메인 스타일 <span class="blank" style="min-width:8mm;border-color:var(--pale)"></span>번 · 주력 플랫폼 <span class="blank" style="min-width:24mm;border-color:var(--pale)"></span></span></div>
     <div class="row"><div class="k"><i>1</i>이름<span>기억하기 쉽게 · 무엇을 하는지 보이게</span></div><div class="v">후보 ① <span class="blank" style="min-width:34mm"></span> ② <span class="blank" style="min-width:34mm"></span> ③ <span class="blank" style="min-width:34mm"></span><p style="margin:1.5mm 0 0"><b>정한 이름</b> <span class="blank" style="min-width:60mm"></span> &nbsp; 핸들 @<span class="blank" style="min-width:34mm"></span></p></div></div>
@@ -1451,7 +1484,7 @@
         </div>
       </div>
     </div></div>
-    <div class="row"><div class="k"><i>4</i>시리즈<span>반복되는 코너 이름</span></div><div class="v">예: "사장님의 월요일" &nbsp; <b>내 시리즈</b> <span class="blank" style="min-width:56mm"></span><p style="margin:1.5mm 0 0">1편 <span class="blank" style="min-width:42mm"></span> 2편 <span class="blank" style="min-width:42mm"></span> 3편 <span class="blank" style="min-width:30mm"></span></p></div></div>
+    <div class="row"><div class="k"><i>4</i>시리즈<span>반복되는 코너 이름</span></div><div class="v">예: "그 빌라의 하루" &nbsp; <b>내 시리즈</b> <span class="blank" style="min-width:56mm"></span><p style="margin:1.5mm 0 0">1편 <span class="blank" style="min-width:42mm"></span> 2편 <span class="blank" style="min-width:42mm"></span> 3편 <span class="blank" style="min-width:30mm"></span></p></div></div>
     <div class="row"><div class="k"><i>5</i>업로드 주기<span>지킬 수 있는 만큼</span></div><div class="v">예: 주 1회 롱폼 + 숏폼 2 &nbsp; <b>내 주기</b> 롱폼 주 <span class="blank" style="min-width:10mm"></span>회 · 숏폼 주 <span class="blank" style="min-width:10mm"></span>회 · <span class="blank" style="min-width:14mm"></span>요일 <span class="blank" style="min-width:12mm"></span>시</div></div>
   </div>
 
@@ -1463,38 +1496,41 @@
   <p style="margin:0;font-size:9.3pt"><strong style="color:var(--pine)">롱폼 1 → 숏폼 3</strong> &nbsp; ① <span class="blank" style="min-width:42mm"></span> ② <span class="blank" style="min-width:42mm"></span> ③ <span class="blank" style="min-width:42mm"></span></p>
 </section>
 
-<!-- 17. 5교시 · 대표작 형식 · 구조표 -->
+<!-- 6교시 · 6회차 대표작 형식 · 구조 -->
 <section class="page">
-  <div class="kicker">5교시 · 대표작 제작 ①</div>
-  <h1>대표작 · 형식 고르고 구조 짜기</h1>
+  <div class="kicker">6교시 · 대표작 만드는 법 · 6회차 · 슬라이드 56–57</div>
+  <h1>6회차 대표작 · 형식 고르고 구조 짜기</h1>
   <p style="margin:0 0 2mm;font-size:9.6pt"><strong style="color:var(--pine)">가제</strong> <span class="blank" style="min-width:70mm"></span> &nbsp; <strong style="color:var(--pine)">카테고리</strong> <span class="blank" style="min-width:10mm"></span>번 &nbsp; <strong style="color:var(--pine)">올릴 곳</strong> <span class="blank" style="min-width:30mm"></span></p>
   <div class="fmt">
-    <div><span class="cb"></span><b class="t">롱폼 1편</b><span class="sp">16:9 · 2~4분</span><br>브이로그 · 정보성 · 리뷰 · 토크<br>+ 숏폼 1편 (잘라 내기)</div>
+    <div><span class="cb"></span><b class="t">롱폼 1편</b><span class="sp">16:9 · 2~4분</span><br>브이로그 · 정보성 · 리뷰 · 토크<br>+ 숏폼 1편</div>
     <div><span class="cb"></span><b class="t">숏폼 시리즈 3편</b><span class="sp">9:16 · 15~30초 × 3</span><br>상품 이미지 · 상황극 · 정보 카드<br>같은 시리즈 이름</div>
-    <div><span class="cb"></span><b class="t">AI 영상 1편</b><span class="sp">9:16 또는 16:9 · 30초~1분</span><br>AI 숏드라마 광고 · 브랜드 필름<br>+ 숏폼 1편 (짧게 줄인 버전)</div>
+    <div><span class="cb"></span><b class="t">AI 영상 1편</b><span class="sp">16:9 또는 9:16 · 1~3분</span><br>AI 드라마 · 상품 광고 · 브랜드 필름<br>재료: 다섯 단계 쪽 순서대로</div>
   </div>
-  <p class="muted" style="margin:0 0 3mm">형식은 메인 스타일이 정한다. 망설여지면 숏폼 시리즈가 가장 빠름.</p>
+  <p class="muted" style="margin:0 0 2.5mm">망설여지면 숏폼 시리즈가 가장 빠름 · AI 드라마는 재료 준비가 가장 많음.</p>
+  <div class="box gold" style="padding:2.6mm 4mm;margin:0 0 3mm">
+    <p style="margin:0;font-size:9.4pt"><strong style="color:var(--pine)">기획 한 줄</strong> "<span class="blank" style="min-width:30mm"></span>에게 <span class="blank" style="min-width:42mm"></span>을(를) <span class="blank" style="min-width:36mm"></span>(으)로 보여 주는 한 편"</p>
+  </div>
 
-  <h3 class="top">대표작 순서 · 카테고리 카드대로 <span class="opt">5교시 끝 = 가편집 완료 · 6교시 = 다듬기 · 숏폼 · 썸네일</span></h3>
+  <h3 class="top">대표작 순서 · 카테고리 카드대로 <span class="opt">1 · 2번은 오늘 집에 가서, 3~5번은 6회차 수업에서</span></h3>
   <div class="order">
-    <div><span class="cb"></span><b>1 C 구조</b>카드의 구조 막대에 내 장면 넣기 (5분 · 아래 표)</div>
-    <div><span class="cb"></span><b>2 재료 정리</b>한 폴더 · 가져오기 · 안 쓸 컷 빼기</div>
-    <div class="on"><span class="cb"></span><b>3 가편집</b>구조 순서대로 · 길이 먼저 맞추기</div>
-    <div><span class="cb"></span><b>4 E 편집</b>카드의 핵심 기법 2~3개만</div>
-    <div><span class="cb"></span><b>5 F · G</b>제목 · 썸네일 · 커버 · 체크 다섯</div>
+    <div class="on"><span class="cb"></span><b>1 C 구조</b>카드의 구조 막대에 내 장면 넣기 — 아래 표</div>
+    <div class="on"><span class="cb"></span><b>2 재료 준비</b>찍어 오기 · AI 컷 만들어 오기 · 한 폴더로</div>
+    <div><span class="cb"></span><b>3 가편집</b>구조 순서대로 · 길이 먼저 (6회차)</div>
+    <div><span class="cb"></span><b>4 E 편집</b>카드의 핵심 기법 2~3개 + 오늘의 시그니처 (6회차)</div>
+    <div><span class="cb"></span><b>5 F · G</b>제목 · 썸네일 · 커버 · 체크 다섯 (6회차)</div>
   </div>
   <div style="height:2mm"></div>
 
-  <h3 class="top">구조표 <span class="opt">내 카테고리 카드 C의 구조 막대를 그대로 옮겨 적기 · 재료는 어디서 오는지 동그라미</span></h3>
-  <p class="note" style="margin:0 0 1.5mm">예: ① 인트로 · 흐름 · 하이라이트 · 아웃트로 &nbsp;② 문제 · 약속 · 핵심 1 · 2 · 3 · 요약 &nbsp;③ 훅 · 디테일 · 쓰는 장면 · 히어로 · 엔딩 카드 &nbsp;④ 상황 · 전개 · 공감 · 반전 &nbsp;⑤ 누구인지 · 질문 1 · 2 · 3 · 한마디 &nbsp;⑥ 오프닝 ~ 마감 &nbsp;⑦ 상황 ~ 엔딩 카드</p>
+  <h3 class="top">구조표 (카드 C) <span class="opt">내 카테고리 카드 C의 구조 막대를 옮겨 적기 · 재료는 어디서 오는지 동그라미</span></h3>
+  <p class="note" style="margin:0 0 1.5mm">예: ① 인트로 · 흐름 · 하이라이트 · 아웃트로 &nbsp;② 문제 · 약속 · 핵심 1 · 2 · 3 · 요약 &nbsp;③ 훅 · 디테일 · 쓰는 장면 · 히어로 · 엔딩 &nbsp;④ 상황 · 전개 · 공감 · 반전 &nbsp;⑤ 누구인지 · 질문 1 · 2 · 3 · 한마디 &nbsp;⑥ 오프닝 ~ 질문 · 마감 &nbsp;⑦ 상황 · 하루 · 전환 · 변화 · 여운</p>
   <table class="st">
-    <tr><th>#</th><th style="width:28mm">구간 (C 구조)</th><th>장면 · 내용</th><th style="width:44mm">재료</th><th style="width:13mm;text-align:right">초</th><th style="width:10mm;text-align:center">✓</th></tr>
-    <tr><td>1</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>2</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>3</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>4</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>5</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>6</td><td class="g"></td><td></td><td class="src">찍은 · 4회차 · 오늘 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><th>#</th><th style="width:28mm">구간 (C 구조)</th><th>장면 · 내용</th><th style="width:44mm">재료</th><th style="width:13mm;text-align:right">초</th><th style="width:10mm;text-align:center">준비</th></tr>
+    <tr><td>1</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>2</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>3</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>4</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>5</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>6</td><td class="g"></td><td></td><td class="src">찍기 · 4회차 · 오늘 세 편 · AI</td><td class="sec">초</td><td class="c"><span class="cb"></span></td></tr>
     <tr><td colspan="4" style="text-align:right;font-weight:700;color:var(--pine)">합계</td><td class="sec">초</td><td></td></tr>
   </table>
 
@@ -1507,175 +1543,57 @@
   </table>
 </section>
 
-<!-- 18. 6교시 · 따라하기 05 · 꼭 넣을 것 · 숏폼 1편 -->
+<!-- 7교시 · 업로드 · 6회차 준비 (마지막 쪽) -->
 <section class="page">
-  <div class="kicker">6교시 · 대표작 제작 ②</div>
-  <h1>시리즈처럼 다듬기 · 꼭 넣을 것</h1>
-  <div class="cyc">
-    <div class="hd"><span class="no">05</span><h3>시리즈처럼 · 인트로 · 엔딩 고정<span class="why">브랜딩 한 장의 규칙을 화면에 · 한 번 만들면 다음 영상은 붙여넣기만</span></h3><span class="tag">따라하기 05 / 5</span></div>
-    <div class="body">
-      <ol class="steps">
-        <li>대표작 처음 2초에 시리즈 이름 텍스트 + 등장 애니메이션 하나</li>
-        <li>끝 2초에 엔딩 카드: 채널 이름 · 다음 편 한 줄 · (구독)</li>
-        <li>자막 하나를 브랜딩 한 장의 색 · 글꼴로 꾸미고 전체에 적용</li>
-        <li>인트로 · 엔딩 · 자막 클립을 한꺼번에 선택 → 복사해 두기</li>
-        <li>다음 영상에 붙여넣기만 하면 같은 시리즈가 됨</li>
-      </ol>
-      <div class="aside gold"><b>엔딩 카드 한 줄</b>다음 편 <span class="blank" style="min-width:36mm"></span><br><b style="margin-top:1mm">저장해 두기</b>복사한 클립을 빈 프로젝트 "시리즈_틀"에 붙여 두면 다음에 찾기 쉬움 (텍스트 템플릿 · 프리셋 저장 기능은 버전마다 다를 수 있음)</div>
-    </div>
-    <div class="ok"><span><span class="cb"></span><span class="t">확인</span>처음 · 끝 · 자막이 브랜딩 한 장의 규칙대로</span><span class="done">모두 완료 <span class="cb"></span></span></div>
-  </div>
-
-  <div class="box gold" style="padding:3mm 4mm">
-    <h3 class="top">꼭 넣을 것 <span class="opt">기본 여섯은 모두 · 그다음 도전 · 막히면 해당 따라하기 · 카드로 돌아가기</span></h3>
-    <div class="must">
-      <div><span class="cb"></span><b>훅</b>첫 3초 · 첫 30초 (훅 공식 하나)</div>
-      <div><span class="cb"></span><b>구조</b>카테고리 카드 C대로</div>
-      <div><span class="cb"></span><b>카테고리 핵심 기법</b>카드 E에서 2개 이상</div>
-      <div><span class="cb"></span><b>자막 · 소리</b>자막 + 말 0dB · 음악 −15~−20dB</div>
-      <div><span class="cb"></span><b>시리즈 인트로 · 엔딩</b>따라하기 05</div>
-      <div><span class="cb"></span><b>체크 다섯</b>카드 G</div>
-    </div>
-    <div class="must ch" style="margin:0">
-      <div><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>+ 숏폼 1편 더</b>대표작에서 센 장면 · 9:16</div>
-      <div><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>+ 썸네일 · 커버 3안</b>옆자리 1초 테스트</div>
-      <div><span class="cb" style="border-color:var(--pale);background:transparent"></span><b>+ 보이스오버</b>내 목소리 또는 TTS</div>
-    </div>
-  </div>
-
-  <div class="box" style="padding:3mm 4mm;margin-bottom:3mm">
-    <h3 class="top">숏폼 1편 잘라 내기 <span class="opt">롱폼 · AI 영상이 대표작이면 오늘 남는 숏폼 1편 · 숏폼 시리즈면 그중 한 편이 곧 숏폼</span></h3>
-    <ol class="steps" style="margin:0 0 1.5mm;font-size:9.2pt">
-      <li>대표작 프로젝트 복사 → 비율 9:16 → 인물 · 제품을 가운데로 다시 맞추기 (배경 흐림)</li>
-      <li>센 장면 하나만 남기기 (15~30초) · 첫 1초에 가장 센 장면</li>
-      <li>자막은 크게, 화면 위아래 1/5은 비워 두기 (앱 버튼 자리) · 끝에 "전체 영상은 채널에서" 한 줄</li>
-    </ol>
-    <p style="margin:0;font-size:9.2pt">대표작 <span class="blank" style="min-width:14mm"></span> ~ <span class="blank" style="min-width:14mm"></span> 구간 &nbsp; · 첫 1초 장면 <span class="blank" style="min-width:46mm"></span> &nbsp; · 길이 <span class="blank" style="min-width:12mm"></span>초</p>
-  </div>
-  <h3 class="top">썸네일 · 커버 3안 <span class="opt">브랜딩 한 장의 규칙대로 · 점선 = 화면 1/3 · 옆자리가 1초 안에 고르기</span></h3>
-  <div class="thumbs">
-    <div><div class="fr"><span>1안</span><i></i><i></i></div><div class="cap">문구<div></div></div><div class="vote"><span class="cb"></span>옆자리가 고름 &nbsp; <span class="cb"></span>채택</div></div>
-    <div><div class="fr"><span>2안</span><i></i><i></i></div><div class="cap">문구<div></div></div><div class="vote"><span class="cb"></span>옆자리가 고름 &nbsp; <span class="cb"></span>채택</div></div>
-    <div><div class="fr"><span>3안</span><i></i><i></i></div><div class="cap">문구<div></div></div><div class="vote"><span class="cb"></span>옆자리가 고름 &nbsp; <span class="cb"></span>채택</div></div>
-  </div>
-  <div class="box line" style="margin:0;padding:2.6mm 4mm">
-    <p style="margin:0;font-size:9.4pt"><strong style="color:var(--pine)">내보내기</strong> &nbsp; 대표작 <span class="cb"></span>16:9 <span class="cb"></span>9:16 · 길이 <span class="blank" style="min-width:14mm"></span> &nbsp;&nbsp; 숏폼 9:16 <span class="cb"></span> 길이 <span class="blank" style="min-width:14mm"></span> &nbsp;&nbsp; 폰에서 소리 켜고 재생 <span class="cb"></span> &nbsp;&nbsp; <strong style="color:var(--pine)">완벽보다 완성</strong></p>
-  </div>
-</section>
-
-<!-- 19. 7교시 · 업로드 · 채널 정리 -->
-<section class="page">
-  <div class="kicker">7교시 · 업로드</div>
-  <h1>업로드 · 채널 정리</h1>
-  <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">채널을 처음 보는 사람이 <strong>10초 안에</strong> 무슨 채널인지 알게. 4회차 업로드 체크(제목 · 챕터 · 썸네일 · 표시)와 같은 순서예요.</p>
-  <h3 class="top">1 · 대표작 업로드</h3>
-  <table class="upl">
-    <tr><td>제목</td><td class="write"><span class="opt">카테고리 카드 F 기준 · 검색될 말을 앞쪽에</span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>설명 첫 두 줄</td><td class="write" style="height:13mm"><span class="opt">무엇을 · 누구에게 · 다음 편 · 링크</span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>챕터<span class="opt" style="display:block;font-weight:400">롱폼만</span></td><td class="write"><span class="opt">00:00 <span class="blank" style="min-width:22mm"></span> &nbsp; <span class="blank" style="min-width:10mm"></span> <span class="blank" style="min-width:22mm"></span> &nbsp; <span class="blank" style="min-width:10mm"></span> <span class="blank" style="min-width:22mm"></span></span></td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>썸네일</td><td>브랜딩 한 장의 규칙대로 · 옆자리가 1초 안에 고른 안</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>AI 표시</td><td>AI로 만든 사실적인 장면 · AI 목소리(TTS · Fish Audio)를 썼다면 업로드 때 공개</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>협찬 표시</td><td>협찬 · 제공을 받았다면 유료 광고 표시 + 영상 처음에 표시</td><td class="c"><span class="cb"></span></td></tr>
-    <tr><td>공개 범위</td><td><span class="cb"></span>공개 &nbsp; <span class="cb"></span>일부 공개 &nbsp; <span class="cb"></span>비공개 <span class="opt">· 얼굴이 나온 사람이 있거나 부담되면 일부 공개도 OK</span></td><td class="c"><span class="cb"></span></td></tr>
+  <div class="kicker">7교시 · 업로드 · 6회차 준비 · 마지막 쪽 · 슬라이드 59–60</div>
+  <h1>세 편 업로드 · 6회차 준비</h1>
+  <h3 class="top">업로드 · 채널 정리 <span class="opt">채널을 처음 보는 사람이 10초 안에 무슨 채널인지 알게 · 일부 공개로 올려도 OK</span></h3>
+  <table class="up3" style="margin-bottom:2mm">
+    <tr><th style="width:32mm">영상</th><th>체크</th><th style="width:11mm;text-align:center">완료</th><th style="width:62mm">링크</th></tr>
+    <tr><td>① 브이로그 (롱폼)</td><td>제목 · 설명 첫 두 줄 · 챕터 · 썸네일</td><td class="c"><span class="cb"></span></td><td class="lk"></td></tr>
+    <tr><td>② AI 상품 릴스</td><td>커버 · 첫 1초 · 음원은 앱 안에서 · AI 생성 표시</td><td class="c"><span class="cb"></span></td><td class="lk"></td></tr>
+    <tr><td>③ AI 드라마 (롱폼)</td><td>시리즈 제목 · EP 번호 · 크레딧 · AI 생성 표시</td><td class="c"><span class="cb"></span></td><td class="lk"></td></tr>
+    <tr><td>채널 정리</td><td>소개 한 줄 (브랜딩 한 장 2번) · 재생목록 (시리즈 이름)</td><td class="c"><span class="cb"></span></td><td class="lk" style="color:var(--sage);font-size:8.2pt">재생목록 이름</td></tr>
   </table>
-  <div class="grid2" style="gap:4mm;margin-bottom:3mm">
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">2 · 숏폼 업로드</h3>
-      <ul class="check" style="margin:0 0 1mm;font-size:9pt;display:grid;grid-template-columns:1fr 1fr;gap:0 3mm">
-        <li style="margin-bottom:0.6mm">커버 (핵심은 가운데)</li>
-        <li style="margin-bottom:0.6mm">첫 1초 = 센 장면</li>
-        <li style="margin-bottom:0.6mm">음원은 앱 안에서</li>
-        <li style="margin-bottom:0.6mm">해시태그 3~5</li>
-      </ul>
-      <p style="margin:0 0 1mm;font-size:9pt">캡션 한 줄 <span class="blank" style="min-width:56mm"></span></p>
-      <p style="margin:0;font-size:9pt"># <span class="blank" style="min-width:16mm"></span> # <span class="blank" style="min-width:16mm"></span> # <span class="blank" style="min-width:16mm"></span></p>
-    </div>
-    <div class="box line" style="margin:0;padding:2.6mm 4mm">
-      <h3 class="top">3 · 채널 소개 · 4 · 재생목록</h3>
-      <ul class="check" style="margin:0 0 1mm;font-size:9pt">
-        <li style="margin-bottom:0.6mm">소개 한 줄 (브랜딩 한 장 2번)</li>
-        <li style="margin-bottom:0.6mm">프로필 사진 · 배너 (선택)</li>
-        <li style="margin-bottom:0.6mm">시리즈 이름으로 재생목록 하나</li>
-      </ul>
-      <p style="margin:0;font-size:9pt">재생목록 이름 <span class="blank" style="min-width:50mm"></span></p>
-    </div>
-  </div>
-  <div class="box" style="padding:2.6mm 4mm;margin-bottom:3mm">
-    <h3 class="top">10초 테스트 <span class="opt">옆자리에게 내 채널 홈을 10초만 보여 주고 "무슨 채널 같아요?"</span></h3>
-    <p style="margin:0;font-size:9.2pt">옆자리 답 <span class="blank" style="min-width:64mm"></span> &nbsp; 내 소개 한 줄과 <span class="cb"></span>맞음 <span class="cb"></span>다름 → 고칠 곳 <span class="blank" style="min-width:24mm"></span></p>
-  </div>
-  <h3 class="top">숏폼 · 어디에 올릴까 <span class="opt">브랜딩 한 장의 역할 나누기대로 · 기능은 앱 화면에서 확인</span></h3>
-  <div class="sf" style="margin-bottom:3mm">
-    <div><b class="t">릴스</b>
-      <ul class="check"><li>커버 (핵심은 가운데)</li><li>위치 태그 · 프로필 링크</li><li>AI · 광고 표시</li></ul>
-      <div class="pick"><span class="cb"></span>여기에 올림</div></div>
-    <div><b class="t">쇼츠</b>
-      <ul class="check"><li>제목 · 시리즈 이름</li><li>관련 영상에 대표작 연결</li><li>AI · 광고 표시</li></ul>
-      <div class="pick"><span class="cb"></span>여기에 올림</div></div>
-    <div><b class="t">틱톡</b>
-      <ul class="check"><li>앱 음원 · 커버</li><li>해시태그</li><li>AI · 광고 표시</li></ul>
-      <div class="pick"><span class="cb"></span>여기에 올림</div></div>
-  </div>
-  <div class="box dark" style="margin:0;padding:3mm 4.5mm">
-    <h3 class="top" style="margin-bottom:1.5mm">5 · 링크 제출 <span class="opt" style="color:var(--pale)">공용 폴더 (또는 폼)에 · 일부 공개로 올려도 OK</span></h3>
-    <div class="grid2" style="gap:5mm">
-      <p style="margin:0;font-size:9.4pt"><span class="cb" style="border-color:var(--pale);background:transparent"></span>대표작 링크</p>
-      <p style="margin:0;font-size:9.4pt"><span class="cb" style="border-color:var(--pale);background:transparent"></span>숏폼 링크</p>
-    </div>
-    <div class="grid2" style="gap:5mm">
-      <div style="border-bottom:1px solid var(--pale);height:7mm"></div>
-      <div style="border-bottom:1px solid var(--pale);height:7mm"></div>
-    </div>
-  </div>
-</section>
+  <p style="margin:0 0 3.5mm;font-size:9.2pt"><span class="cb"></span><strong style="color:var(--pine)">링크 제출</strong> 세 편 링크를 공용 폴더 (또는 폼)에 &nbsp;·&nbsp; <span class="cb"></span>공개 <span class="cb"></span>일부 공개 <span class="cb"></span>비공개 <span class="opt">· 얼굴이 나온 사람이 있거나 부담되면 일부 공개도 OK</span></p>
 
-<!-- 20. 6회차 상영 준비 · 제작 노트 (마지막 쪽) -->
-<section class="page">
-  <div class="kicker">7교시 · 6회차 준비 · 마지막 쪽</div>
-  <h1>6회차 상영 준비 · 제작 노트</h1>
-  <p class="lead" style="margin-bottom:2.5mm;font-size:10.2pt">6회차(12. 10)는 상영회. 각자 한 편을 틀고, 30초 한마디와 제작 노트로 이야기합니다. <strong>이 쪽을 6회차에 가져오기.</strong></p>
-  <div class="box gold scr" style="padding:3mm 4.5mm;margin-bottom:3.5mm">
-    <h3 class="top" style="margin-bottom:1.5mm">상영 준비</h3>
-    <div class="grid2" style="gap:5mm">
+  <div class="prep" style="margin-bottom:3.5mm">
+    <div class="a">
+      <h3 class="top" style="margin-bottom:1.5mm">6회차 대표작 준비물 <span class="opt">재료가 준비되면 6회차는 편집만 하면 된다</span></h3>
       <ul class="check" style="margin:0">
-        <li>상영작 하나 정하기 (대표작 또는 올린 영상)</li>
-        <li>파일 이름: <strong>이름_제목.mp4</strong></li>
-      </ul>
-      <ul class="check" style="margin:0">
-        <li>드라이브 상영 폴더에 제출 (당일 한 폴더)</li>
-        <li>한마디 30초 준비 (무엇을 · 왜)</li>
+        <li><strong>메인 스타일 · 형식 하나</strong> <span class="opt">(메인 스타일 한 줄 · 형식 쪽)</span>
+          <div class="sub2"><span class="blank" style="min-width:8mm"></span>번 · <span class="cb"></span>롱폼 <span class="cb"></span>숏폼 시리즈 <span class="cb"></span>AI 영상</div></li>
+        <li><strong>기획 한 줄 + 구조 (카드 C)</strong> <span class="opt">(구조표 쪽)</span>
+          <div class="sub2">가제<div></div></div></li>
+        <li><strong>재료 폴더</strong> 찍은 컷 · AI 컷 · 음악 → 한 폴더
+          <div class="sub2">폴더 이름<div></div>몇 개<div style="flex:0.3"></div></div></li>
+        <li style="margin-bottom:0"><strong>훅 하나 · 시그니처 하나</strong> 정해 오기
+          <div class="sub2">훅<div></div>시그니처<div></div></div></li>
       </ul>
     </div>
-    <p style="margin:2mm 0 1.5mm;font-size:9.4pt"><strong style="color:var(--pine)">상영작</strong> <span class="blank" style="min-width:66mm"></span> &nbsp; 길이 <span class="blank" style="min-width:14mm"></span> &nbsp; <span class="cb"></span>16:9 <span class="cb"></span>9:16</p>
-    <p style="margin:0 0 1.5mm;font-size:9.4pt"><strong style="color:var(--pine)">30초 한마디 · 무엇을</strong> <span class="blank" style="min-width:122mm"></span></p>
-    <p style="margin:0 0 1.5mm;font-size:9.4pt"><strong style="color:var(--pine)">30초 한마디 · 왜</strong> <span class="blank" style="min-width:128mm"></span></p>
-    <p style="margin:0;font-size:9.4pt"><strong style="color:var(--pine)">상영회에서 듣고 싶은 피드백 한 가지</strong> <span class="blank" style="min-width:94mm"></span></p>
+    <div class="b">
+      <h3 class="top" style="margin-bottom:1.5mm">6회차 (12. 10)에 하는 것</h3>
+      <ul class="check" style="margin:0">
+        <li>가편집 → 다듬기 (카드 E · F · G)</li>
+        <li>시리즈 타이틀 · 엔딩 · 자막 스타일</li>
+        <li>숏폼 하나 더 · 썸네일</li>
+        <li style="margin-bottom:0">업로드 · 서로 보기</li>
+      </ul>
+    </div>
   </div>
 
-  <h3 class="top">제작 노트 <span class="opt">사람이 한 일과 AI가 도운 일을 나눠 적기 · 6회차에 이 노트로 이야기</span></h3>
-  <div class="note2">
-    <div><h3>사람이 한 것 3줄 <span class="opt">기획 · 촬영 · 고르기 · 검수 · 편집 판단</span></h3>
-      <div class="nl">1<div></div></div><div class="nl">2<div></div></div><div class="nl">3<div></div></div></div>
-    <div><h3>AI가 도운 것 3줄 <span class="opt">대본 초안 · 이미지 · 영상 · 목소리 · 자막</span></h3>
-      <div class="nl">1<div></div></div><div class="nl">2<div></div></div><div class="nl">3<div></div></div></div>
-  </div>
-  <table class="lf" style="margin-bottom:3.5mm">
-    <tr><td>가져온 채널 · 레퍼런스</td><td class="write" style="height:16mm"><span class="opt">채널 · 영상 이름과 무엇을 가져왔는지</span></td></tr>
-    <tr><td>처음과 지금<br>달라진 것 한 줄</td><td class="write" style="height:16mm"><span class="opt">1회차의 나와 지금의 나 · 영상을 보는 눈 · 만드는 순서</span></td></tr>
+  <h3 class="top">재료 목록 <span class="opt">구조표의 재료 칸에서 "아직 없는 것"만 · 언제 · 어디서 준비할지</span></h3>
+  <table class="hl" style="--h:8.4mm;margin-bottom:3.5mm">
+    <tr><th>#</th><th>필요한 재료 (컷 · 소리 · 자료)</th><th style="width:38mm">찍기 / AI / 오늘 것</th><th style="width:30mm">언제</th><th style="width:13mm;text-align:center">챙김</th></tr>
+    <tr><td>1</td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>2</td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>3</td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
+    <tr><td>4</td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
   </table>
 
-  <div class="box" style="margin:0 0 3.5mm;padding:2.6mm 4.5mm">
-    <h3 class="top" style="margin-bottom:1mm">6회차에 챙길 것</h3>
-    <ul class="check" style="margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 3mm;font-size:9pt">
-      <li style="margin:0">워크북 이 쪽</li>
-      <li style="margin:0">상영 파일 백업 (폰)</li>
-      <li style="margin:0">올린 영상 링크</li>
-      <li style="margin:0">이어폰</li>
-    </ul>
-  </div>
   <div class="box dark" style="margin:0;padding:3.5mm 5mm">
-    <p style="margin:0 0 1mm;font-size:12pt;font-weight:800;color:var(--pale)">한 편에서 채널로</p>
-    <p style="margin:0;font-size:9.6pt">다음 시간, 트리에 불을 켭니다 — 6회차 상영회. 오늘 만든 대표작 · 숏폼 · 브랜딩 한 장이 내 채널의 첫 페이지예요. 수업 후 단톡방에 핸드북 5장 · 워크북 · AI 숏드라마 광고 프롬프트가 올라와요.</p>
+    <p style="margin:0 0 1mm;font-size:12pt;font-weight:800;color:var(--pale)">세 편을 끝까지</p>
+    <p style="margin:0;font-size:9.6pt">오늘 완성한 브이로그 · AI 상품 릴스 · AI 드라마가 내 채널의 첫 페이지예요. 다음 시간, 내 대표작을 만듭니다 — 6회차 (12. 10). 이 쪽과 재료 폴더를 챙겨 오기.</p>
   </div>
 </section>
 
