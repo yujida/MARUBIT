@@ -5,7 +5,18 @@ const { THEME, HEX, W, H, M, newDeck, makeKit } = require("./lib/deck");
 const { prepare } = require("./lib/images");
 const { applyTheme } = require(process.env.PPTX_SKILL + "/scripts/apply_theme.js");
 
-const OUT = process.argv[2] || path.join(__dirname, "..", "lectures", "05", "5회차_카테고리AtoZ_말하는만드는영상_슬라이드.pptx");
+// REFS=1 이면 레퍼런스 캡처를 넣은 수업용 버전을 private/ 에 만든다 (공개 저장소에는 빈칸 버전만)
+const REFS = process.env.REFS === "1";
+const OUT = process.argv[2] || (REFS
+  ? path.join(__dirname, "..", "private", "5회차_카테고리AtoZ_말하는만드는영상_슬라이드_레퍼런스포함.pptx")
+  : path.join(__dirname, "..", "lectures", "05", "5회차_카테고리AtoZ_말하는만드는영상_슬라이드.pptx"));
+const REF_DIR = path.join(__dirname, "..", "private", "refs", "s5");
+const REF = {
+  talk: { file: "ref_talk.jpg", ar: 1957 / 1306, name: "뜬뜬 DdeunDdeun · 핑계고", url: "https://www.youtube.com/@ddeunddeun" },
+  live: { file: "ref_live.jpg", ar: 2000 / 1134, name: "달수네라이브 · 라이브 방송 속 상품 판매", url: "https://www.youtube.com/channel/UCRDowcnvz5ZVh-3NVAdfiqg" },
+  aidrama: { file: "ref_aidrama.jpg", ar: 1963 / 1293, name: "씬나루 AI Studio · 장군님 출근하십니다", url: "https://www.youtube.com/@SceneNaruStudio" },
+  channel: { file: "ref_channel.jpg", ar: 1995 / 1465, name: "CONNECT AI LAB", url: "https://www.youtube.com/@CONNECT-AI-LAB" },
+};
 const CW = W - 2 * M;
 const TOTAL = 6; // 따라하기 수
 
@@ -120,12 +131,22 @@ async function main() {
   };
 
   // 레퍼런스 해부 슬라이드 (영상은 강사가 넣기)
-  const reference = (title, notes, look) => {
-    const s = content(title, notes, "레퍼런스");
+  const reference = (title, notes, look, refKey) => {
+    const r = refKey && REF[refKey];
+    const s = content(title, (r ? `[레퍼런스] ${r.name} — ${r.url}\n` : "") + notes, "레퍼런스");
     step(s, "B");
     const bw = 6.6, bh = 3.6;
     s.addShape(S.roundRect, { x: M, y: 1.7, w: bw, h: bh, rectRadius: 0.12, fill: { color: "F4F6F5" }, line: { color: "B9C6BF", width: 1.25, dashType: "dash" } });
-    k.text(s, "레퍼런스 영상 캡처 · 링크\n(강사가 골라 넣기)", { x: M, y: 1.7, w: bw, h: bh, fontSize: 16, bold: true, color: C.accent5, align: "center", valign: "middle" });
+    if (REFS && r) {
+      const ih = bh - 0.78, iw0 = bw - 0.3;
+      let w = iw0, h = w / r.ar;
+      if (h > ih) { h = ih; w = h * r.ar; }
+      s.addImage({ path: path.join(REF_DIR, r.file), x: M + (bw - w) / 2, y: 1.85, w, h });
+      k.text(s, r.name, { x: M + 0.2, y: 1.7 + bh - 0.5, w: bw - 0.4, h: 0.22, fontSize: 11.5, bold: true, color: C.text1 });
+      s.addText(r.url, { x: M + 0.2, y: 1.7 + bh - 0.28, w: bw - 0.4, h: 0.22, fontSize: 10, color: C.accent2, hyperlink: { url: r.url }, margin: 0 });
+    } else {
+      k.text(s, "레퍼런스 영상 캡처 · 링크\n(강사가 골라 넣기)" + (r ? `\n\n${r.name}` : ""), { x: M, y: 1.7, w: bw, h: bh, fontSize: 16, bold: true, color: C.accent5, align: "center", valign: "middle" });
+    }
     const rx = M + bw + 0.35, rw = W - M - rx;
     k.text(s, "보면서 찾을 것", { x: rx, y: 1.7, w: rw, h: 0.4, fontSize: 15, bold: true, color: C.accent2 });
     look.forEach((t, i) => k.row(s, rx, 2.2 + i * 0.8, rw, 0.68, { n: i + 1, head: t, body: "", headW: rw - 0.9 }));
@@ -280,7 +301,7 @@ PC는 소리가 안 나므로 파형 · dB로 맞추고, 내보내기 후 폰으
     k.table(s, [["", "유튜브 롱폼", "숏폼"], ["길이", "5~30분 (대담은 더 길게)", "20~40초, 센 한 문장"], ["모양", "소개 → 질문 → 이야기 → 한마디", "인용 자막 + 표정 클로즈업"]], { x: M, y: 4.2, w: CW, colW: [1.8, (CW - 1.8) / 2, (CW - 1.8) / 2], rowH: 0.5, fontSize: 14, align: "left" });
     k.takeaway(s, "토크의 내용 = 사람. 편집은 그 사람이 가장 잘 보이게", 6.0);
   }
-  reference("토크 · 인터뷰 레퍼런스 해부", `[강사] 레퍼런스 영상을 골라 왼쪽에 캡처 · 링크. 처음 2분만 틀고 질문 · 답 · 컷 바뀜을 타임라인에 그리기.`, ["처음 30초에 이 사람이 누구인지 알게 되나", "질문은 몇 초, 답은 몇 초?", "같은 화면이 몇 초마다 바뀌나 (카메라 · B롤)", "가장 센 한마디는 어디에?"]);
+  reference("토크 · 인터뷰 레퍼런스 해부", `[강사] 레퍼런스 영상을 골라 왼쪽에 캡처 · 링크. 처음 2분만 틀고 질문 · 답 · 컷 바뀜을 타임라인에 그리기.`, ["처음 30초에 이 사람이 누구인지 알게 되나", "질문은 몇 초, 답은 몇 초?", "같은 화면이 몇 초마다 바뀌나 (카메라 · B롤)", "가장 센 한마디는 어디에?"], "talk");
   {
     const s = content("토크 · 인터뷰 구조", `1인 토크는 대본을 통째로 읽지 말고 키워드 메모 5줄. 인터뷰는 "예/아니요"로 끝나지 않는 열린 질문 5개 + 꼬리 질문("그때 어떤 기분이었어요?").`, "기획");
     step(s, "C");
@@ -305,7 +326,7 @@ PC는 소리가 안 나므로 파형 · dB로 맞추고, 내보내기 후 폰으
     k.table(s, [["플랫폼", "특징 (기능 · 조건은 바뀔 수 있으니 확인)"], ["쇼핑 플랫폼 라이브", "스토어와 연결된 판매 방송 · 예약 · 알림"], ["유튜브 · 인스타 · 틱톡 라이브", "구독자 · 팔로워와 소통, 다시보기로 남김"]], { x: M, y: 4.2, w: CW, colW: [3.6, CW - 3.6], rowH: 0.5, fontSize: 14, align: "left" });
     k.takeaway(s, "라이브 한 번 = 다시보기 1 + 하이라이트 숏폼 3", 6.0);
   }
-  reference("라이브커머스 레퍼런스 해부", `[강사] 라이브커머스 다시보기 한 편(소상공인 방송이면 더 좋음)과 같은 방송의 하이라이트 숏폼을 골라 넣기. 처음 3분과 마감 3분을 비교.`, ["처음 1분에 무엇을 말하나 (인사 · 혜택 · 상품)", "상품을 어떻게 보여 주나 (손 · 클로즈업 · 비교)", "혜택 · 가격은 몇 번 말하나", "하이라이트 숏폼은 어디를 잘랐나"]);
+  reference("라이브커머스 레퍼런스 해부", `[강사] 라이브커머스 다시보기 한 편(소상공인 방송이면 더 좋음)과 같은 방송의 하이라이트 숏폼을 골라 넣기. 처음 3분과 마감 3분을 비교.`, ["처음 1분에 무엇을 말하나 (인사 · 혜택 · 상품)", "상품을 어떻게 보여 주나 (손 · 클로즈업 · 비교)", "혜택 · 가격은 몇 번 말하나", "하이라이트 숏폼은 어디를 잘랐나"], "live");
   {
     const s = content("큐시트 · 판매 멘트 구조", `큐시트 = 라이브의 대본 겸 스토리보드. 시간 · 내용 · 화면 · 멘트 · 준비물을 한 줄씩. 판매 멘트는 "왜 필요한지"에서 시작해 "왜 지금인지"로 끝냅니다.`, "기획");
     step(s, "C");
@@ -346,10 +367,11 @@ PC는 소리가 안 나므로 파형 · dB로 맞추고, 내보내기 후 폰으
       k.text(s, h, { x: x + 0.2, y: 2.75, w: sw - 0.4, h: 0.5, fontSize: 17, bold: true, color: i === 2 ? C.background1 : C.text1 });
       k.text(s, b, { x: x + 0.2, y: 3.3, w: sw - 0.4, h: 0.9, fontSize: 13, color: i === 2 ? "C9D3CE" : C.accent5 });
     });
-    s.addShape(S.roundRect, { x: M, y: 4.6, w: CW, h: 1.1, rectRadius: 0.1, fill: { color: "F4F6F5" }, line: { color: "B9C6BF", width: 1.25, dashType: "dash" } });
-    k.text(s, "레퍼런스 AI 드라마 · 단편 캡처 · 링크 (강사가 골라 넣기)", { x: M, y: 4.6, w: CW, h: 1.1, fontSize: 15, bold: true, color: C.accent5, align: "center", valign: "middle" });
+    k.card(s, M, 4.6, CW, 1.0, { fill: "FBF3DF" });
+    k.text(s, "드라마는 여기에 ⓪ 캐릭터 시트가 먼저 — 다음 장 레퍼런스에서 인물이 화마다 같은지 보기", { x: M + 0.3, y: 4.6, w: CW - 0.6, h: 1.0, fontSize: 15, bold: true, valign: "middle" });
     k.takeaway(s, "가장 중요한 단계는 3번: 기준 이미지가 흔들리면 모든 컷이 흔들린다", 5.95);
   }
+  reference("AI 드라마 레퍼런스 해부 · 연재형 AI 드라마", `[강사] 한 화의 처음 2분과 마지막 1분. 세계관을 얼마나 빨리 보여 주는지, 인물이 컷마다 같은지, 대사를 어떻게 처리하는지(입 모양), 다음 화로 어떻게 넘기는지.`, ["처음 30초에 세계관 · 주인공이 보이나", "인물 얼굴 · 옷이 컷마다 같은가", "대사 장면: 입 모양 · 클로즈업을 어떻게 피하나", "다음 화로 넘기는 장치 (자막 · 마지막 장면)"], "aidrama");
   {
     const s = content("오늘의 실습 드라마 · 「그 빌라의 하루」", `서울의 오래된 빌라 한 동, 같은 목요일을 사는 세 젊은이. 서로 모르지만 밤 9시 30분 같은 편의점에서 한 번 스칩니다. 세 편 중 하나를 골라 편집합니다. 편마다 배우는 편집 기법이 다릅니다.`, "레퍼런스");
     step(s, "B");
@@ -549,7 +571,7 @@ no real person, no text.`, "프롬프트 뼈대 (EP1 지우)");
     for (let i = 0; i < 4; i++) await k.featureCard(s, c.x(i), 1.8, c.w, 2.9, { icon: v[i][0], head: v[i][1], body: v[i][2], bodySize: 13.5 });
     k.takeaway(s, "끝까지 본 사람이 다음 영상을 누른다 = 채널이 자란다", 5.1);
   }
-  reference("성공 채널 해부 · 내 메인 스타일과 같은 카테고리", `[강사] 예시 채널 한 곳을 같이 본 뒤, 각자 내 메인 스타일과 같은 카테고리의 채널 하나를 찾아 10분 해부(워크북). 가져올 것 하나만 — 6회차 대표작에 넣기.`, ["채널 소개 한 줄은?", "썸네일 · 커버에 반복되는 규칙은?", "시리즈 이름 · 업로드 주기는?", "내가 가져올 것 하나는?"]);
+  reference("성공 채널 해부 · 내 메인 스타일과 같은 카테고리", `[강사] 예시 채널 한 곳을 같이 본 뒤, 각자 내 메인 스타일과 같은 카테고리의 채널 하나를 찾아 10분 해부(워크북). 가져올 것 하나만 — 6회차 대표작에 넣기.`, ["채널 소개 한 줄은?", "썸네일 · 커버에 반복되는 규칙은?", "시리즈 이름 · 업로드 주기는?", "내가 가져올 것 하나는?"], "channel");
   {
     const s = content("채널 브랜딩 한 장", `채널 = 브랜드. 매번 같은 얼굴(썸네일 · 커버 규칙)과 같은 말투로 보이면 사람들이 기억합니다. 오늘 드라마의 시리즈 타이틀처럼. 워크북 한 장에 채워 두고 6회차 대표작에 적용.`, "기획");
     pill(s, "기획", C.text2, 1.3);
